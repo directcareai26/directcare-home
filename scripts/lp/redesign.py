@@ -8,6 +8,8 @@
 # Every compliance rule from funnels.py's header applies here unchanged:
 #   - GTM-N7ZG3PT8 and nothing else. No dc-signal.js, dc-webmcp.js, Ahrefs,
 #     Meta, TikTok, Pinterest or Roku. The path IS the condition.
+#     js/dc-heat.js is the one addition (2026-12-18): first-party, to the DirectCare
+#     portal only, no identity; see funnels.py's header.
 #   - noindex,nofollow, canonical to the organic parent, not in sitemap.xml,
 #     not disallowed in robots.txt (AdsBot must fetch it).
 #   - No prescription drug names, no mg doses.
@@ -354,6 +356,7 @@ def head(p, a, variant, theme):
 var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
 }})(window,document,'script','dataLayer','{GTM}');</script>
+<script src="/js/dc-heat.js?v=20261218" defer></script>
 <style>:root{{{t['vars']}
 }}{CSS}</style>
 </head>

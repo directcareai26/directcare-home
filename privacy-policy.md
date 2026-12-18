@@ -8,7 +8,7 @@ Legal
 
 ## Privacy Policy
 
- Last Updated: November 17, 2026
+ Last Updated: December 18, 2026
 
  **PLEASE READ THIS PRIVACY POLICY CAREFULLY BEFORE USING OUR SERVICES OR WEBSITE.**
 
@@ -262,6 +262,8 @@ Legal
 
  You may control cookies through browser settings or Global Privacy Control (GPC) signals.
 
+ **Website heatmaps and page journeys (our own tool).** On directcare.ai we use our own analytics script to see which pages people visit, in what order, how far they scroll, how long they spend on each page, and where on a page they click. It records the page address without the part after a “?” or “#”, the name of the referring website, any campaign tags in the link you followed, your screen size, and a random identifier that lasts only for your browsing session. It does not record anything you type into a form, or your name, email or IP address, and on its own it does not identify you. This information is sent only to DirectCare AI’s own servers (hosted by our cloud provider), not to advertising or analytics companies, and we keep it for 180 days. If your browser sends a Global Privacy Control signal, the script does not run. Other tools on our website, such as Google Analytics and advertising pixels, are separate and are described above.
+
 ### VII. Your Privacy Rights
 
  Depending on your location (e.g., California), you may have rights to:
@@ -301,6 +303,8 @@ Legal
 - To comply with legal, regulatory, and billing requirements
 
 - In accordance with HIPAA retention obligations
+
+ Website analytics from our own heatmap and page-journey tool (section VI) are kept for 180 days and then deleted.
 
 ### X. Third-Party Services
 

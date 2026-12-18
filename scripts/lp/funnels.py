@@ -39,6 +39,10 @@
 #
 # Restoring either script re-opens the disclosure. If Meta measurement is ever needed
 # here, the answer is condition-neutral URLs, not putting dc-signal.js back.
+#
+# js/dc-heat.js (2026-12-18) IS allowed here: it is first-party. It sends clicks, scroll and
+# time to the DirectCare portal only (portal.directcare.ai), never to an ad platform or GA4,
+# and carries no name, email or phone. It does not reopen the disclosure above.
 
 # Hard rule: NO prescription drug names and NO mg doses on these pages. Drug
 # names stay on the organic pages. Routes of administration (patch, cream,
@@ -337,6 +341,7 @@ def head(p, angle, variant):
 var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
 }})(window,document,'script','dataLayer','GTM-N7ZG3PT8');</script>
+<script src="/js/dc-heat.js?v=20261218" defer></script>
 <style>{SHELL_CSS}</style>
 </head>
 <body data-variant="{variant}">

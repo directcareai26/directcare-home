@@ -92,7 +92,7 @@ to a Tellescope-hosted public form:
 | `/mens-weight-loss`, `/womens-weight-loss`, `/weight-loss` | `69bb46e1daa89ddd6544007c` (one shared form) |
 | `/mens-hair-loss`, `/womans-hair-loss` | `69c1e76a88e5800ffbb0c73b` (one shared form) |
 | `/testosterone-replacement-therapy`, trt-* persona pages | `683872d1d3039feba26af038` |
-| `/hormone-replacement-therapy` (+ symptom subpages, hrt-moms, perimenopause) | `69c1e89bf262d405b182c3fa` |
+| `/hormone-replacement-therapy` (+ symptom subpages, hrt-moms, perimenopause) | `6a91c05fa9cb082abb340d64` |
 
 **Today, users never return to www.directcare.ai after submitting.** The form URL
 carries no return/redirect parameter (`nextFormId=` chains Tellescope forms, not

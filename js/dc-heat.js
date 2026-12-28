@@ -131,7 +131,14 @@
     recent = recent.filter(function (r) { return t - r[0] < 700 && Math.abs(r[1] - ev.pageX) < 30 && Math.abs(r[2] - ev.pageY) < 30; });
     recent.push([t, ev.pageX, ev.pageY]);
     if (kind === 0 && recent.length >= 3) kind = 2; // rage click
-    clicks.push([Math.max(0, Math.min(1000, x)), Math.max(0, Math.min(1000, y)), label(el), kind]);
+    // [data-heat-quiet]: which item was tapped would reveal a health answer. Log the block's centre, no text.
+    var lab = label(el), quiet = ev.target && ev.target.closest ? ev.target.closest('[data-heat-quiet]') : null;
+    if (quiet) {
+      var q = quiet.getBoundingClientRect(); lab = '';
+      x = Math.round((q.left + (w.scrollX || 0) + q.width / 2) / docW() * 1000);
+      y = Math.round((q.top + (w.scrollY || 0) + q.height / 2) / docH() * 1000);
+    }
+    clicks.push([Math.max(0, Math.min(1000, x)), Math.max(0, Math.min(1000, y)), lab, kind]);
     dirty = true;
     if (kind === 1 || clicks.length >= 15) flush();
   }, true);

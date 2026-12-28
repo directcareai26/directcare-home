@@ -674,7 +674,7 @@ Provider Network
  Estrogen has known effects on neuroinflammation and cerebral blood flow, and many women report subjective improvement in mental clarity on HRT. Randomized trials show modest improvements in verbal memory and processing speed in women who start HRT during the menopausal transition (KEEPS Cognitive Study 2015), though HRT is not approved for cognitive prevention.
 
  Is testosterone for women safe?
- Low-dose testosterone (typically 1-5 mg/day topical) is recommended by the Global Consensus on Testosterone Therapy for Women (2019) specifically for treating Hypoactive Sexual Desire Disorder (HSDD) in postmenopausal women. It is prescribed off-label since no female-specific testosterone product is FDA-approved in the U.S. It is not part of our menopause plans.
+ Low-dose testosterone (typically 1-5 mg/day topical) is recommended by the Global Consensus on Testosterone Therapy for Women (2019) specifically for treating Hypoactive Sexual Desire Disorder (HSDD) in postmenopausal women. It is prescribed off-label since no female-specific testosterone product is FDA-approved in the U.S. A clinician decides whether it is right for you.
 
  Will I gain weight on HRT?
  HRT itself does not typically cause weight gain. The Women's Health Initiative showed similar weight changes in HRT vs. placebo groups. Many women find weight management easier once sleep, energy, and mood normalize on HRT.
@@ -5269,7 +5269,7 @@ Provider Network
  Estrogen has known effects on neuroinflammation and cerebral blood flow, and many women report subjective improvement in mental clarity on HRT. Randomized trials show modest improvements in verbal memory and processing speed in women who start HRT during the menopausal transition (KEEPS Cognitive Study 2015), though HRT is not approved for cognitive prevention.
 
  Is testosterone for women safe?
- Low-dose testosterone (typically 1-5 mg/day topical) is recommended by the Global Consensus on Testosterone Therapy for Women (2019) specifically for treating Hypoactive Sexual Desire Disorder (HSDD) in postmenopausal women. It is prescribed off-label since no female-specific testosterone product is FDA-approved in the U.S. It is not part of our menopause plans.
+ Low-dose testosterone (typically 1-5 mg/day topical) is recommended by the Global Consensus on Testosterone Therapy for Women (2019) specifically for treating Hypoactive Sexual Desire Disorder (HSDD) in postmenopausal women. It is prescribed off-label since no female-specific testosterone product is FDA-approved in the U.S. A clinician decides whether it is right for you.
 
  Will I gain weight on HRT?
  HRT itself does not typically cause weight gain. The Women's Health Initiative showed similar weight changes in HRT vs. placebo groups. Many women find weight management easier once sleep, energy, and mood normalize on HRT.
@@ -5690,7 +5690,7 @@ Menopause symptoms · Treated online
 
 #### 3 · Testosterone for women
 
- Off-label, but endorsed by the Menopause Society and ISSWSH for HSDD. Uses a fraction of the male dose, monitored with labs.
+ Off-label, but endorsed by the Menopause Society and ISSWSH for HSDD. Uses a fraction of the male dose, monitored with labs. A clinician decides whether it is right for you.
 
 - Compounded cream or pellet — clinician-managed
 
@@ -5737,7 +5737,7 @@ Menopause symptoms · Treated online
  Sometimes yes, but the bigger lever is usually testosterone. Estrogen helps arousal mechanics; testosterone moves the drive itself. Most women with persistent low desire benefit from both.
 
  Is testosterone for women FDA-approved?
- There's no FDA-approved testosterone product for women in the US, but the Menopause Society and ISSWSH both formally endorse off-label use for HSDD in postmenopausal women — using a fraction of the male dose, monitored with labs.
+ There's no FDA-approved testosterone product for women in the US, but the Menopause Society and ISSWSH both formally endorse off-label use for HSDD in postmenopausal women — using a fraction of the male dose, monitored with labs. A clinician decides whether it is right for you.
 
  Will testosterone make me grow facial hair?
  Not at appropriate clinical doses. Side effects show up at supraphysiologic doses or unmonitored use. Your clinician will keep your blood level in the female physiological range.
@@ -6132,7 +6132,7 @@ Menopause symptoms · Treated online
 
 - Transdermal estradiol — quiets night sweats that fracture sleep
 
-- Testosterone added if energy and mood are also flat
+- Testosterone, only if a clinician decides it is right for you
 
 - Most women rebuild deep sleep within 4–6 weeks
 
@@ -6740,7 +6740,7 @@ Source: https://www.directcare.ai/together
 
 ### Two intakes. One household.
 
- You each complete your own private intake. Your medical history stays yours. The shared part: billing, shipping, and our care team.
+ You each complete your own private intake. Your medical history stays yours. You each pay the regular price for your own plan. The shared part: our care team.
 
  ![Couple in bed together. Slow morning]
 
@@ -6819,7 +6819,7 @@ Source: https://www.directcare.ai/together
  Can we add the kids' supplements or pets too?
  Supplements via Fullscript. Yes, for the whole family. For prescription needs, each adult needs their own intake. For pet medications, our DirectCare Pharmacy Card works at 60,000+ pharmacies including vet-friendly ones.
 
- Start together · Save together
+ Two people · Two separate plans
 
 ### Two intakes.
 One household. Built around both of you.
@@ -7053,7 +7053,7 @@ Provider Network
  Estrogen has known effects on neuroinflammation and cerebral blood flow, and many women report subjective improvement in mental clarity on HRT. Randomized trials show modest improvements in verbal memory and processing speed in women who start HRT during the menopausal transition (KEEPS Cognitive Study 2015), though HRT is not approved for cognitive prevention.
 
  Is testosterone for women safe?
- Low-dose testosterone (typically 1-5 mg/day topical) is recommended by the Global Consensus on Testosterone Therapy for Women (2019) specifically for treating Hypoactive Sexual Desire Disorder (HSDD) in postmenopausal women. It is prescribed off-label since no female-specific testosterone product is FDA-approved in the U.S. It is not part of our menopause plans.
+ Low-dose testosterone (typically 1-5 mg/day topical) is recommended by the Global Consensus on Testosterone Therapy for Women (2019) specifically for treating Hypoactive Sexual Desire Disorder (HSDD) in postmenopausal women. It is prescribed off-label since no female-specific testosterone product is FDA-approved in the U.S. A clinician decides whether it is right for you.
 
  Will I gain weight on HRT?
  HRT itself does not typically cause weight gain. The Women's Health Initiative showed similar weight changes in HRT vs. placebo groups. Many women find weight management easier once sleep, energy, and mood normalize on HRT.
@@ -9331,18 +9331,9 @@ Source: https://www.directcare.ai/lifestyle
 
  [Start his intake →](https://www.directcare.ai/surge-max)
 
-#### Enroll together. Save 10%, every month.
+#### Two private intakes. Two separate plans.
 
- When both partners are active subscribers, a 10% household discount applies to each bill automatically. No promo code, no expiry. One dashboard, one card on file, two private protocols. Cancel either side anytime.
-
- Her desire plan
- $89/mo
-
- His performance plan
- $99/mo
-
- Together
- $188$169/mo  Save $19/mo
+ Each of you does your own intake for the product you want and pays the regular price for it. You don't have to start at the same time, and either of you can cancel anytime.
 
  The lineup
 
@@ -9446,14 +9437,14 @@ Source: https://www.directcare.ai/lifestyle
  How discreet is the packaging and billing, really?
  Completely. Shipments arrive in plain, unmarked boxes with no brand, product name, or pharmacy logo on the outside. Your card statement shows a neutral descriptor, nothing that reveals what you ordered. Your intake, labs, and clinician messages are HIPAA-encrypted and visible only to your care team.
 
- Can my partner and I both enroll and save?
- Yes. When both partners are active subscribers sharing a billing address, a 10% household discount applies to each monthly bill automatically, no promo code. Each of you keeps a private intake, portal login, and clinician thread; only billing and shipping are shared. Cancel either side anytime.
+ Can my partner and I both sign up?
+ Yes, each of you signs up on your own. You each do a private intake for the product you want and pay the regular price for it. There is no couples discount. Your intake, portal login, and clinician messages stay separate, and either of you can cancel anytime.
 
  What actually works for "on-demand" performance?
  Our sexual-health ED protocol combines fast-acting and long-acting options so you can choose on-demand dosing for a specific night or a daily low-dose so you're always ready. For desire (wanting it, not just function), PT-141 works for both men and women. A clinician recommends the right combination after your intake. This isn't medical advice until they review your file.
 
  Is there something for her libido, not just his?
- Absolutely. Low drive, dryness, or arousal that lags behind the moment are common and treatable. Options include low-dose testosterone for women, bioidentical hormone balancing, and PT-141 for desire on demand. All clinician-prescribed and tuned to her labs.
+ Absolutely. Low drive, dryness, or arousal that lags behind the moment are common and treatable. Options include low-dose testosterone for women, bioidentical hormone balancing, and PT-141 for desire on demand. A clinician decides whether testosterone is right for her. All clinician-prescribed and tuned to her labs.
 
  Should we get tested before we play?
  Knowing your numbers is smart in the lifestyle. Our blood panels cover 63 to 88 biomarkers including hormones and sexual-health markers, with clinician interpretation and a personalized plan. We're a wellness platform. For comprehensive STI screening, your clinician can advise on the right testing and timing.
@@ -9475,7 +9466,7 @@ Leave them talking.
  A five-minute private intake. A US-licensed clinician builds your protocol. Plain, unmarked shipping to your door. No charge unless you qualify and decide to start.
 
  Explore the lineup →
- [Enroll as a couple →](https://www.directcare.ai/together)
+ [See care for both of you →](https://www.directcare.ai/together)
 
  Proud lifestyle community partner
 

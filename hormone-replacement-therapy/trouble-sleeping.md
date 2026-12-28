@@ -148,7 +148,7 @@ Menopause symptoms · Treated online
 
 - Transdermal estradiol — quiets night sweats that fracture sleep
 
-- Testosterone added if energy and mood are also flat
+- Testosterone, only if a clinician decides it is right for you
 
 - Most women rebuild deep sleep within 4–6 weeks
 

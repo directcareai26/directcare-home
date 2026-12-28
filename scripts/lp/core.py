@@ -22,7 +22,7 @@ COMPLIANCE = ("Compounded medications are not FDA-approved and have not been eva
 CREDENTIALS = [
     ("US-licensed clinicians",
      "Every evaluation is read by a clinician licensed in your state, usually within 24 hours. "
-     "If treatment isn&rsquo;t appropriate for you, you are not charged."),
+     "If treatment isn&rsquo;t appropriate for you, you get a full refund."),
     ("LegitScript certified",
      "Independently verified telehealth and pharmacy practices &mdash; not a grey-market site."),
     ("Licensed US compounding pharmacy",
@@ -378,7 +378,7 @@ def hero_cta():
         STEP 1 OF 1</p>
       <p class="q" style="margin-bottom:12px">Start your free evaluation</p>
       <p style="color:#cdb9d8;font-size:15.5px;margin:0 0 18px">About three minutes. A US-licensed clinician
-        reviews it within 24 hours &mdash; and if treatment isn&rsquo;t appropriate for you, you are not charged.</p>
+        reviews it within 24 hours &mdash; and if treatment isn&rsquo;t appropriate for you, you get a full refund.</p>
       <a class="cta" href="#intakeWrap" data-start data-cta="hero">Check if I qualify &nbsp;&rarr;</a>
       <p class="tiny" style="color:#9c87a8;margin:14px 0 0;text-align:center">
         No membership fee &middot; free rush shipping &middot; plain packaging</p>
@@ -401,7 +401,7 @@ def standalone_capture(dark=False):
         <p class="err"></p>
         <button class="cta" type="submit" data-cta="capture">Send my options &nbsp;&rarr;</button>
       </form>
-      <p class="tiny" style="color:#9c87a8;margin:12px 0 0;text-align:center">Free evaluation &middot; no charge if you don&rsquo;t qualify</p>
+      <p class="tiny" style="color:#9c87a8;margin:12px 0 0;text-align:center">Free evaluation &middot; full refund if a clinician says no</p>
     </div>
   </div>
 </section>"""
@@ -416,12 +416,12 @@ def intake_block(eager=False, dark=False):
       <aside class="intake-rail">
         <h2>Your evaluation</h2>
         <p class="lede">A US-licensed clinician reviews this, usually within 24 hours. If treatment
-          isn&rsquo;t appropriate for you, you are not charged.</p>
+          isn&rsquo;t appropriate for you, you get a full refund.</p>
         <div class="rail-extra">
           <ul class="rail-list">
             <li><b>About three minutes.</b> No video visit, no waiting room.</li>
             <li><b>Reviewed within 24 hours</b> by a clinician licensed in your state.</li>
-            <li><b>$0 if you don&rsquo;t qualify.</b> You are only charged if one prescribes.</li>
+            <li><b>Full refund if a clinician says no.</b> You pay after the intake, before the review.</li>
             <li><b>Free rush shipping</b> in plain, unmarked packaging.</li>
           </ul>
           <div class="rail-price"><span>SURGE MAX 10-pack</span><b>$179</b></div>

@@ -11,7 +11,7 @@ DirectCare AI partners with US-licensed compounding pharmacies and clinical labs
 ## Products
 
 - [Testosterone Replacement Therapy (TRT)](https://www.directcare.ai/testosterone-replacement-therapy): Injectable testosterone cypionate, oral testosterone undecanoate, and natural-pathway enclomiphene protocols, dose-titrated to bloodwork.
-- [Hormone Replacement Therapy (HRT)](https://www.directcare.ai/hormone-replacement-therapy): Bioidentical estradiol, progesterone, and (where indicated) low-dose testosterone for women in their 40s and beyond.
+- [Hormone Replacement Therapy (HRT)](https://www.directcare.ai/hormone-replacement-therapy): Bioidentical estradiol, progesterone, and (where a clinician decides it is right) low-dose testosterone for women in their 40s and beyond.
 - [Weight Loss (GLP-1)](https://www.directcare.ai/weight-loss): Compounded semaglutide and tirzepatide for sustainable weight loss with clinician oversight.
 - [Sexual Health (Surge Max)](https://www.directcare.ai/surge-max): Compounded sildenafil, tadalafil, and combination protocols.
 - [Hair Regrowth — Men](https://www.directcare.ai/mens-hair-loss): Topical and oral finasteride/dutasteride and minoxidil protocols.

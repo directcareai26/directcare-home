@@ -297,7 +297,7 @@ EXTRA = {
  "ed": {
   "theme": "ink",
   "eyebrow": "Men&rsquo;s health &middot; online",
-  "ticks": ["US-licensed clinicians", "Plain, unmarked packaging", "$0 if you don&rsquo;t qualify"],
+  "ticks": ["US-licensed clinicians", "Plain, unmarked packaging", "Full refund if a clinician says no"],
   "feat_plan": "surgemax",
   "intake_h2": "Your private evaluation",
   "closing_h2": "Most men put this off for years. <em class=\"hl\">It takes a few minutes.</em>",
@@ -308,7 +308,7 @@ EXTRA = {
  "hrt-weight": {
   "theme": "linen",
   "eyebrow": "Hormone care for women 40+",
-  "ticks": ["Clinicians licensed in your state", "Hormonal &amp; non-hormonal routes", "$0 if you don&rsquo;t qualify"],
+  "ticks": ["Clinicians licensed in your state", "Hormonal &amp; non-hormonal routes", "Full refund if a clinician says no"],
   "feat_plan": "transdermal",
   "intake_h2": "Your evaluation",
   "closing_h2": "You&rsquo;ve tried harder. <em class=\"hl\">Now try a clinician.</em>",
@@ -325,7 +325,7 @@ EXTRA = {
 
 DEFAULT_STEPS = [
   ("Answer the evaluation", "A few minutes on your phone. No video visit, no waiting room."),
-  ("A clinician reviews it", "A clinician licensed in your state, usually within 24 hours. If it isn&rsquo;t appropriate for you, you are not charged."),
+  ("A clinician reviews it", "A clinician licensed in your state, usually within 24 hours. If it isn&rsquo;t appropriate for you, you get a full refund."),
   ("It ships free", "From a licensed US pharmacy in plain, unmarked packaging."),
 ]
 
@@ -397,7 +397,7 @@ def hero(p, a, x):
 
 def proof():
     items = [("shield", "LegitScript-certified telehealth"), ("steth", "Clinicians licensed in your state"),
-             ("lock", "HIPAA-secure records"), ("zero", "$0 if you don&rsquo;t qualify")]
+             ("lock", "HIPAA-secure records"), ("zero", "Full refund if a clinician says no")]
     li = "".join(f"<li>{ico(i)}<span>{t}</span></li>" for i, t in items)
     return f'<div class="proof"><div class="wrap"><ul>{li}</ul></div></div>'
 
@@ -490,7 +490,7 @@ def intake(p, x):
     <span class="eyebrow">Free &middot; about five minutes</span>
     <h2>{x['intake_h2']}</h2>
     <p class="muted">A US-licensed clinician reviews this, usually within 24 hours. If treatment isn&rsquo;t
-      appropriate for you, you are not charged.</p>
+      appropriate for you, you get a full refund.</p>
     <ul>{rail}</ul>
     <div class="total"><span class="muted">{p['price_label']}</span><b>{p['price_from']}</b></div>
     <p class="tiny" style="margin-top:8px">{p['price_note']}</p>

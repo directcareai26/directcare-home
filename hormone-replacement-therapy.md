@@ -344,7 +344,7 @@ Provider Network
  Estrogen has known effects on neuroinflammation and cerebral blood flow, and many women report subjective improvement in mental clarity on HRT. Randomized trials show modest improvements in verbal memory and processing speed in women who start HRT during the menopausal transition (KEEPS Cognitive Study 2015), though HRT is not approved for cognitive prevention.
 
  Is testosterone for women safe?
- Low-dose testosterone (typically 1-5 mg/day topical) is recommended by the Global Consensus on Testosterone Therapy for Women (2019) specifically for treating Hypoactive Sexual Desire Disorder (HSDD) in postmenopausal women. It is prescribed off-label since no female-specific testosterone product is FDA-approved in the U.S. It is not part of our menopause plans.
+ Low-dose testosterone (typically 1-5 mg/day topical) is recommended by the Global Consensus on Testosterone Therapy for Women (2019) specifically for treating Hypoactive Sexual Desire Disorder (HSDD) in postmenopausal women. It is prescribed off-label since no female-specific testosterone product is FDA-approved in the U.S. A clinician decides whether it is right for you.
 
  Will I gain weight on HRT?
  HRT itself does not typically cause weight gain. The Women's Health Initiative showed similar weight changes in HRT vs. placebo groups. Many women find weight management easier once sleep, energy, and mood normalize on HRT.

@@ -1496,6 +1496,23 @@ PRODUCTS.append({
 
 
 # ---------------------------------------------------------------------- main
+def trt_refund(page):
+    """TRT only: the plan is refunded if a clinician declines, the $50 lab fee is NOT
+    (owner, 2026-12-28). Shared copy says "full refund", so narrow it here."""
+    fee = " The $50 lab fee is not refundable."
+    for old, new in (
+        ("If a clinician then says no, you get a full refund.", "If a clinician then says no, your plan is refunded." + fee),
+        ("isn&rsquo;t right for you, you get a full refund.", "isn&rsquo;t right for you, your plan is refunded." + fee),
+        ("you get a full refund", "your plan is refunded"),
+        ("Full refund if", "Plan refunded if"),
+        ("full refund if", "plan refunded if"),
+        (">refunded if a clinician says no", ">of your plan refunded if a clinician says no"),
+    ):
+        page = page.replace(old, new)
+    assert "full refund" not in page.lower() and fee in page
+    return page
+
+
 def main():
     written = []
     for p in PRODUCTS:
@@ -1504,7 +1521,10 @@ def main():
         for name, fn in BUILDERS:
             d = OUT / p["slug"] / name
             d.mkdir(parents=True, exist_ok=True)
-            (d / "index.html").write_text(fn(p), encoding="utf-8")
+            page = fn(p)
+            if p["slug"] == "trt":
+                page = trt_refund(page)
+            (d / "index.html").write_text(page, encoding="utf-8")
             written.append(f"lp/{p['slug']}/{name}/index.html")
     for w in written:
         print("wrote", w)

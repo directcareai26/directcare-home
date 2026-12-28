@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<!-- Ad landing page, edited by hand (scripts/lp does not generate it). Rules from scripts/lp/profiles.py apply:
+     condition-neutral URL, title, file names and dataLayer; GTM + dc-heat only; no drug names or doses;
+     what a visitor taps is never sent anywhere (data-heat-quiet). Prices: scripts/lp/funnels.py. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>See if you qualify | DirectCare AI</title>
+<meta name="description" content="Start with a free online intake. A US-licensed clinician reviews it after you choose a plan.">
+<meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://business.tellescope.com">
+<link rel="preload" href="/lp/assets/geist.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/lp/assets/film-3.jpg" as="image" fetchpriority="high">
+<link rel="icon" type="image/png" href="/icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-icon.png">
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});
+var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-N7ZG3PT8');</script>
+<script src="/js/dc-heat.js?v=20261228" defer></script>
+<style>
+@font-face{font-family:Geist;src:url(/lp/assets/geist.woff2) format('woff2');font-weight:400 900;font-display:swap}
+:root{color-scheme:light;--ink:#1A0D24;--plum:#241432;--purple:#853FAC;--lilac:#E9D8F5;--pale:#F6F0FA;--mut:#5B4F66;--go:#0E9F6E;--ease:cubic-bezier(.2,.8,.2,1)}
+*{box-sizing:border-box;min-width:0;margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font:17px/1.5 Geist,system-ui,sans-serif;color:var(--ink);background:#fff;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2{letter-spacing:-.035em;line-height:1.03;font-weight:700;text-wrap:balance}
+h1{font-size:clamp(44px,12.6vw,84px)}h2{font-size:clamp(35px,9.4vw,60px)}h3{font-size:20px;line-height:1.25;letter-spacing:-.01em}
+button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
+:focus-visible{outline:3px solid #B87BDC;outline-offset:3px}
+.w{max-width:1160px;margin:auto;padding:0 20px}
+section{padding:76px 0}
+.btn{display:flex;align-items:center;justify-content:center;min-height:60px;padding:0 28px;border-radius:16px;background:var(--go);background:#0B8159;color:#fff;font-weight:650;font-size:19px;text-decoration:none;position:relative;overflow:hidden;transition:transform .2s var(--ease)}
+.btn:active{transform:scale(.97)}
+.btn::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 40%,#ffffff55 50%,transparent 60%);transform:translateX(-100%);animation:shine 5s 2s infinite}
+@keyframes shine{0%{transform:translateX(-100%)}22%,100%{transform:translateX(100%)}}
+/* hero */
+.hero{position:relative;min-height:100svh;background:var(--plum);color:#fff;display:flex;flex-direction:column;padding:0;overflow:hidden}
+.film{position:absolute;inset:0 0 22% 0;overflow:hidden}
+.film video{width:100%;height:100%;object-fit:cover;object-position:50% 20%;animation:push 16s ease-out both}
+@keyframes push{from{transform:scale(1.12)}to{transform:scale(1)}}
+.film::after{content:"";position:absolute;inset:0;background:linear-gradient(#24143299 0,#24143200 22%,#24143200 38%,#241432d9 78%,var(--plum) 100%)}
+.top{position:relative;display:flex;justify-content:space-between;align-items:center;padding:calc(18px + env(safe-area-inset-top)) 20px 18px}
+.top img{height:28px;filter:brightness(0) invert(1)}
+.pause{width:44px;height:44px;border-radius:50%;background:#24143299;display:grid;place-items:center}
+.pitch{position:relative;margin-top:auto;padding:0 20px 28px;display:grid;gap:16px}
+.pitch p{font-size:18px;color:#EADFF2;max-width:34ch}
+.line{display:block;overflow:hidden;padding-bottom:.09em;margin-bottom:-.09em}.line>span{display:block}
+.js .line>span{animation:rise .9s var(--ease) both}.js .line:nth-child(2)>span{animation-delay:.12s}
+.js .late{animation:fade .8s .45s both}
+@keyframes rise{from{transform:translateY(105%)}}@keyframes fade{from{opacity:0;transform:translateY(14px)}}
+.pitch small{font-size:15px;color:#D5C5E0}
+/* reveal */
+.js .rv{opacity:0;transform:translateY(28px);transition:opacity .7s,transform .8s var(--ease)}.js .rv.in{opacity:1;transform:none}
+/* symptoms */
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0 24px}
+.chip{min-height:54px;padding:0 20px;border-radius:27px;background:var(--pale);font-weight:600;font-size:18px;transition:background .25s,color .25s,transform .35s cubic-bezier(.3,1.8,.5,1)}
+.chip[aria-pressed=true]{background:var(--purple);color:#fff;transform:scale(1.04)}
+.reply{border-radius:24px;background:var(--plum);color:#fff;padding:26px 22px;display:grid;gap:18px}
+.reply output{font-size:23px;line-height:1.28;font-weight:600;letter-spacing:-.015em;min-height:3.9em;display:block}
+.reply output.sw{animation:fade .45s var(--ease)}
+.dots{display:flex;gap:6px}.dots i{height:6px;flex:1;border-radius:3px;background:#ffffff2e;position:relative;overflow:hidden}
+.dots i::after{content:"";position:absolute;inset:0;background:#D9A8F5;transform:scaleX(0);transform-origin:left;transition:transform .45s var(--ease)}.dots i.on::after{transform:none}
+/* curve */
+.curve{background:var(--purple);color:#fff}
+.curve p{color:#F6EBFC;max-width:46ch;margin-top:16px;font-size:18px}
+.curve svg{width:100%;display:block;margin-top:26px;overflow:visible}
+.js .draw{stroke-dasharray:1;stroke-dashoffset:1}.js .in .draw{transition:stroke-dashoffset 2.2s cubic-bezier(.5,0,.2,1);stroke-dashoffset:0}
+.js .pop{opacity:0}.js .in .pop{opacity:1;transition:opacity .6s 1.1s}
+/* plans */
+.tabs{display:grid;grid-template-columns:1fr 1fr;background:var(--pale);border-radius:18px;padding:5px;position:relative;margin:28px 0 18px}
+.tabs::before{content:"";position:absolute;inset:5px auto 5px 5px;width:calc(50% - 5px);background:#fff;border-radius:14px;box-shadow:0 2px 10px #24143222;transition:transform .45s var(--ease)}
+.tabs.b::before{transform:translateX(100%)}
+.tabs button{position:relative;min-height:54px;font-weight:650;line-height:1.15;padding:6px}
+.price{font-size:clamp(88px,27vw,150px);font-weight:750;letter-spacing:-.06em;line-height:.95;font-variant-numeric:tabular-nums;color:var(--purple)}
+.per{font-size:19px;font-weight:600;margin:6px 0 20px}
+.rows div{display:flex;justify-content:space-between;gap:16px;padding:15px 0;border-top:1px solid var(--lilac)}.rows b{text-align:right}
+.note{color:var(--mut);margin:18px 0 22px}
+/* steps */
+.path{position:relative;margin-top:36px;padding-left:46px;display:grid;gap:38px}
+.path::before,.path i.fill{content:"";position:absolute;left:13px;top:8px;bottom:8px;width:4px;border-radius:2px;background:var(--lilac)}
+.path i.fill{background:var(--purple);transform-origin:top;transform:scaleY(var(--p,1))}
+.st{position:relative}.st::before{content:"";position:absolute;left:-41px;top:3px;width:14px;height:14px;box-sizing:content-box;border:4px solid var(--lilac);border-radius:50%;background:#fff;transition:.4s}
+.st.on::before{border-color:var(--purple);background:var(--purple)}
+.st p{color:var(--mut);margin-top:5px}
+.duo{display:grid;gap:36px}.duo img{width:100%;border-radius:26px;display:block;aspect-ratio:4/5;object-fit:cover;object-position:50% 30%}
+.imgw{position:relative;overflow:hidden;border-radius:26px}.imgw img{transform:translateY(var(--y,0)) scale(1.1)}
+/* faq */
+.faq{background:var(--pale)}
+details{border-top:1px solid #D7C3E6}details:last-of-type{border-bottom:1px solid #D7C3E6}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:14px;padding:21px 0;font-weight:650;font-size:19px;line-height:1.3}
+summary::-webkit-details-marker{display:none}summary::after{content:"";flex:none;width:11px;height:11px;border:solid var(--purple);border-width:0 3px 3px 0;transform:rotate(45deg);transition:transform .3s}
+details[open] summary::after{transform:rotate(-135deg)}details p{padding:0 0 22px;color:var(--mut)}details[open] p{animation:fade .4s}
+/* intake */
+#start{background:var(--plum);color:#fff;scroll-margin-top:0}
+/* height comes from Tellescope's postMessage; this is only the fallback before it arrives */
+#intake{border:0;display:block;width:100%;height:1100px;margin-top:26px;background:#fff;border-radius:20px}
+.cap{position:absolute;z-index:1;left:10px;bottom:10px;background:#fff;color:var(--ink);font-size:13px;line-height:17px;padding:4px 8px;border-radius:6px}
+footer{background:var(--plum);color:#CDBCD9;font-size:15px;padding:0 0 calc(48px + env(safe-area-inset-bottom))}footer a{color:#fff}footer p{max-width:80ch}footer p+p{margin-top:12px}
+.bar{position:fixed;inset:auto 0 0;z-index:9;background:#fff;box-shadow:0 -6px 26px #24143226;padding:11px 16px calc(11px + env(safe-area-inset-bottom));display:flex;align-items:center;justify-content:space-between;gap:12px;transform:translateY(115%);visibility:hidden;transition:transform .45s var(--ease),visibility .45s}
+.bar.show{transform:none;visibility:visible}.bar b{display:block;font-size:19px;line-height:1.2}.bar small{color:var(--mut);font-size:14px}.bar .btn{min-height:50px;font-size:17px;padding:0 20px;border-radius:13px}
+@media(max-width:899px) and (max-height:700px){h1{font-size:40px}}
+@media(min-width:900px){
+section{padding:120px 0}.w{padding:0 40px}
+.hero{min-height:min(100svh,860px)}.film{inset:0 0 0 46%}.film video{object-position:50% 25%}
+.film::after{background:linear-gradient(90deg,var(--plum) 0,#24143200 34%)}
+.top,.pitch{width:100%;max-width:1160px;margin-inline:auto;padding-inline:40px}.top img{height:36px}
+.pitch{margin-block:auto;gap:24px;padding-bottom:80px}.pitch>*{max-width:560px}.pitch p{font-size:21px}.btn{justify-self:start}
+.duo{grid-template-columns:1fr 1fr;gap:80px;align-items:center}.duo.t{align-items:start}
+.chip:hover{background:var(--lilac)}.chip[aria-pressed=true]:hover{background:var(--purple)}.reply{padding:40px}.reply output{font-size:28px}
+.btn:hover{transform:translateY(-2px)}.bar{padding-inline:max(40px,calc((100% - 1080px)/2))}.curve p{font-size:20px}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.js .rv,.js .pop{opacity:1;transform:none}.js .draw{stroke-dashoffset:0}.imgw img{transform:none}}
+</style><script>document.documentElement.classList.add('js')</script></head>
+<body data-variant="a3">
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-N7ZG3PT8" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<header class="hero" id="hero">
+ <div class="film"><video id="vid" src="/lp/assets/film-3.mp4" poster="/lp/assets/film-3.jpg" autoplay muted loop playsinline aria-hidden="true"></video></div>
+ <div class="top"><img src="/logo-color.png" alt="DirectCare AI"><button class="pause" id="pause" aria-label="Pause video"><svg width="16" height="16" viewBox="0 0 16 16" fill="#fff"><path id="picon" d="M3 2h3v12H3zM10 2h3v12h-3z"/></svg></button></div>
+ <div class="pitch">
+  <h1><span class="line"><span>Is it age?</span></span><span class="line"><span>Or is it low T?</span></span></h1>
+  <p class="late">Low energy and low drive have many causes. Lab work and a licensed clinician can help you find yours.</p>
+  <a class="btn late" href="#check" data-cta="hero">Check my symptoms</a>
+  <small class="late">Free intake. Treatment from $169 every 4 weeks, plus $50 for first labs.</small>
+ </div>
+</header>
+<main>
+<section id="check"><div class="w duo">
+ <div class="rv"><h2>What’s changed lately?</h2>
+ <div class="chips" id="chips" data-heat-quiet></div></div>
+ <div class="reply rv"><div class="dots" id="dots" aria-hidden="true"></div>
+ <output id="say">Tap anything that sounds like you.</output>
+ <a class="btn" href="#start" data-cta="check">Start my free intake</a><small style="color:#CDBCD9">We don’t record which ones you tap.</small></div>
+</div></section>
+<section class="curve"><div class="w rv">
+ <h2>Your number moves all day.</h2>
+ <p>Testosterone usually peaks in the morning and falls by evening. That’s why the test is a morning blood draw, and why guessing from symptoms alone isn’t enough.</p>
+ <svg id="cv" role="img" aria-label="Illustration: testosterone peaks in the morning and falls through the evening"></svg>
+</div></section>
+<section><div class="w duo t">
+ <div class="rv"><h2>Two plans. Clear prices.</h2>
+ <div class="tabs" id="tabs" data-heat-quiet role="group" aria-label="Choose a plan"><button id="pa" aria-pressed="true">Testosterone</button><button id="pb" aria-pressed="false">Oral, not testosterone</button></div>
+ <p class="note" id="desc" style="margin:0"></p></div>
+ <div class="rv"><div class="price">$<span id="amt">169</span></div><p class="per">every 4 weeks</p>
+ <div class="rows"><div><span>First labs, one time</span><b>$50</b></div><div><span>First 4 weeks with labs</span><b id="tot">$219</b></div><div><span>Clinician messages</span><b>Included</b></div><div><span>Shipping, plain box</span><b>Included</b></div></div>
+ <p class="note">Renews every 4 weeks at the same price until you cancel. You pay after the intake, before a clinician reviews it. If they say no, your plan is refunded. The lab fee isn’t. Bloodwork isn’t included in the plan price. An optional wider lab panel is $196.</p>
+ <p class="note">These medications are compounded by a licensed US pharmacy. Compounded medications are not FDA-approved, and the FDA has not reviewed them for safety, effectiveness or quality.</p>
+ <a class="btn" href="#start" data-cta="price">Start my free intake</a></div>
+</div></section>
+<section style="padding-top:0"><div class="w duo">
+ <div class="imgw rv"><span class="cap">Illustration only.</span><img id="life" src="/lp/assets/life-3.jpg" width="800" height="1000" loading="lazy" alt="A man at his kitchen counter holding a prescription bottle"></div>
+ <div><h2 class="rv">From couch to clinician.</h2>
+ <div class="path" id="path"><i class="fill"></i>
+  <div class="st"><h3>Answer the intake</h3><p>Your symptoms and health history, on your phone. No waiting room.</p></div>
+  <div class="st"><h3>Choose a plan</h3><p>You pay here. If your answers rule you out first, you pay nothing.</p></div>
+  <div class="st"><h3>Labs, then a live visit</h3><p>Do your morning blood draw. Before testosterone is prescribed, you meet a doctor licensed in your state by live video. They go over your results and decide if treatment fits.</p></div>
+  <div class="st"><h3>Open a plain box</h3><p>If prescribed, a licensed US pharmacy ships it to your door.</p></div>
+ </div></div>
+</div></section>
+<section class="faq"><div class="w duo t"><h2 class="rv">The things men ask us first.</h2><div class="rv" data-heat-quiet>
+ <details><summary>Do I have to inject?</summary><p>Not always. Cream and oral options exist where they fit your health. Your clinician decides with you.</p></details>
+ <details><summary>Will it affect having kids?</summary><p>Testosterone can lower sperm count. If you want children, tell your clinician before you start. A different pathway may suit you better.</p></details>
+ <details><summary>What are the risks?</summary><p>Treatment can raise your red blood cell count, cause acne and affect fertility. It isn’t right for some men, including those with certain prostate or heart conditions. Regular labs check for problems.</p></details>
+ <details><summary>What if the clinician says no?</summary><p>Your plan is refunded. The $50 lab fee is not.</p></details>
+ <details><summary>Do I have to see a doctor?</summary><p>Yes, if you’re getting testosterone. You have a live video visit with a doctor before it’s prescribed.</p></details>
+ <details><summary>Can I cancel?</summary><p>Yes, anytime. Email contact@directcareai.com or call 888-298-6718 at least 72 hours before your next billing date.</p></details>
+</div></div></section>
+<section id="start" tabindex="-1" style="outline:0" aria-label="Start your evaluation"><div class="w" style="max-width:760px"><h2>Let’s find out.</h2><p style="margin-top:14px;font-size:18px;color:#EADFF2">The intake is free to complete. You pay when you choose a plan, before a clinician reviews it. Plans renew every 4 weeks until you cancel. Cancel by email or phone at least 72 hours before your next billing date.</p>
+ <iframe id="intake" src="https://business.tellescope.com/e/public/form?f=683872d1d3039feba26af038&amp;businessId=67fe9d4248c4ab911e8bdcd6&amp;nextFormId=&amp;publicIdentifier=&amp;customTypeId=&amp;orgIds=&amp;skipMatch=false&amp;autoStart=false&amp;sessionId=&amp;" title="Evaluation form" loading="eager" allow="clipboard-write; clipboard-read" referrerpolicy="no-referrer-when-downgrade"></iframe></div></section>
+</main>
+<footer><div class="w"><p>LegitScript certified. Treatment is available only if a US-licensed clinician finds it appropriate. Not available in all states. Individual results vary. Lab work is required before treatment begins. All medications are compounded. Compounded medications are not FDA-approved, and the FDA has not reviewed them for safety, effectiveness or quality.</p>
+<p>Hormone therapy carries risks and is not a treatment for aging. It can affect fertility, so testosterone is generally not appropriate for men trying to conceive.</p>
+<p>If you have a side effect, stop and contact your clinician. Report it to us at <a href="mailto:support@directcare.ai">support@directcare.ai</a>, or to the FDA at <a href="https://www.fda.gov/safety/medwatch-fda-safety-information-and-adverse-event-reporting-program" target="_blank" rel="noopener noreferrer">MedWatch</a> or 1-800-FDA-1088.</p>
+<p>Video and photos are for illustration only.</p>
+<p><a href="/privacy-policy">Privacy</a> &middot; <a href="/terms-and-conditions">Terms</a> &middot; DirectCare AI, 1489 W. Palmetto Park Road, Suite 500, Boca Raton, FL 33486</p></div></footer>
+<div class="bar" id="bar"><div><b>From $169</b><small>every 4 weeks, plus $50 first labs</small></div><a class="btn" href="#start" data-cta="sticky">Start free</a></div>
+<script>
+{
+const $=i=>document.getElementById(i),calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+// symptoms: display only, never recorded
+const S=['Low energy','Lower sex drive','Weaker erections','Losing muscle','Low mood','Poor sleep'];
+$('chips').innerHTML=S.map(s=>`<button class="chip" aria-pressed="false">${s}</button>`).join('');
+$('dots').innerHTML=S.map(()=>'<i></i>').join('');
+$('chips').onclick=e=>{const b=e.target.closest('.chip');if(!b)return;b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!='true');
+ const n=document.querySelectorAll('.chip[aria-pressed=true]').length,o=$('say');[...$('dots').children].forEach((d,i)=>d.classList.toggle('on',i<n));
+ o.textContent=n==0?'Tap anything that sounds like you.':n==1?'One sign can have many causes. Lab work helps narrow it down.':n+' signs together are worth checking. They can have many causes, so lab work comes before any prescription.';
+ o.classList.remove('sw');void o.offsetWidth;o.classList.add('sw')};
+// curve
+const draw=()=>{const v=$('cv'),W=v.clientWidth,m=W<600,H=m?230:320;if(!W)return;v.setAttribute('viewBox',`0 0 ${W} ${H}`);v.style.height=H+'px';
+ const px=W*.2,py=44,b=H-56,d=`M0 ${H*.5}C${W*.08} ${H*.38} ${W*.12} ${py} ${px} ${py}S${W*.55} ${b-10} ${W*.76} ${b-6}S${W*.94} ${b-24} ${W} ${H*.56}`;
+ v.innerHTML=`<path class="pop" d="${d}L${W} ${H-34}L0 ${H-34}Z" fill="#fff" opacity=".13" style="fill-opacity:.13"/><path class="draw" pathLength="1" d="${d}" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/><g class="pop"><circle cx="${px}" cy="${py}" r="10" fill="#241432" stroke="#fff" stroke-width="4"/><text x="${px+20}" y="${py-10}" fill="#fff" font-size="${m?18:22}" font-weight="650">Morning draw</text></g><g fill="#F6EBFC" font-size="15"><text x="0" y="${H-8}">6 am</text><text x="${W*.5}" y="${H-8}" text-anchor="middle">Evening</text><text x="${W}" y="${H-8}" text-anchor="end">6 am</text></g>`};
+draw();const sizeWatch=new ResizeObserver(draw);sizeWatch.observe($('cv'));
+// plans
+const D=['Injection, cream or oral. Your clinician helps choose what fits.','For men who want to avoid testosterone itself. It is meant to signal your body to make its own. Results vary, and a clinician decides if it fits.'];let cur=169,raf;
+const pick=k=>{$('tabs').classList.toggle('b',k==1);$('pa').setAttribute('aria-pressed',k==0);$('pb').setAttribute('aria-pressed',k==1);$('desc').textContent=D[k];
+ const to=k?189:169,from=cur,t0=performance.now();$('tot').textContent='$'+(to+50);cancelAnimationFrame(raf);
+ const f=t=>{const q=calm?1:Math.min(1,Math.max(0,(t-t0)/500));cur=Math.round(from+(to-from)*(1-(1-q)**3));$('amt').textContent=cur;if(q<1)raf=requestAnimationFrame(f)};f(t0+(calm?500:0));if(!calm)raf=requestAnimationFrame(f)};
+$('pa').onclick=()=>pick(0);$('pb').onclick=()=>pick(1);pick(0);
+// reveal, sticky bar
+const seen=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');seen.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(e=>seen.observe(e));
+let past=false,atForm=false;const bar=()=>$('bar').classList.toggle('show',past&&!atForm);
+const heroWatch=new IntersectionObserver(([e])=>{past=!e.isIntersecting;bar()});heroWatch.observe($('hero'));
+const formWatch=new IntersectionObserver(([e])=>{atForm=e.isIntersecting||e.boundingClientRect.top<0;bar()});formWatch.observe($('start'));
+// scroll-linked path and photo
+const steps=[...document.querySelectorAll('.st')];let tick=0;
+const onS=()=>{tick=0;const h=innerHeight,r=$('path').getBoundingClientRect(),p=calm?1:Math.max(0,Math.min(1,(h*.62-r.top)/r.height));$('path').style.setProperty('--p',p);
+ steps.forEach(s=>s.classList.toggle('on',calm||s.getBoundingClientRect().top<h*.62));
+ if(!calm){const q=$('life').parentNode.getBoundingClientRect();$('life').style.setProperty('--y',Math.max(-4,Math.min(4,(q.top+q.height/2-h/2)/h*-8))+'%')}};
+addEventListener('scroll',()=>{if(!tick)tick=requestAnimationFrame(onS)},{passive:true});onS();
+// video
+const V=$('vid'),ic=()=>{$('picon').setAttribute('d',V.paused?'M4 2l10 6-10 6z':'M3 2h3v12H3zM10 2h3v12h-3z');$('pause').setAttribute('aria-label',V.paused?'Play video':'Pause video')};
+V.onplay=V.onpause=ic;$('pause').onclick=()=>V.paused?V.play().catch(()=>{}):V.pause();if(calm){V.removeAttribute('autoplay');V.pause();ic()}
+// intake: same events as lp/a1. What was tapped is never part of any event.
+const FORM='https://business.tellescope.com',frame=$('intake'),start=$('start'),sent={};
+const dl=(event,extra)=>{(window.dataLayer=window.dataLayer||[]).push({event,variant:document.body.dataset.variant,...extra})};
+const once=ev=>{if(!sent[ev]){sent[ev]=1;dl(ev)}};
+dl('lp_view');
+document.addEventListener('click',ev=>{const a=ev.target.closest&&ev.target.closest('a[data-cta]');if(!a)return;
+ ev.preventDefault();dl('cta_click',{placement:a.dataset.cta});const to=document.querySelector(a.getAttribute('href'));
+ to.scrollIntoView({behavior:calm?'auto':'smooth',block:'start'});if(to===start){start.focus({preventScroll:true});once('intake_start')}});
+new IntersectionObserver((es,o)=>{if(es[es.length-1].isIntersecting){once('intake_start');o.disconnect()}},{rootMargin:'0px 0px -45% 0px'}).observe(frame);
+addEventListener('message',ev=>{if(ev.origin!==FORM||ev.source!==frame.contentWindow)return;let d=ev.data;
+ if(typeof d==='string'){if(d.toLowerCase().includes('submit'))once('intake_lead');try{d=JSON.parse(d)}catch{return}}
+ if(!d||typeof d!=='object')return;
+ if(d.type==='height'&&+d.height>0)frame.style.height=Math.min(Math.max(+d.height+32,420),6000)+'px';
+ if(d.type==='submit'||d.submitted)once('intake_lead');
+ if(d.type==='continue_to_payment')once('continue_to_payment')});
+}
+</script></body></html>

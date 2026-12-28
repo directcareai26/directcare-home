@@ -172,7 +172,7 @@ Source: https://www.directcare.ai/lifestyle
 
 ### From intake to ready in days.
 
- No appointments, no awkward conversations. A real clinician reviews everything. You only pay if you're approved and decide to start.
+ No appointments, no awkward conversations. A real clinician reviews everything. You pay after you finish the intake and choose a plan, before a clinician reviews it. If the clinician says no, you get a full refund.
 
  ![Couple embracing in a candlelit bedroom]
 
@@ -218,7 +218,7 @@ Source: https://www.directcare.ai/lifestyle
  Knowing your numbers is smart in the lifestyle. Our blood panels cover 63 to 88 biomarkers including hormones and sexual-health markers, with clinician interpretation and a personalized plan. We're a wellness platform. For comprehensive STI screening, your clinician can advise on the right testing and timing.
 
  Do I need insurance, or a referral?
- Neither. DirectCare AI is cash-pay and fully online. No insurance, no referral, no waiting rooms. You only pay if a clinician approves your protocol and you decide to start.
+ Neither. DirectCare AI is cash-pay and fully online. No insurance, no referral, no waiting rooms. You pay after you finish the intake and choose a plan, before a clinician reviews it. If the clinician says no, you get a full refund.
 
  Where the lifestyle connects
 
@@ -231,7 +231,7 @@ Source: https://www.directcare.ai/lifestyle
 ### Show up ready.
 Leave them talking.
 
- A five-minute private intake. A US-licensed clinician builds your protocol. Plain, unmarked shipping to your door. No charge unless you qualify and decide to start.
+ A five-minute private intake. A US-licensed clinician builds your protocol. Plain, unmarked shipping to your door. Full refund if a clinician says no.
 
  Explore the lineup →
  [See care for both of you →](https://www.directcare.ai/together)

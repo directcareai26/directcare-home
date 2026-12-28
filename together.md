@@ -181,7 +181,7 @@ Source: https://www.directcare.ai/together
  No relationship status check. And no shared accounts. Each adult signs up independently with their own private profile, their own billing, their own clinician. The "together" framing is just so couples can find the right products for both partners on one site instead of bouncing between competing clinics.
 
  What if only one of us qualifies?
- You're only charged if a clinician approves your protocol. The free evaluation is genuinely free. If one of you isn't a fit for the protocol you applied for, we'll tell you why and often suggest a better path. Different protocol, lab workup first, or in-person referral. The other partner's plan continues independently.
+ You pay after you finish the intake and choose a plan, before a clinician reviews it. If the clinician says no, you get a full refund. The free evaluation is genuinely free. If one of you isn't a fit for the protocol you applied for, we'll tell you why and often suggest a better path. Different protocol, lab workup first, or in-person referral. The other partner's plan continues independently.
 
  Can we share refills or medications?
  No. Each protocol is prescribed individually based on each partner's labs and history. Sharing prescription medications isn't safe or legal. Refill schedules can be coordinated so packages arrive together, though.
@@ -194,7 +194,7 @@ Source: https://www.directcare.ai/together
 ### Two intakes.
 One household. Built around both of you.
 
- Each partner takes their own private 5-minute intake. A US-licensed clinician reviews each file independently. Add blood labs when you're ready to see your individual picture. No charge unless you qualify and decide to start.
+ Each partner takes their own private 5-minute intake. A US-licensed clinician reviews each file independently. Add blood labs when you're ready to see your individual picture. Full refund if a clinician says no.
 
  [Start her intake →](https://www.directcare.ai/hormone-replacement-therapy)
  [Start his intake →](https://www.directcare.ai/testosterone-replacement-therapy)

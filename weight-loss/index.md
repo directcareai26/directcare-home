@@ -145,7 +145,7 @@ You get a Care Coach.
 
  [Choose 52-Week →](https://www.directcare.ai/weight-loss/start)
 
- Pricing reflects the compounded medication, clinician care, Care Coaching, and shipping. **You are not charged until a US-licensed clinician approves your protocol.** Multi-week plans are billed as a single upfront payment. Monthly plan is billed each cycle, cancel anytime; refunds prorated for unshipped product.
+ Pricing reflects the compounded medication, clinician care, Care Coaching, and shipping. **You pay after you finish the intake and choose a plan, before a clinician reviews it. If the clinician says no, you get a full refund.** Multi-week plans are billed as a single upfront payment. Monthly plan is billed each cycle, cancel anytime; refunds prorated for unshipped product.
 
 ### Three things happen
 every time you meet your coach.
@@ -199,7 +199,7 @@ from intake to your door.
 
 #### Clinician review
 
- A US-licensed clinician reviews your profile and decides if compounded tirzepatide is appropriate, or tells you honestly if it isn't. No charge if you don't qualify.
+ A US-licensed clinician reviews your profile and decides if compounded tirzepatide is appropriate, or tells you honestly if it isn't. Full refund if a clinician says no.
 
  03
 
@@ -227,7 +227,7 @@ from intake to your door.
 
 ##### Still have a question?
 
- Take the 2-minute eligibility check. A US-licensed clinician will review and follow up, no charge if you don't qualify.
+ Take the 2-minute eligibility check. A US-licensed clinician will review and follow up. Full refund if the clinician says no.
 
  [Start free evaluation →](https://www.directcare.ai/weight-loss/start)
 

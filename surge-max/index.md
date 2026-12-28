@@ -143,7 +143,7 @@ Your treatment shouldn't either.
  →
 
  See If SURGE MAX Is Right For You →
- 60-second check · No charge if you don't qualify
+ 60-second check · Full refund if a clinician says no
 
  The SURGE MAX Advantage
 
@@ -230,7 +230,7 @@ Your treatment shouldn't either.
 
 #### Great news. Let's get you matched.
 
- A US-licensed DirectCare AI clinician will review your full evaluation and determine if SURGE MAX is right for you. **No charge if you don't qualify.**
+ A US-licensed DirectCare AI clinician will review your full evaluation and determine if SURGE MAX is right for you. **Full refund if a clinician says no.**
 
  [Continue to Free Evaluation →](https://www.directcare.ai/surge-max/start)
 
@@ -289,7 +289,7 @@ Your treatment shouldn't either.
 - Free Rush Shipping
 
  [See If You Qualify →](https://www.directcare.ai/surge-max/start)
- If you don't qualify, you don't pay. Guaranteed.
+ Full refund if a clinician says no.
 
  4 MECHANISMS in one dose · Stronger · Faster · Longer · Clinician review and shipping included. No insurance, no pharmacy lines.
 
@@ -345,12 +345,12 @@ Your treatment shouldn't either.
  Contraindications: nitrate medications, severe cardiovascular disease (recent heart attack or stroke), retinitis pigmentosa, severe liver disease (Child-Pugh class C), uncontrolled hypertension, severe hypotension, or known hypersensitivity to any active ingredient.
 
  How much does Surge Max cost?
- SURGE MAX is $179 for a 10-pack ($17.90 per dose). Go Long is $149 for a 12-pack ($12.42 per dose) and Daily Boost is $119 for a 28-pack ($4.25 per day). Every price is the complete program price and includes clinician review and free shipping — there is no separate membership fee. The clinician intake and review are free; you only pay when you order.
+ SURGE MAX is $179 for a 10-pack ($17.90 per dose). Go Long is $149 for a 12-pack ($12.42 per dose) and Daily Boost is $119 for a 28-pack ($4.25 per day). Every price is the complete program price and includes clinician review and free shipping — there is no separate membership fee. The intake is free. You pay after you finish the intake and choose a plan, before a clinician reviews it. If the clinician says no, you get a full refund.
 
  Is my purchase discreet?
  Yes. Shipments use unmarked outer packaging with the return address showing a generic name (no DirectCare AI branding, no medical descriptors). Billing on your card appears as a generic merchant name.
 
  $17.90/dose · 10-pack $179
- No charge if you don't qualify
+ Full refund if a clinician says no
 
  [Get Started →](https://www.directcare.ai/surge-max/start)

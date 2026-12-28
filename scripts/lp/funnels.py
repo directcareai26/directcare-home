@@ -1081,13 +1081,13 @@ PRODUCTS += [{
   "f2": {
     "title": "TRT — $169 every 4 weeks",
     "desc": "$169 every 4 weeks with clinician review, refills and shipping included. Initial labs $50.",
-    "h1": "$169 every 4 weeks,<br>everything included.",
+    "h1": "$169 every 4 weeks.<br>Labs are $50.",
     "lede": ("Your protocol, your clinician, your refills and free shipping in one price. Initial labs are "
              "$50, and there is no membership fee."),
     "quiz_q": "See if you qualify in about five minutes",
     "steps": [
-      ("Answer the evaluation", "About five minutes on your phone. No video visit, no waiting room."),
-      ("Labs, then a clinician reviews", "Initial labs are $50. A clinician licensed in your state reads them before anything is prescribed."),
+      ("Answer the evaluation", "About five minutes on your phone. No waiting room."),
+      ("Labs, then a live visit", "Initial labs are $50. Before testosterone is prescribed, a doctor licensed in your state goes over them with you by live video."),
       ("It ships free", "From a licensed US pharmacy, plain and unmarked, with refills included."),
     ],
     "compare_us": ("$169 every 4 weeks covers the protocol, clinician care, refills and shipping. Initial labs "

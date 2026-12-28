@@ -128,7 +128,7 @@ Your Results
  [Start your testosterone evaluation](https://www.directcare.ai/testosterone-replacement-therapy/start)
  ~ 2 min · Free · Reviewed within 24 hrs · No obligation
 
- **Free evaluation.** You pay after you finish the intake and choose a plan, before a clinician reviews it. If the clinician says no, your plan is refunded. The $50 lab fee is not refundable. Cancel anytime. Pricing covers the medication, clinician oversight, secure messaging, and shipping. In-person bloodwork is included with every TRT and enclomiphene subscription.
+ **Free evaluation.** You pay after you finish the intake and choose a plan, before a clinician reviews it. If the clinician says no, your plan is refunded. The $50 lab fee is not refundable. Cancel anytime. Pricing covers the medication, clinician oversight, secure messaging, and shipping. Bloodwork is not included: initial labs are $50. Testosterone also requires a live video visit with a doctor before it is prescribed.
 
 ### Am I a Candidate?
 

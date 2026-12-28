@@ -82,13 +82,13 @@ Provider Network
 
 #### Bloodwork
 
- Use existing labs or get an at-home / local draw, ordered by your clinician.
+ Use existing labs or get an at-home / local draw, ordered by your clinician. Initial labs are $50.
 
  03
 
-#### Clinician review
+#### Live visit with a doctor
 
- A US-licensed clinician reviews labs and decides if TRT is right for you.
+ For testosterone, a licensed doctor meets you by live video, reviews your labs and decides if TRT is right for you.
 
  04
 
@@ -164,7 +164,7 @@ Provider Network
  [Start your testosterone evaluation](https://www.directcare.ai/testosterone-replacement-therapy/start)
  ~ 2 min · Free · Reviewed within 24 hrs · No obligation
 
- **Free evaluation.** You pay after you finish the intake and choose a plan, before a clinician reviews it. If the clinician says no, your plan is refunded. The $50 lab fee is not refundable. Cancel anytime. Pricing covers the medication, clinician oversight, secure messaging, and shipping. In-person bloodwork is included with every TRT and enclomiphene subscription.
+ **Free evaluation.** You pay after you finish the intake and choose a plan, before a clinician reviews it. If the clinician says no, your plan is refunded. The $50 lab fee is not refundable. Cancel anytime. Pricing covers the medication, clinician oversight, secure messaging, and shipping. Bloodwork is not included: initial labs are $50. Testosterone also requires a live video visit with a doctor before it is prescribed.
 
  What to expect
 

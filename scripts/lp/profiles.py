@@ -1,5 +1,7 @@
 # -*- coding: utf-8 -*-
-# Ad landing pages written for ONE customer profile each (2026-12-28). a1 = hair, a2 = menopause.
+# Ad landing pages written for ONE customer profile each (2026-12-28). a1 = hair.
+# a2 (MENO below) was replaced by the hand-edited lp/a4 on 2026-12-28 (owner); /lp/a2 redirects there in
+# vercel.json. MENO is kept for its reviewed copy only and is no longer written. a3 = TRT, also hand-edited.
 #
 # funnels.py = one page per product angle. This file = one page per customer. Edit HERE, never the HTML.
 # Design: owner-reviewed Figma file "ICP Landing Pages - FH1 v3 + HRT" (Pxm5UP8TkD96CQKn04QVdx).
@@ -18,7 +20,7 @@
 #     programs sold together. The Tellescope forms cannot be changed; the page copy has to fit them.
 #   - No clinician or review section unless a clinician agrees or approved reviews exist (owner 2026-12-28).
 #
-#   python3 scripts/lp/profiles.py            # writes lp/a1/index.html and lp/a2/index.html
+#   python3 scripts/lp/profiles.py            # writes lp/a1/index.html
 #   python3 scripts/lp/profiles.py --check    # fails if the HTML on disk differs from this file
 
 import html
@@ -36,7 +38,7 @@ ADDRESS = 'DirectCare AI, 1489 W. Palmetto Park Road, Suite 500, Boca Raton, FL 
 TRUST = ['LegitScript certified', 'US-licensed clinicians', 'Private online evaluation', 'Free, plain shipping']
 COMP = 'Compounded medications are not FDA-approved and have not been evaluated by the FDA for safety, effectiveness or quality. Prescription products require an online consultation; a US-licensed clinician decides whether treatment is appropriate for you, and not every protocol is appropriate for every patient. Not available in all states. Individual results vary.'
 
-HAIR = dict(code='a1', other='a2', product='hair-loss-women', hero='hair-1', heropos='50% 50%', hero2='bottles',
+HAIR = dict(code='a1', other='a4', product='hair-loss-women', hero='hair-1', heropos='50% 50%', hero2='bottles',
   h1='Prescription hair care for midlife thinning.',
   sub='A wider part. A smaller ponytail. Tell a clinician licensed in your state what has changed, and find out whether treatment fits.',
   price='From $59 a month on the 24-week plan, $354 up front. Free to see if you qualify.', q='What are you noticing?',
@@ -394,7 +396,7 @@ def page(p):
 
 def main():
     stale = []
-    for p in (HAIR, MENO):
+    for p in (HAIR,):
         out = F.OUT / p['code'] / 'index.html'
         text = page(p)
         if '--check' in sys.argv:

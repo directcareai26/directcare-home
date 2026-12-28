@@ -67,8 +67,6 @@ Source: https://www.directcare.ai/lifestyle
 
  For lower drive, dryness, or arousal that won't catch up to the moment. Lab-driven and physician-titrated.
 
-- Low-dose testosterone for libido & sensitivity
-
 - Bioidentical estradiol + progesterone balance
 
 - PT-141 (bremelanotide) for desire on demand
@@ -77,7 +75,7 @@ Source: https://www.directcare.ai/lifestyle
 
 - Private clinician messaging anytime
 
- From $89 /mo
+ From $199 / 12 weeks
 
  [Start her intake →](https://www.directcare.ai/hormone-replacement-therapy)
 
@@ -133,9 +131,9 @@ Source: https://www.directcare.ai/lifestyle
  Drive, energy, stamina and recovery. Labs included, dose titrated to your bloodwork.
  $169–$189 /mo](https://www.directcare.ai/testosterone-replacement-therapy)
  [Her · Libido
- HRT & Female T
- Bioidentical hormones + low-dose testosterone for libido, arousal, energy and comfort.
- From $89 /mo](https://www.directcare.ai/hormone-replacement-therapy)
+ Hormone therapy (HRT)
+ Bioidentical hormones for menopause symptoms, prescribed by a clinician if they fit.
+ From $199 / 12 weeks](https://www.directcare.ai/hormone-replacement-therapy)
  [Confidence
  Weight Loss (GLP-1)
  Compounded semaglutide & tirzepatide. Look the way you want to feel undressed.

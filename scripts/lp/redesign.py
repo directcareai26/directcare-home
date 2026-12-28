@@ -473,9 +473,7 @@ def plans(p, a, x):
     cards = ""
     for n, sub, price, k in p["plans"]:
         feat = k == x["feat_plan"]
-        tag = '<span class="tag">Most chosen</span>' if feat and x["theme"] == "linen" else ""
-        sub = sub.replace("Most chosen", "Through the skin")
-        cards += (f'<a class="plan{" feat" if feat else ""}" href="#intakeWrap" data-start data-cta="plan-{k}">{tag}'
+        cards += (f'<a class="plan{" feat" if feat else ""}" href="#intakeWrap" data-start data-cta="plan-{k}">'
                   f'<span class="name">{n}</span><span class="sub">{sub}</span>'
                   f'<span class="price">{price}</span><span class="go">Check if I qualify {ARROW}</span></a>')
     return f"""<section id="shelf"><div class="wrap">

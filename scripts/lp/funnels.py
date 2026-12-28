@@ -1160,27 +1160,27 @@ PRODUCTS += [{
  "band_img": "age-diverse-women",
  "card_img": "flatlay-of-women-s-protocol-bottles",
  "offer_name": "Hormone care program",
- "offer_price": "From $59/mo",
+ "offer_price": "From $178 / 12 weeks",
  "offer_sub": "Clinician review, refills and free shipping included",
- "price_from": "$59/mo",
+ "price_from": "$178 / 12 weeks",
  "price_label": "Hormone care program",
- "price_note": "Oral route $66 &middot; patch, cream, gel or insert $89 &middot; combined route $116 a month",
+ "price_note": "By mouth $199 &middot; patch, cream or gel $269 every 12 weeks",
  "eval_blurb": ("About five minutes. A US-licensed clinician reviews it within 24 hours &mdash; and if "
                 "treatment isn&rsquo;t appropriate for you, you are not charged."),
  "stat_time": "5 min",
  "included": [
    "<b>A clinician licensed in your state</b> reads your evaluation before anything is prescribed.",
-   "<b>A route that fits your life</b> &mdash; oral, patch, cream, gel or insert, where clinically appropriate.",
+   "<b>A route that fits your life</b> &mdash; oral, patch, cream or gel, where clinically appropriate.",
    "<b>Refills and free shipping</b> in plain, unmarked packaging.",
    "<b>$0 if you don&rsquo;t qualify.</b> The intake and clinician review are free.",
  ],
  "plans": [
-   ("Non-hormonal", "For women who can&rsquo;t or would rather not use hormones", "$59/mo", "nonhormonal"),
-   ("Patch, cream, gel or insert", "Most chosen", "$89/mo", "transdermal"),
-   ("Combined route", "Two-medication protocol", "$116/mo", "dual"),
+   ("Non-hormonal", "Every 12 weeks, about $59 every 4 weeks", "$178", "nonhormonal"),
+   ("Hormones by mouth", "Every 12 weeks, about $66 every 4 weeks", "$199", "oral"),
+   ("Patch, cream or gel", "Every 12 weeks, about $90 every 4 weeks", "$269", "transdermal"),
  ],
- "plans_note": ("An oral route is $66 a month and an additional protocol is available at $169 a month where "
-                "clinically appropriate. Bloodwork is optional at $196 for the 80+ biomarker panel. "
+ "plans_note": ("Plans are billed every 12 weeks at the price shown and renew automatically until you cancel. "
+                "Bloodwork is optional at $196 for the 80+ biomarker panel. "
                 "The intake and clinician review are free."),
  "disclaimer": (COMPOUNDED_LINE + CLINICIAN_LINE +
                 " Hormone therapy carries risks, including for women with a history of certain cancers, "
@@ -1189,7 +1189,7 @@ PRODUCTS += [{
  "angles": {
   "f1": {
     "title": "HRT — see if you qualify",
-    "desc": "Hormone care from $59 a month. Free evaluation, reviewed by a US-licensed clinician.",
+    "desc": "Hormone care from $178 every 12 weeks. Free evaluation, reviewed by a US-licensed clinician.",
     "h1": "You are not<br>imagining it.<br>And you&rsquo;re not stuck.",
     "lede": ("Night sweats, broken sleep, brain fog and a body that stopped responding are symptoms with "
              "options. A US-licensed clinician reviews your evaluation within 24 hours."),
@@ -1197,9 +1197,9 @@ PRODUCTS += [{
     "shelf_lede": "Pick a route and a clinician confirms what is appropriate for you.",
   },
   "f2": {
-    "title": "HRT — from $59 a month",
-    "desc": "$59 to $116 a month depending on route, with clinician review, refills and shipping included.",
-    "h1": "From $59 a month,<br>everything included.",
+    "title": "HRT — from $178 every 12 weeks",
+    "desc": "$178 to $269 every 12 weeks depending on route, with clinician review, refills and shipping included.",
+    "h1": "From $178 every<br>12 weeks,<br>everything included.",
     "lede": ("Your protocol, your clinician, your refills and free shipping in one price &mdash; including a "
              "non-hormonal route for women who can&rsquo;t or would rather not use hormones."),
     "quiz_q": "See if you qualify in about five minutes",
@@ -1208,39 +1208,39 @@ PRODUCTS += [{
       ("A clinician reviews it", "A clinician licensed in your state, usually within 24 hours. If it isn&rsquo;t appropriate for you, you are not charged."),
       ("It ships free", "From a licensed US pharmacy, plain and unmarked, with refills included."),
     ],
-    "compare_us": ("$59 to $116 a month by route, covering the protocol, clinician care, refills and shipping. "
+    "compare_us": ("$178 to $269 every 12 weeks by route, covering the protocol, clinician care, refills and shipping. "
                    "Bloodwork is optional at $196. No membership fee."),
     "compare_them": ("A membership fee, a separate consult charge, and a wait of weeks for an appointment that "
                      "lasts ten minutes."),
-    "shelf_h2": "Four routes, priced honestly",
+    "shelf_h2": "Three routes, priced honestly",
     "shelf_lede": "Which route is appropriate is a clinical decision made with you.",
   },
   "f3": {
-    "title": "HRT \u2014 four routes, one that fits",
-    "desc": "Oral, patch, cream, gel, insert or non-hormonal. Hormone care from $59 a month.",
+    "title": "HRT \u2014 three routes, one that fits",
+    "desc": "Oral, patch, cream, gel or non-hormonal. Hormone care from $178 every 12 weeks.",
     "pill": "Your options",
-    "h1": "Four routes.<br>One that fits<br>your life.",
+    "h1": "Three routes.<br>One that fits<br>your life.",
     "lede": ("A patch you change twice a week and a tablet you take daily are not the same decision. The "
              "route matters as much as the protocol."),
     "mech_h2": "How the routes differ",
     "mech": [
-      ("Through the skin", "Patch, cream, gel or insert &mdash; the most chosen route at $89 a month, and often preferred where a clinician wants to avoid first-pass metabolism."),
-      ("By mouth", "An oral route at $66 a month, for women who would rather take something daily than manage a patch."),
-      ("Without hormones", "A non-hormonal option at $59 a month, for women who can&rsquo;t use hormone therapy or would rather not."),
+      ("Through the skin", "Patch, cream or gel &mdash; $269 every 12 weeks, and often preferred where a clinician wants to avoid first-pass metabolism."),
+      ("By mouth", "An oral route at $199 every 12 weeks, for women who would rather take something daily than manage a patch."),
+      ("Without hormones", "A non-hormonal option at $178 every 12 weeks, for women who can&rsquo;t use hormone therapy or would rather not."),
     ],
     "shelf_h2": "What each route costs",
     "shelf_lede": "Clinician care, refills and shipping are included in every one.",
   },
   "f4": {
     "title": "HRT \u2014 which one sounds like you",
-    "desc": "Hormone care from $59 a month, reviewed by a US-licensed clinician within 24 hours.",
+    "desc": "Hormone care from $178 every 12 weeks, reviewed by a US-licensed clinician within 24 hours.",
     "h1": "Which one<br>sounds like you?",
     "lede": "Most women recognise themselves in one of these. A clinician confirms what is actually appropriate.",
     "quiz_q": "Not sure which? Start the evaluation.",
     "quotes_h2": "Which one sounds like you?",
     "quotes": [
-      ("I&rsquo;m awake at 3am, every night.", "Broken sleep and night sweats are among the most treatable symptoms. The most chosen route is $89 a month."),
-      ("I can&rsquo;t take hormones.", "There is a non-hormonal route at $59 a month for exactly this reason."),
+      ("I&rsquo;m awake at 3am, every night.", "Broken sleep and night sweats are among the most treatable symptoms. A patch, cream or gel is $269 every 12 weeks."),
+      ("I can&rsquo;t take hormones.", "There is a non-hormonal route at $178 every 12 weeks for exactly this reason."),
       ("I&rsquo;ve been told to wait it out.", "You don&rsquo;t have to. A clinician licensed in your state will read your evaluation within 24 hours."),
     ],
   },
@@ -1255,7 +1255,7 @@ PRODUCTS += [{
       ("What if I don&rsquo;t qualify?", "Then you pay nothing. Hormone therapy is not appropriate for everyone, and a clinician saying no is the system working as it should."),
       ("Isn&rsquo;t HRT risky?", "It carries real risks, and they depend on your history &mdash; including any history of certain cancers, blood clots, stroke or liver disease. That is exactly what the clinician review is for."),
       ("Is this legitimate?", "LegitScript-certified telehealth, clinicians licensed in your state, and a licensed US pharmacy. Records are held in a HIPAA-secure system."),
-      ("What if I can&rsquo;t use hormones?", "There is a non-hormonal route at $59 a month, and your clinician can talk you through what it does and doesn&rsquo;t address."),
+      ("What if I can&rsquo;t use hormones?", "There is a non-hormonal route at $178 every 12 weeks, and your clinician can talk you through what it does and doesn&rsquo;t address."),
     ],
     "shelf_h2": "Now the part that costs you nothing",
     "shelf_lede": "Start the evaluation, then pick a route only if a clinician prescribes.",
@@ -1413,7 +1413,7 @@ PRODUCTS.append({
  "card_img": "flatlay-of-women-s-protocol-bottles",
  "included": [
    "<b>A clinician licensed in your state</b> looks at the whole picture &mdash; hormones, sleep, energy and weight.",
-   "<b>A route that fits your life</b> &mdash; oral, patch, cream, gel or insert, or non-hormonal, where appropriate.",
+   "<b>A route that fits your life</b> &mdash; oral, patch, cream or gel, or non-hormonal, where appropriate.",
    "<b>Optional 80+ biomarker panel</b> ($196 once) so the plan starts from your numbers, not guesses.",
    "<b>$0 if you don&rsquo;t qualify.</b> The intake and clinician review are free.",
  ],
@@ -1428,9 +1428,9 @@ PRODUCTS.append({
     "shelf_lede": "Pick a route and a clinician confirms what is appropriate for you.",
   },
   "f2": {
-    "title": "Midlife hormone care — from $59 a month",
-    "desc": "Hormone care for women 40+ from $59 a month, with clinician review, refills and shipping included.",
-    "h1": "From $59 a month,<br>for the part diet<br>doesn&rsquo;t touch.",
+    "title": "Midlife hormone care — from $178 every 12 weeks",
+    "desc": "Hormone care for women 40+ from $178 every 12 weeks, with clinician review, refills and shipping included.",
+    "h1": "From $178 every<br>12 weeks,<br>for the part diet<br>doesn&rsquo;t touch.",
     "lede": ("Eating less and doing more cardio doesn&rsquo;t address hormones. Clinician care, refills and "
              "free shipping in one price &mdash; including a non-hormonal route."),
     "quiz_q": "See if you qualify in about five minutes",
@@ -1439,16 +1439,16 @@ PRODUCTS.append({
       ("A clinician reviews it", "A clinician licensed in your state, usually within 24 hours. If it isn&rsquo;t appropriate for you, you are not charged."),
       ("It ships free", "From a licensed US pharmacy, plain and unmarked, with refills included."),
     ],
-    "compare_us": ("$59 to $116 a month by route, covering clinician care, refills and shipping. Bloodwork is "
+    "compare_us": ("$178 to $269 every 12 weeks by route, covering clinician care, refills and shipping. Bloodwork is "
                    "optional at $196. No membership fee."),
     "compare_them": ("Another diet plan that ignores hormones, or a weeks-long wait for a ten-minute "
                      "appointment that ends with &ldquo;it&rsquo;s just your age.&rdquo;"),
-    "shelf_h2": "Four routes, priced honestly",
+    "shelf_h2": "Three routes, priced honestly",
     "shelf_lede": "Which route is appropriate is a clinical decision made with you.",
   },
   "f3": {
     "title": "Midlife weight gain — three things change at once",
-    "desc": "Estrogen, sleep and muscle all shift after 40. A clinician evaluates the hormonal side. From $59 a month.",
+    "desc": "Estrogen, sleep and muscle all shift after 40. A clinician evaluates the hormonal side. From $178 every 12 weeks.",
     "pill": "Why it changed",
     "h1": "Three things<br>changed at once.",
     "lede": ("Midlife weight gain is rarely one thing. Hormones, sleep and muscle all shift together, and "
@@ -1464,7 +1464,7 @@ PRODUCTS.append({
   },
   "f4": {
     "title": "Midlife hormone care — which one sounds like you",
-    "desc": "Hormone care for women 40+ from $59 a month, reviewed by a US-licensed clinician within 24 hours.",
+    "desc": "Hormone care for women 40+ from $178 every 12 weeks, reviewed by a US-licensed clinician within 24 hours.",
     "h1": "Which one<br>sounds like you?",
     "lede": "Most women recognise themselves in one of these. A clinician confirms what is actually appropriate.",
     "quiz_q": "Not sure which? Start the evaluation.",
@@ -1472,7 +1472,7 @@ PRODUCTS.append({
     "quotes": [
       ("Nothing changed, but my body did.", "Hormonal change is a real part of midlife weight. A clinician licensed in your state can evaluate it."),
       ("I&rsquo;m exhausted by 3pm.", "Energy crashes and broken sleep often travel together, and both are worth raising in your evaluation."),
-      ("I can&rsquo;t take hormones.", "There is a non-hormonal route at $59 a month for exactly this reason."),
+      ("I can&rsquo;t take hormones.", "There is a non-hormonal route at $178 every 12 weeks for exactly this reason."),
     ],
   },
   "f5": {
@@ -1486,7 +1486,7 @@ PRODUCTS.append({
       ("Will HRT make me lose weight?", "It isn&rsquo;t a weight-loss medication, and no one honest will promise that. It treats menopause symptoms such as sleep, hot flashes and energy, and your clinician will talk through what else fits your goals."),
       ("Isn&rsquo;t HRT risky?", "It carries real risks, and they depend on your history &mdash; including any history of certain cancers, blood clots, stroke or liver disease. That is exactly what the clinician review is for."),
       ("What if I don&rsquo;t qualify?", "Then you pay nothing. Hormone therapy is not appropriate for everyone, and a clinician saying no is the system working as it should."),
-      ("What if I can&rsquo;t use hormones?", "There is a non-hormonal route at $59 a month, and your clinician can talk you through what it does and doesn&rsquo;t address."),
+      ("What if I can&rsquo;t use hormones?", "There is a non-hormonal route at $178 every 12 weeks, and your clinician can talk you through what it does and doesn&rsquo;t address."),
     ],
     "shelf_h2": "Now the part that costs you nothing",
     "shelf_lede": "Start the evaluation, then pick a route only if a clinician prescribes.",

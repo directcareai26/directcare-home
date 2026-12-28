@@ -309,11 +309,9 @@ def page(p):
         # Stripe charges per 84 days, from the owner's Stripe screenshots 2026-12-28. The only six items sold:
         # desvenlafaxine, paroxetine $178; estradiol pill + progesterone $199; estradiol patch, cream, gel $269.
         # Progesterone added to a patch, cream or gel costs nothing extra (owner 2026-12-28).
-        # funnels.py still shows older rounded monthly prices plus a combined plan and an insert that are not sold.
         assert ours == {'$178', '$199', '$269'} and '$178' in p['price'], 'a2: prices differ from Stripe'
-    else:
-        assert {n[2] for n in prod['plans']} <= ours, f"{p['code']}: prices differ from funnels.py"
-        assert prod['price_from'].split('/')[0] in p['price'], p['code']
+    assert {n[2] for n in prod['plans']} <= ours, f"{p['code']}: prices differ from funnels.py"
+    assert prod['price_from'].split('/')[0].strip() in p['price'], p['code']
     src = (f"https://business.tellescope.com/e/public/form?f={prod['formid']}&businessId=67fe9d4248c4ab911e8bdcd6"
            "&nextFormId=&publicIdentifier=&customTypeId=&orgIds=&skipMatch=false&autoStart=false&sessionId=&")
     half = '(min-width:960px) 45vw, 100vw'

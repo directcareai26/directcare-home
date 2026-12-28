@@ -97,41 +97,29 @@ Science-backed. Clinician-guided. Personalized care.
 
  Transparent pricing
 
-### Five protocols, priced upfront.
+### Three options, priced upfront.
 
  No insurance billing, no surprise charges. Your clinician will recommend the protocol that fits your symptoms and history, you pay only if you qualify and decide to start.
 
- Oral · Entry
+ By mouth
 
 #### Estradiol pill + progesterone
 
- $66/ mo
+ $199/ 12 weeks
 
- Transdermal · Most chosen
+ On the skin or local
 
-#### Patch, cream, gel or insert + progesterone
+#### Patch, cream or gel, with progesterone if prescribed
 
- $89/ mo
-
- Dual route
-
-#### Dual-medication option
-
- $116/ mo
+ $269/ 12 weeks
 
  Non-hormonal
 
 #### Non-hormonal alternative
 
- $59/ mo
+ $178/ 12 weeks
 
- Add-on · Women's T
-
-#### Testosterone for women
-
- $169/ mo
-
- **Free evaluation.** No charge if you don't qualify. Cancel anytime. Pricing covers the medication, clinician oversight, secure messaging, and shipping, billed every 12 weeks at the monthly rate shown. Lab work, when indicated, is billed separately at member rates.
+ **Free evaluation.** No charge if you don't qualify. Cancel anytime. Pricing covers the medication, clinician oversight, secure messaging, and shipping, billed every 12 weeks at the price shown. Plans renew automatically until you cancel. Lab work, when indicated, is billed separately at member rates.
 
 ### Am I a Candidate?
 
@@ -231,7 +219,7 @@ Provider Network
  Estrogen has known effects on neuroinflammation and cerebral blood flow, and many women report subjective improvement in mental clarity on HRT. Randomized trials show modest improvements in verbal memory and processing speed in women who start HRT during the menopausal transition (KEEPS Cognitive Study 2015), though HRT is not approved for cognitive prevention.
 
  Is testosterone for women safe?
- Low-dose testosterone (typically 1-5 mg/day topical) is recommended by the Global Consensus on Testosterone Therapy for Women (2019) specifically for treating Hypoactive Sexual Desire Disorder (HSDD) in postmenopausal women. It is prescribed off-label since no female-specific testosterone product is FDA-approved in the U.S. We dose conservatively and re-check labs at 6-12 weeks.
+ Low-dose testosterone (typically 1-5 mg/day topical) is recommended by the Global Consensus on Testosterone Therapy for Women (2019) specifically for treating Hypoactive Sexual Desire Disorder (HSDD) in postmenopausal women. It is prescribed off-label since no female-specific testosterone product is FDA-approved in the U.S. It is not part of our menopause plans.
 
  Will I gain weight on HRT?
  HRT itself does not typically cause weight gain. The Women's Health Initiative showed similar weight changes in HRT vs. placebo groups. Many women find weight management easier once sleep, energy, and mood normalize on HRT.
@@ -249,7 +237,7 @@ Provider Network
  Contraindications include active or recent breast cancer, history of venous thromboembolism (DVT/PE), active liver disease, unexplained vaginal bleeding, known coronary heart disease, and recent stroke. Each is reviewed at intake. If HRT isn't appropriate for you, we offer non-hormonal symptom management.
 
  How much does HRT cost?
- HRT starts at $89/month depending on the specific protocol (number of medications, delivery method). Bloodwork is optional at $196 for the 80+ biomarker panel. The eligibility intake and clinician review are free — you only pay if you qualify and decide to start.
+ Treatment is billed every 12 weeks: $178 without hormones (about $59 every 4 weeks), $199 for hormones by mouth (about $66 every 4 weeks), or $269 for a patch, cream or gel (about $90 every 4 weeks). If your clinician prescribes progesterone with it, that is included. Bloodwork is optional at $196 for the 80+ biomarker panel. The eligibility intake and clinician review are free — you only pay if you qualify and decide to start.
 
  Can I take HRT with antidepressants?
  Yes, in most cases. HRT does not have major interactions with most SSRIs or SNRIs. In fact, some women on antidepressants for perimenopausal mood symptoms find they can reduce their antidepressant dose once HRT stabilizes their hormonal baseline. Always disclose all medications at intake.
@@ -257,7 +245,7 @@ Provider Network
  How long can I stay on HRT?
  Current NAMS guidance does not place an arbitrary time limit on HRT. The decision to continue is individualized — based on ongoing symptom relief, risk profile (including age, cardiovascular health, bone density), and patient preference. Annual reassessment with your clinician is standard.
 
- From $59/month · Free consultation
+ From $178 every 12 weeks · Free consultation
  No charge if you don't qualify
 
  [See if HRT is right for me →](https://www.directcare.ai/hormone-replacement-therapy/start)

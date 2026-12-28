@@ -473,8 +473,7 @@ def footer():
   <div class="wrap">
     <img src="{LOGO_D}" alt="DirectCare AI" style="width:150px;margin-bottom:14px">
     <p class="tiny">{COMPLIANCE}</p>
-    <p class="tiny"><a href="/privacy-policy">Privacy</a> &middot; <a href="/terms-and-conditions">Terms</a>
-      &middot; DirectCare AI, 30 N Gould St, STE N, Sheridan, WY 82801</p>
+    <p class="tiny"><a href="/privacy-policy">Privacy</a> &middot; <a href="/terms-and-conditions">Terms</a></p>
   </div>
 </footer>
 </body></html>"""

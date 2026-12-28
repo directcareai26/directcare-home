@@ -32,7 +32,6 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import funnels as F  # noqa: E402
 
 e = html.escape
-ADDRESS = 'DirectCare AI, 1489 W. Palmetto Park Road, Suite 500, Boca Raton, FL 33486'
 
 # ==================================================================== COPY ==
 TRUST = ['LegitScript certified', 'US-licensed clinicians', 'Private online evaluation', 'Free, plain shipping']
@@ -74,7 +73,7 @@ HAIR = dict(code='a1', other='a4', product='hair-loss-women', hero='hair-1', her
        ('What if I don’t qualify?', 'If your answers rule it out, you pay nothing. If you’ve chosen a plan and the clinician then decides it isn’t right for you, you get a full refund. Optional bloodwork is charged separately.')],
   intakep='Less than 5 minutes. A clinician licensed in your state reviews your answers. You pay nothing unless you qualify and choose a plan.', link=('Also having hot flashes or trouble sleeping?', 'See menopause care'),
   lastq='So, what are you noticing?', st='From $59/mo',
-  foot=[COMP + ' Regrowth takes months, varies from person to person, and is not guaranteed; treatment generally has to be continued to maintain any result. Some hair-loss treatments can seriously harm a developing baby and must not be used if you are pregnant, may become pregnant, or are breastfeeding. Photos are for illustration only and do not show patients.'])
+  foot=[COMP + ' Regrowth takes months, varies from person to person, and is not guaranteed; treatment generally has to be continued to maintain any result. Some hair-loss treatments can seriously harm a developing baby and must not be used if you are pregnant, may become pregnant, or are breastfeeding. Photos are for illustration only and do not show patients or the actual product.'])
 
 MENO = dict(code='a2', other='a1', product='hrt', hero='portrait-1', heropos='60% 20%', hero2='',
   h1='Treatment for perimenopause and menopause.',
@@ -112,7 +111,7 @@ MENO = dict(code='a2', other='a1', product='hrt', hero='portrait-1', heropos='60
        ('What if I don’t qualify?', 'If your answers rule it out, you pay nothing. If you’ve chosen a plan and the clinician then decides it isn’t right for you, you get a full refund. Optional bloodwork is charged separately.')],
   intakep='Less than 5 minutes. A clinician licensed in your state reviews your answers. You pay nothing unless you qualify and choose a plan.', link=('Mostly here about thinning hair?', 'See hair care'),
   lastq='So, what’s bothering you most?', st='$178 / 12 weeks',
-  foot=[COMP + ' Hormone therapy carries risks, including for women with a history of certain cancers, blood clots, stroke or liver disease, and is not appropriate for everyone. Discuss your full history with your clinician. Photos are for illustration only and do not show patients.'])
+  foot=[COMP + ' Hormone therapy carries risks, including for women with a history of certain cancers, blood clots, stroke or liver disease, and is not appropriate for everyone. Discuss your full history with your clinician. Photos are for illustration only and do not show patients or the actual product.'])
 
 # ==================================================================== PAGE ==
 CSS = """
@@ -317,15 +316,13 @@ def page(p):
     src = (f"https://business.tellescope.com/e/public/form?f={prod['formid']}&businessId=67fe9d4248c4ab911e8bdcd6"
            "&nextFormId=&publicIdentifier=&customTypeId=&orgIds=&skipMatch=false&autoStart=false&sessionId=&")
     half = '(min-width:960px) 45vw, 100vw'
-    illus = 'Illustration only. Not the actual product.'
-    person = 'Illustration only. Not a patient or a result.'
 
-    pics = shot(p['hero'], half, cls='a', pos=p['heropos'], cap=person, eager=True)
+    pics = shot(p['hero'], half, cls='a', pos=p['heropos'], eager=True)
     if p['hero2']:
-        pics += shot(p['hero2'], '(min-width:960px) 40vw, 34vw', cls='b', pos='50% 22%', cap=illus)
+        pics += shot(p['hero2'], '(min-width:960px) 40vw, 34vw', cls='b', pos='50% 22%')
     items = ''.join(f'<div class="li"><h3>{e(t)}</h3><p class="mut">{e(s)}</p></div>' for t, s in p['prod'])
     if p['prodpic']:
-        product = (f'<div class="two">{shot(p["prodpic"], half, "height:clamp(270px,43vw,620px)", cap=illus)}'
+        product = (f'<div class="two">{shot(p["prodpic"], half, "height:clamp(270px,43vw,620px)")}'
                    f'<div class="col" style="gap:24px"><h2>{e(p["prodh"])}</h2><div class="list">{items}</div></div></div>')
     else:
         product = f'<h2>{e(p["prodh"])}</h2><div class="list grid2">{items}</div><p class="mut">{e(p["prodnote"])}</p>'
@@ -371,7 +368,7 @@ def page(p):
 <ul class="trust">{ticks(p['trust'])}</ul>
 <section class="sec">{product}</section>
 <section class="sec tint"><div class="two story"><div class="col" style="gap:24px"><p class="pull">{e(p['pull'])}</p><h2 style="font-size:22px;line-height:30px;letter-spacing:-.2px;font-weight:600">{e(p['storyh'])}</h2>{story}</div>
-{shot(p['storypic'], half, 'height:clamp(300px,42vw,600px)', pos=p['storypos'], cap=person)}</div></section>
+{shot(p['storypic'], half, 'height:clamp(300px,42vw,600px)', pos=p['storypos'])}</div></section>
 <section class="sec"><h2>How it works</h2><ol class="three" style="list-style:none">{steps}</ol>
 {shot('delivery', '(min-width:1240px) 1200px, 100vw', 'height:clamp(260px,32vw,460px)', pos='50% 82%')}</section>
 <section class="sec tint"><div class="two top"><div class="col" style="gap:18px"><h2>{e(p['objh'])}</h2><p class="big">{e(p['objp'])}</p><p class="mut">{e(p['cant'])}</p></div>{table}</div></section>
@@ -385,8 +382,8 @@ def page(p):
 <section class="sec last" id="last">{ask(p, p['lastq'], 'last', 'h2')}</section>
 </main>
 <footer class="foot"><img src="/logo-color.png" alt="DirectCare AI"><p>{e(p['foot'][0])}</p>
-<p>Side effects: if you have a side effect, {'contact your clinician right away. Don’t stop a non-hormonal medicine suddenly without asking them first' if p['code'] == 'a2' else 'stop and contact your clinician'}. You can report it to us at <a href="mailto:support@directcare.ai">support@directcare.ai</a>, or to the FDA at <a href="https://www.fda.gov/safety/medwatch-fda-safety-information-and-adverse-event-reporting-program" target="_blank" rel="noopener noreferrer">MedWatch</a> or 1-800-FDA-1088. Tell your clinician if you are pregnant, planning to become pregnant, or breastfeeding.</p>
-<p><a href="/privacy-policy">Privacy</a> &middot; <a href="/terms-and-conditions">Terms</a> &middot; {e(ADDRESS)}</p></footer>
+<p>Side effects: if you have a side effect, {'contact your clinician right away. Don’t stop a non-hormonal medicine suddenly without asking them first' if p['code'] == 'a2' else 'stop and contact your clinician'}. You can report it to us at <a href="mailto:support@directcare.ai">support@directcare.ai</a>. Tell your clinician if you are pregnant, planning to become pregnant, or breastfeeding.</p>
+<p><a href="/privacy-policy">Privacy</a> &middot; <a href="/terms-and-conditions">Terms</a></p></footer>
 <div class="sticky" id="stickyBar"><div><b>{e(p['st'])}</b><span class="mut small">Free to check</span></div><a class="btn" href="#start" data-cta="sticky">See if I qualify</a></div>
 <script>{JS}</script>
 </body>

@@ -308,7 +308,7 @@ Save up to 80% on prescriptions with the DirectCare Pharmacy Card. [Get yours fr
 
 #### Sexual health, prescribed and discreet.
 
- Compounded sildenafil, tadalafil, and combination protocols. US-licensed clinician oversight. Shipped discreetly.
+ Compounded prescription ED treatments. US-licensed clinician oversight. Shipped discreetly.
 
  [See your options →](https://www.directcare.ai/surge-max)
 

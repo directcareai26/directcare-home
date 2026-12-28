@@ -85,7 +85,7 @@ Source: https://www.directcare.ai/lifestyle
 
  For performance that's reliable on demand and a sex drive that matches the room. Clinician-monitored.
 
-- 4-in-1 ED protocol: sildenafil, tadalafil & more
+- 4-in-1 ED protocol, prescribed online
 
 - Daily-low-dose option for "always ready"
 
@@ -111,7 +111,7 @@ Source: https://www.directcare.ai/lifestyle
 
  [Performance · ED
  Sexual Health
- 4-in-1 protocol: sildenafil, tadalafil & more. On-demand or daily-low-dose so you're always ready.
+ 4-in-1 ED protocol. On-demand or daily-low-dose so you're always ready.
  From $12 /dose](https://www.directcare.ai/surge-max)
  [Desire on demand
  PT-141 & Peptides

@@ -2,7 +2,7 @@
 
 > DirectCare AI is an AI-powered direct-to-patient telehealth platform delivering personalized, clinician-prescribed protocols across weight loss, hormones, sexual health, hair regrowth, supplements, blood labs, and chronic condition care. All treatments are reviewed by US-licensed clinicians, who decide whether treatment is appropriate. Programs that use bloodwork dose against the patient's own labs.
 
-DirectCare AI partners with US-licensed compounding pharmacies and clinical labs to deliver compounded medications (semaglutide, tirzepatide, testosterone, estradiol, progesterone, finasteride, minoxidil, tadalafil, sildenafil) and an 80+ biomarker hormone & longevity panel. Compounded medications are not FDA-approved as finished products; their active ingredients are individually FDA-approved.
+DirectCare AI partners with US-licensed compounding pharmacies and clinical labs to deliver compounded medications (semaglutide, tirzepatide, testosterone, estradiol, progesterone, finasteride, minoxidil, ED treatments) and an 80+ biomarker hormone & longevity panel. Compounded medications are not FDA-approved as finished products; their active ingredients are individually FDA-approved.
 
 ## Related sites (same company)
 - Corporate site for providers, health systems, employers and remote patient monitoring / chronic care management partners: https://corporate.directcare.ai/ (its own llms.txt: https://corporate.directcare.ai/llms.txt)
@@ -13,7 +13,7 @@ DirectCare AI partners with US-licensed compounding pharmacies and clinical labs
 - [Testosterone Replacement Therapy (TRT)](https://www.directcare.ai/testosterone-replacement-therapy): Injectable testosterone cypionate, oral testosterone undecanoate, and natural-pathway enclomiphene protocols, dose-titrated to bloodwork.
 - [Hormone Replacement Therapy (HRT)](https://www.directcare.ai/hormone-replacement-therapy): Bioidentical estradiol, progesterone, and (where a clinician decides it is right) low-dose testosterone for women in their 40s and beyond.
 - [Weight Loss (GLP-1)](https://www.directcare.ai/weight-loss): Compounded semaglutide and tirzepatide for sustainable weight loss with clinician oversight.
-- [Sexual Health (Surge Max)](https://www.directcare.ai/surge-max): Compounded sildenafil, tadalafil, and combination protocols.
+- [Sexual Health (Surge Max)](https://www.directcare.ai/surge-max): Compounded prescription ED treatments: Surge Max, Go Long and Daily Boost.
 - [Hair Regrowth — Men](https://www.directcare.ai/mens-hair-loss): Topical and oral finasteride/dutasteride and minoxidil protocols.
 - [Hair Regrowth — Women](https://www.directcare.ai/womans-hair-loss): Hormonal-panel-driven hair-loss protocols for women.
 - [Blood Labs](https://www.directcare.ai/blood-test): Clinician-ordered 80+ biomarker panel with a plain-English roadmap, $196.

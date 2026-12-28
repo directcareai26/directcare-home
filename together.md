@@ -148,7 +148,7 @@ Source: https://www.directcare.ai/together
  From $269 /mo](https://www.directcare.ai/weight-loss)
  [Him · ED
  Surge Max
- 4-in-1 ED protocol. Sildenafil, tadalafil, and more.
+ 4-in-1 ED protocol, prescribed online.
  From $12 /vial](https://www.directcare.ai/surge-max)
  [Him · Hair
  Hair Regrowth (Men)

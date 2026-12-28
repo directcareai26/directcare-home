@@ -536,11 +536,8 @@ def footer(p):
   <img src="/logo-color.png" alt="DirectCare AI" width="140" height="24">
   <p class="tiny">{p['disclaimer']}</p>
   <p class="tiny"><b>Side effects.</b> If you have a side effect, stop and contact your clinician. You can report it to us at
-    <a href="mailto:support@directcare.ai">support@directcare.ai</a>, or to the FDA at
-    <a href="https://www.fda.gov/safety/medwatch-fda-safety-information-and-adverse-event-reporting-program" target="_blank" rel="noopener noreferrer">MedWatch</a>
-    or 1-800-FDA-1088. Tell your clinician if you are pregnant, planning to become pregnant, or breastfeeding.</p>
-  <p class="tiny"><a href="/privacy-policy">Privacy</a> &middot; <a href="/terms-and-conditions">Terms</a>
-    &middot; DirectCare AI, 30 N Gould St, STE N, Sheridan, WY 82801</p>
+    <a href="mailto:support@directcare.ai">support@directcare.ai</a>. Tell your clinician if you are pregnant, planning to become pregnant, or breastfeeding.</p>
+  <p class="tiny"><a href="/privacy-policy">Privacy</a> &middot; <a href="/terms-and-conditions">Terms</a></p>
 </div></footer>"""
 
 

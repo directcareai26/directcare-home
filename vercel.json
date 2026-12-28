@@ -26,6 +26,11 @@
       "permanent": true
     },
     {
+      "source": "/lp/a2",
+      "destination": "/lp/a4",
+      "permanent": false
+    },
+    {
       "source": "/remote-patient-monitoring",
       "destination": "/chronic-care/",
       "permanent": true

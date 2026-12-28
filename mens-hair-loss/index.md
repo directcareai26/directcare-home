@@ -44,7 +44,7 @@ Source: https://www.directcare.ai/mens-hair-loss
  [Continue to Free Evaluation →](https://www.directcare.ai/mens-hair-loss/start)
 
  ← Back
- No charge if you don't qualify · HIPAA-protected
+ Full refund if a clinician says no · HIPAA-protected
 
 ### Built for some men.
 Not for everyone.
@@ -328,7 +328,7 @@ almost never works.
 
  [Start 24-Week →](https://www.directcare.ai/mens-hair-loss/start)
 
- If you don't medically qualify, you don't pay. Guaranteed.
+ Full refund if a clinician says no.
 
  Common questions
 
@@ -385,6 +385,6 @@ almost never works.
  Hair regrowth is $65 for a 4-week plan, $62 a month on the 12-week plan (billed $186), and $59 a month on the 24-week plan (billed $354). Every plan includes your custom-compounded protocol, clinician care and free shipping. Intake and clinician review are free.
 
  From $65/month · Free consult
- No charge if you don't qualify
+ Full refund if a clinician says no
 
  [Find My Protocol →](https://www.directcare.ai/mens-hair-loss/start)

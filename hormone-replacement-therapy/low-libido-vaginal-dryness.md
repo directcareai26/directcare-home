@@ -218,4 +218,4 @@ Menopause symptoms · Treated online
  About half of postmenopausal women develop GSM. Some have no symptoms; others have severe ones. Risk is higher with smoking, no sexual activity, and breast cancer treatment.
 
  How much does treatment cost?
- HRT through DirectCare AI starts at $199 every 12 weeks, and a non-hormonal option is $178 every 12 weeks, depending on the protocol. The eligibility check and clinician review are free — you only pay if you qualify and decide to start.
+ HRT through DirectCare AI starts at $199 every 12 weeks, and a non-hormonal option is $178 every 12 weeks, depending on the protocol. The intake is free. You pay after you finish the intake and choose a plan, before a clinician reviews it. If the clinician says no, you get a full refund.

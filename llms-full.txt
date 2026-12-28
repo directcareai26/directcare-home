@@ -475,7 +475,7 @@ Source: https://www.directcare.ai/hormone-replacement-therapy
 
 ### Three options, priced upfront.
 
- No insurance billing, no surprise charges. Your clinician will recommend the protocol that fits your symptoms and history, you pay only if you qualify and decide to start.
+ No insurance billing, no surprise charges. Your clinician will recommend the protocol that fits your symptoms and history. You pay after you finish the intake and choose a plan, before a clinician reviews it. If the clinician says no, you get a full refund.
 
  By mouth
 
@@ -495,7 +495,7 @@ Source: https://www.directcare.ai/hormone-replacement-therapy
 
  $178/ 12 weeks
 
- **Free evaluation.** No charge if you don't qualify. Cancel anytime. Pricing covers the medication, clinician oversight, secure messaging, and shipping, billed every 12 weeks at the price shown. Plans renew automatically until you cancel. Lab work, when indicated, is billed separately at member rates.
+ **Free evaluation.** You pay after you finish the intake and choose a plan, before a clinician reviews it. If the clinician says no, you get a full refund. Cancel anytime. Pricing covers the medication, clinician oversight, secure messaging, and shipping, billed every 12 weeks at the price shown. Plans renew automatically until you cancel. Lab work, when indicated, is billed separately at member rates.
 
  What to expect
 
@@ -593,9 +593,9 @@ Source: https://www.directcare.ai/hormone-replacement-therapy
 
  △
 
- Free evaluation if you don't qualify
+ Free evaluation
 
- ✓No charge
+ ✓Free
 
  ✗
 
@@ -692,7 +692,7 @@ Provider Network
  Contraindications include active or recent breast cancer, history of venous thromboembolism (DVT/PE), active liver disease, unexplained vaginal bleeding, known coronary heart disease, and recent stroke. Each is reviewed at intake. If HRT isn't appropriate for you, we offer non-hormonal symptom management.
 
  How much does HRT cost?
- Treatment is billed every 12 weeks: $178 without hormones (about $59 every 4 weeks), $199 for hormones by mouth (about $66 every 4 weeks), or $269 for a patch, cream or gel (about $90 every 4 weeks). If your clinician prescribes progesterone with it, that is included. Bloodwork is optional at $196 for the 80+ biomarker panel. The eligibility intake and clinician review are free — you only pay if you qualify and decide to start.
+ Treatment is billed every 12 weeks: $178 without hormones (about $59 every 4 weeks), $199 for hormones by mouth (about $66 every 4 weeks), or $269 for a patch, cream or gel (about $90 every 4 weeks). If your clinician prescribes progesterone with it, that is included. Bloodwork is optional at $196 for the 80+ biomarker panel. The intake is free. You pay after you finish the intake and choose a plan, before a clinician reviews it. If the clinician says no, you get a full refund.
 
  Can I take HRT with antidepressants?
  Yes, in most cases. HRT does not have major interactions with most SSRIs or SNRIs. In fact, some women on antidepressants for perimenopausal mood symptoms find they can reduce their antidepressant dose once HRT stabilizes their hormonal baseline. Always disclose all medications at intake.
@@ -701,7 +701,7 @@ Provider Network
  Current NAMS guidance does not place an arbitrary time limit on HRT. The decision to continue is individualized — based on ongoing symptom relief, risk profile (including age, cardiovascular health, bone density), and patient preference. Annual reassessment with your clinician is standard.
 
  From $178 every 12 weeks · Free consultation
- No charge if you don't qualify
+ Full refund if a clinician says no
 
  [See if HRT is right for me →](https://www.directcare.ai/hormone-replacement-therapy/start)
 
@@ -958,7 +958,7 @@ Provider Network
 
 ### Three protocols, priced upfront.
 
- Built around the symptoms men actually feel. Flat energy, lost morning erections, gym plateaus, mental fog. Your clinician picks the right route from your bloodwork and symptoms. No insurance billing, no surprise charges. You pay only if you qualify and decide to start.
+ Built around the symptoms men actually feel. Flat energy, lost morning erections, gym plateaus, mental fog. Your clinician picks the right route from your bloodwork and symptoms. No insurance billing, no surprise charges. You pay after you finish the intake and choose a plan, before a clinician reviews it. If the clinician says no, your plan is refunded. The $50 lab fee is not refundable.
 
  Most chosen · TRT
 
@@ -993,7 +993,7 @@ Provider Network
  [Start your testosterone evaluation](https://www.directcare.ai/testosterone-replacement-therapy/start)
  ~ 2 min · Free · Reviewed within 24 hrs · No obligation
 
- **Free evaluation.** No charge if you don't qualify. Cancel anytime. Pricing covers the medication, clinician oversight, secure messaging, and shipping. In-person bloodwork is included with every TRT and enclomiphene subscription.
+ **Free evaluation.** You pay after you finish the intake and choose a plan, before a clinician reviews it. If the clinician says no, your plan is refunded. The $50 lab fee is not refundable. Cancel anytime. Pricing covers the medication, clinician oversight, secure messaging, and shipping. In-person bloodwork is included with every TRT and enclomiphene subscription.
 
  What to expect
 
@@ -1099,13 +1099,13 @@ Provider Network
 
  Transparent flat-rate pricing
 
- ✓From $59/mo
+ ✓$169 every 4 weeks
 
  ✗
 
- Free evaluation if you don't qualify
+ Free evaluation
 
- ✓No charge
+ ✓Free
 
  ✗
 
@@ -1165,7 +1165,7 @@ Provider Network
  Contraindications: active or recent prostate cancer, untreated severe sleep apnea, hematocrit above 54%, severe heart failure, breast cancer in men, untreated obstructive sleep apnea, and men actively trying to conceive (enclomiphene is the alternative for that case).
 
  How much does TRT cost?
- TRT is $169 every 4 weeks for testosterone plus anastrozole, or $189 every 4 weeks for the enclomiphene pathway. Initial labs are $50, and gonadorelin can be added for $35 every 4 weeks. Bloodwork is optional at $196 for the 80+ biomarker panel. Intake and clinician review are free — you only pay if you qualify and decide to start.
+ TRT is $169 every 4 weeks for testosterone plus anastrozole, or $189 every 4 weeks for the enclomiphene pathway. Initial labs are $50, and gonadorelin can be added for $35 every 4 weeks. Bloodwork is optional at $196 for the 80+ biomarker panel. The intake is free. You pay after you finish the intake and choose a plan, before a clinician reviews it. If the clinician says no, your plan is refunded. The $50 lab fee is not refundable.
 
  Can I take TRT with my other medications?
  Most medications are compatible with TRT, but disclose everything at intake. Blood thinners (warfarin) may need dose adjustment because testosterone can affect coagulation. Insulin and oral diabetes medications may need adjustment as TRT improves insulin sensitivity.
@@ -1328,7 +1328,7 @@ You get a Care Coach.
 
  [Choose 52-Week →](https://www.directcare.ai/weight-loss/start)
 
- Pricing reflects the compounded medication, clinician care, Care Coaching, and shipping. **You are not charged until a US-licensed clinician approves your protocol.** Multi-week plans are billed as a single upfront payment. Monthly plan is billed each cycle, cancel anytime; refunds prorated for unshipped product.
+ Pricing reflects the compounded medication, clinician care, Care Coaching, and shipping. **You pay after you finish the intake and choose a plan, before a clinician reviews it. If the clinician says no, you get a full refund.** Multi-week plans are billed as a single upfront payment. Monthly plan is billed each cycle, cancel anytime; refunds prorated for unshipped product.
 
 ### Three things happen
 every time you meet your coach.
@@ -1382,7 +1382,7 @@ from intake to your door.
 
 #### Clinician review
 
- A US-licensed clinician reviews your profile and decides if compounded tirzepatide is appropriate, or tells you honestly if it isn't. No charge if you don't qualify.
+ A US-licensed clinician reviews your profile and decides if compounded tirzepatide is appropriate, or tells you honestly if it isn't. Full refund if a clinician says no.
 
  03
 
@@ -1410,7 +1410,7 @@ from intake to your door.
 
 ##### Still have a question?
 
- Take the 2-minute eligibility check. A US-licensed clinician will review and follow up, no charge if you don't qualify.
+ Take the 2-minute eligibility check. A US-licensed clinician will review and follow up. Full refund if the clinician says no.
 
  [Start free evaluation →](https://www.directcare.ai/weight-loss/start)
 
@@ -1621,7 +1621,7 @@ Your treatment shouldn't either.
  →
 
  See If SURGE MAX Is Right For You →
- 60-second check · No charge if you don't qualify
+ 60-second check · Full refund if a clinician says no
 
  The SURGE MAX Advantage
 
@@ -1708,7 +1708,7 @@ Your treatment shouldn't either.
 
 #### Great news. Let's get you matched.
 
- A US-licensed DirectCare AI clinician will review your full evaluation and determine if SURGE MAX is right for you. **No charge if you don't qualify.**
+ A US-licensed DirectCare AI clinician will review your full evaluation and determine if SURGE MAX is right for you. **Full refund if a clinician says no.**
 
  [Continue to Free Evaluation →](https://www.directcare.ai/surge-max/start)
 
@@ -1767,7 +1767,7 @@ Your treatment shouldn't either.
 - Free Rush Shipping
 
  [See If You Qualify →](https://www.directcare.ai/surge-max/start)
- If you don't qualify, you don't pay. Guaranteed.
+ Full refund if a clinician says no.
 
  4 MECHANISMS in one dose · Stronger · Faster · Longer · Clinician review and shipping included. No insurance, no pharmacy lines.
 
@@ -1823,13 +1823,13 @@ Your treatment shouldn't either.
  Contraindications: nitrate medications, severe cardiovascular disease (recent heart attack or stroke), retinitis pigmentosa, severe liver disease (Child-Pugh class C), uncontrolled hypertension, severe hypotension, or known hypersensitivity to any active ingredient.
 
  How much does Surge Max cost?
- SURGE MAX is $179 for a 10-pack ($17.90 per dose). Go Long is $149 for a 12-pack ($12.42 per dose) and Daily Boost is $119 for a 28-pack ($4.25 per day). Every price is the complete program price and includes clinician review and free shipping — there is no separate membership fee. The clinician intake and review are free; you only pay when you order.
+ SURGE MAX is $179 for a 10-pack ($17.90 per dose). Go Long is $149 for a 12-pack ($12.42 per dose) and Daily Boost is $119 for a 28-pack ($4.25 per day). Every price is the complete program price and includes clinician review and free shipping — there is no separate membership fee. The intake is free. You pay after you finish the intake and choose a plan, before a clinician reviews it. If the clinician says no, you get a full refund.
 
  Is my purchase discreet?
  Yes. Shipments use unmarked outer packaging with the return address showing a generic name (no DirectCare AI branding, no medical descriptors). Billing on your card appears as a generic merchant name.
 
  $17.90/dose · 10-pack $179
- No charge if you don't qualify
+ Full refund if a clinician says no
 
  [Get Started →](https://www.directcare.ai/surge-max/start)
 
@@ -1882,7 +1882,7 @@ Source: https://www.directcare.ai/mens-hair-loss
  [Continue to Free Evaluation →](https://www.directcare.ai/mens-hair-loss/start)
 
  ← Back
- No charge if you don't qualify · HIPAA-protected
+ Full refund if a clinician says no · HIPAA-protected
 
 ### Built for some men.
 Not for everyone.
@@ -2166,7 +2166,7 @@ almost never works.
 
  [Start 24-Week →](https://www.directcare.ai/mens-hair-loss/start)
 
- If you don't medically qualify, you don't pay. Guaranteed.
+ Full refund if a clinician says no.
 
  Common questions
 
@@ -2223,7 +2223,7 @@ almost never works.
  Hair regrowth is $65 for a 4-week plan, $62 a month on the 12-week plan (billed $186), and $59 a month on the 24-week plan (billed $354). Every plan includes your custom-compounded protocol, clinician care and free shipping. Intake and clinician review are free.
 
  From $65/month · Free consult
- No charge if you don't qualify
+ Full refund if a clinician says no
 
  [Find My Protocol →](https://www.directcare.ai/mens-hair-loss/start)
 
@@ -2276,7 +2276,7 @@ Source: https://www.directcare.ai/womans-hair-loss
  [Continue to Free Evaluation →](https://www.directcare.ai/womans-hair-loss/start)
 
  ← Back
- No charge if you don't qualify · HIPAA-protected
+ Full refund if a clinician says no · HIPAA-protected
 
  ![Woman in a robe styling her hair in a bathroom mirror]
 
@@ -2391,7 +2391,7 @@ Grow It Back.
 
  Find My Protocol →
  See Pricing
- 60-second match · No charge if you don't qualify
+ 60-second match · Full refund if a clinician says no
 
 ### A part that's quieter under bathroom light.
 
@@ -2460,7 +2460,7 @@ Grow It Back.
 
  [Start 24-Week →](https://www.directcare.ai/womans-hair-loss/start)
 
- If you don't medically qualify, you don't pay. Guaranteed.
+ Full refund if a clinician says no.
 
 ### Your regrowth timeline.
 
@@ -2577,7 +2577,7 @@ Grow It Back.
  Women's hair regrowth is $65 for a 4-week plan, $62 a month on the 12-week plan (billed $186), and $59 a month on the 24-week plan (billed $354). Every plan includes your custom-compounded protocol, clinician care and free shipping. Bloodwork is optional at $196 for the comprehensive panel.
 
  From $59/month · Free consult
- No charge if you don't qualify
+ Full refund if a clinician says no
 
  [Find My Protocol →](https://www.directcare.ai/womans-hair-loss/start)
 
@@ -3717,7 +3717,7 @@ One evaluation.
 
  [See If You Qualify →](https://www.directcare.ai/surge-max/start)
 
- **Prescription products.** Prices shown are the complete program price and include clinician review and free shipping — there is no separate membership fee. All three formulas require an online consultation; a US-licensed clinician decides whether treatment is appropriate for you, and not every formula is appropriate for every patient. These are compounded formulations prepared by a licensed US pharmacy; compounded drugs are not FDA-approved and are not reviewed by the FDA for safety or effectiveness. Availability varies by state. **If you don't qualify, you don't pay.**
+ **Prescription products.** Prices shown are the complete program price and include clinician review and free shipping — there is no separate membership fee. All three formulas require an online consultation; a US-licensed clinician decides whether treatment is appropriate for you, and not every formula is appropriate for every patient. These are compounded formulations prepared by a licensed US pharmacy; compounded drugs are not FDA-approved and are not reviewed by the FDA for safety or effectiveness. Availability varies by state. **Full refund if a clinician says no.**
 
  Engineered for your body
 
@@ -3837,7 +3837,7 @@ Your treatment shouldn't either.
  →
 
  See If SURGE MAX Is Right For You →
- 60-second check · No charge if you don't qualify
+ 60-second check · Full refund if a clinician says no
 
  The SURGE MAX Advantage
 
@@ -3924,7 +3924,7 @@ Your treatment shouldn't either.
 
 #### Great news. Let's get you matched.
 
- A US-licensed DirectCare AI clinician will review your full evaluation and determine if SURGE MAX is right for you. **No charge if you don't qualify.**
+ A US-licensed DirectCare AI clinician will review your full evaluation and determine if SURGE MAX is right for you. **Full refund if a clinician says no.**
 
  [Continue to Free Evaluation →](https://www.directcare.ai/surge-max/start)
 
@@ -3983,7 +3983,7 @@ Your treatment shouldn't either.
 - Free rush shipping
 
  [See If You Qualify →](https://www.directcare.ai/surge-max/start)
- If you don't qualify, you don't pay. Guaranteed.
+ Full refund if a clinician says no.
 
  4 MECHANISMS in one dose · Or step down to **Go Long $12.42/dose** · **Daily Boost $4.25/day** · Clinician review and shipping included on all three.
 
@@ -4039,13 +4039,13 @@ Your treatment shouldn't either.
  Contraindications: nitrate medications, severe cardiovascular disease (recent heart attack or stroke), retinitis pigmentosa, severe liver disease (Child-Pugh class C), uncontrolled hypertension, severe hypotension, or known hypersensitivity to any active ingredient.
 
  How much does erectile dysfunction treatment cost?
- SURGE MAX is **$179** for a 10-pack ($17.90 per dose). Go Long is **$149** for a 12-pack ($12.42 per dose). Daily Boost is **$119** for a 28-pack ($4.25 per day). Every price is the complete program price and includes clinician review and free shipping — there is no separate membership fee. The evaluation is free and you are only charged if a clinician prescribes.
+ SURGE MAX is **$179** for a 10-pack ($17.90 per dose). Go Long is **$149** for a 12-pack ($12.42 per dose). Daily Boost is **$119** for a 28-pack ($4.25 per day). Every price is the complete program price and includes clinician review and free shipping — there is no separate membership fee. The intake is free. You pay after you finish the intake and choose a plan, before a clinician reviews it. If the clinician says no, you get a full refund.
 
  Is my purchase discreet?
  Yes. Shipments use unmarked outer packaging with the return address showing a generic name (no DirectCare AI branding, no medical descriptors). Billing on your card appears as a generic merchant name.
 
  $4.25/day · SURGE MAX 10-pack $179
- No charge if you don't qualify
+ Full refund if a clinician says no
 
  [Get Started →](https://www.directcare.ai/surge-max/start)
 
@@ -4216,7 +4216,7 @@ You get a Care Coach.
 
  [Choose 52-Week →](https://www.directcare.ai/weight-loss/start)
 
- Pricing reflects the compounded medication, clinician care, Care Coaching, and shipping. **You are not charged until a US-licensed clinician approves your protocol.** Multi-week plans are billed as a single upfront payment. Monthly plan is billed each cycle, cancel anytime; refunds prorated for unshipped product.
+ Pricing reflects the compounded medication, clinician care, Care Coaching, and shipping. **You pay after you finish the intake and choose a plan, before a clinician reviews it. If the clinician says no, you get a full refund.** Multi-week plans are billed as a single upfront payment. Monthly plan is billed each cycle, cancel anytime; refunds prorated for unshipped product.
 
 ### Three things happen
 every time you meet your coach.
@@ -4270,7 +4270,7 @@ from intake to your door.
 
 #### Clinician review
 
- A US-licensed clinician reviews your profile and decides if compounded tirzepatide is appropriate, or tells you honestly if it isn't. No charge if you don't qualify.
+ A US-licensed clinician reviews your profile and decides if compounded tirzepatide is appropriate, or tells you honestly if it isn't. Full refund if a clinician says no.
 
  03
 
@@ -4335,7 +4335,7 @@ Provider Network
 
 ##### Still have a question?
 
- Take the 2-minute eligibility check. A US-licensed clinician will review and follow up, no charge if you don't qualify.
+ Take the 2-minute eligibility check. A US-licensed clinician will review and follow up. Full refund if the clinician says no.
 
  [Start free evaluation →](https://www.directcare.ai/weight-loss/start)
 
@@ -4361,7 +4361,7 @@ Provider Network
  For most men, yes. Excess body fat (especially visceral fat) converts testosterone to estrogen via aromatase, which is one reason heavier men often run lower T. Meaningful weight loss usually improves total and free testosterone, energy, libido, and recovery — though it isn't a substitute for TRT when one is clinically indicated. If you want labs reviewed, ask your DirectCare AI clinician.
 
  Who is not a candidate?
- You should not start tirzepatide if you or a family member have a history of **medullary thyroid carcinoma (MTC) or Multiple Endocrine Neoplasia syndrome type 2 (MEN 2)**, severe gastrointestinal disease (including gastroparesis), severe pancreatitis, severe kidney impairment, or if you are **pregnant, planning pregnancy, or breastfeeding**. The clinician will also evaluate BMI, medication interactions, eating-disorder history, and recent gallbladder disease. We turn down patients who aren't appropriate, at no charge.
+ You should not start tirzepatide if you or a family member have a history of **medullary thyroid carcinoma (MTC) or Multiple Endocrine Neoplasia syndrome type 2 (MEN 2)**, severe gastrointestinal disease (including gastroparesis), severe pancreatitis, severe kidney impairment, or if you are **pregnant, planning pregnancy, or breastfeeding**. The clinician will also evaluate BMI, medication interactions, eating-disorder history, and recent gallbladder disease. We turn down patients who aren't appropriate and refund them in full.
 
  What are the most common side effects?
  Most patients experience some nausea, reflux, or constipation in the first 1 to 2 weeks of starting or stepping up a dose. Less common: vomiting, fatigue, injection-site reaction. Rare but serious: pancreatitis, gallbladder issues, allergic reaction. Your clinician will give you a side-effect protocol and an anti-nausea medication (Zofran) where indicated, and your Care Coach will run the side-effect-management module in your first sessions.
@@ -4552,7 +4552,7 @@ You get a Care Coach.
 
  [Choose 52-Week →](https://www.directcare.ai/weight-loss/start)
 
- Pricing reflects the compounded medication, clinician care, Care Coaching, and shipping. **You are not charged until a US-licensed clinician approves your protocol.** Multi-week plans are billed as a single upfront payment. Monthly plan is billed each cycle, cancel anytime; refunds prorated for unshipped product.
+ Pricing reflects the compounded medication, clinician care, Care Coaching, and shipping. **You pay after you finish the intake and choose a plan, before a clinician reviews it. If the clinician says no, you get a full refund.** Multi-week plans are billed as a single upfront payment. Monthly plan is billed each cycle, cancel anytime; refunds prorated for unshipped product.
 
 ### Three things happen
 every time you meet your coach.
@@ -4606,7 +4606,7 @@ from intake to your door.
 
 #### Clinician review
 
- A US-licensed clinician reviews your profile and decides if compounded tirzepatide is appropriate, or tells you honestly if it isn't. No charge if you don't qualify.
+ A US-licensed clinician reviews your profile and decides if compounded tirzepatide is appropriate, or tells you honestly if it isn't. Full refund if a clinician says no.
 
  03
 
@@ -4671,7 +4671,7 @@ Provider Network
 
 ##### Still have a question?
 
- Take the 2-minute eligibility check. A US-licensed clinician will review and follow up, no charge if you don't qualify.
+ Take the 2-minute eligibility check. A US-licensed clinician will review and follow up. Full refund if the clinician says no.
 
  [Start free evaluation →](https://www.directcare.ai/weight-loss/start)
 
@@ -4697,7 +4697,7 @@ Provider Network
  GLP-1 medications can slow gastric emptying, which may temporarily reduce absorption of oral contraceptives — especially when starting or stepping up a dose. Most clinicians recommend using a backup non-hormonal method (e.g., barrier) for the first 4 weeks after starting and after any dose increase. IUDs, implants, and patches are not affected. Discuss your specific birth control with your DirectCare AI clinician during intake.
 
  Who is not a candidate?
- You should not start tirzepatide if you or a family member have a history of **medullary thyroid carcinoma (MTC) or Multiple Endocrine Neoplasia syndrome type 2 (MEN 2)**, severe gastrointestinal disease (including gastroparesis), severe pancreatitis, severe kidney impairment, or if you are **pregnant, planning pregnancy, or breastfeeding**. The clinician will also evaluate BMI, medication interactions, eating-disorder history, and recent gallbladder disease. We turn down patients who aren't appropriate, at no charge.
+ You should not start tirzepatide if you or a family member have a history of **medullary thyroid carcinoma (MTC) or Multiple Endocrine Neoplasia syndrome type 2 (MEN 2)**, severe gastrointestinal disease (including gastroparesis), severe pancreatitis, severe kidney impairment, or if you are **pregnant, planning pregnancy, or breastfeeding**. The clinician will also evaluate BMI, medication interactions, eating-disorder history, and recent gallbladder disease. We turn down patients who aren't appropriate and refund them in full.
 
  What are the most common side effects?
  Most patients experience some nausea, reflux, or constipation in the first 1 to 2 weeks of starting or stepping up a dose. Less common: vomiting, fatigue, injection-site reaction. Rare but serious: pancreatitis, gallbladder issues, allergic reaction. Your clinician will give you a side-effect protocol and an anti-nausea medication (Zofran) where indicated, and your Care Coach will run the side-effect-management module in your first sessions.
@@ -4800,7 +4800,7 @@ Source: https://www.directcare.ai/mens-health
 
 #### 5-minute intake
 
- Tell us about your symptoms, history, and goals. Free to start. You only pay if you qualify and decide to begin.
+ Tell us about your symptoms, history, and goals. Free to start. You pay after you finish the intake and choose a plan, before a clinician reviews it. If the clinician says no, you get a full refund.
 
  2
 
@@ -4919,7 +4919,7 @@ Source: https://www.directcare.ai/womens-health
 
 #### 5-minute intake
 
- Tell us about your symptoms, history, and goals. Free to start. You only pay if you qualify.
+ Tell us about your symptoms, history, and goals. Free to start. You pay after you finish the intake and choose a plan, before a clinician reviews it. If the clinician says no, you get a full refund.
 
  2
 
@@ -5042,7 +5042,7 @@ Source: https://www.directcare.ai/womens-health
  Yes. Your DirectCare AI portal includes asynchronous messaging with your care team. Side-effect questions, dose-adjustment requests, and routine refills all happen through the portal, no extra fees.
 
  What if a protocol isn't right for me?
- If labs or history rule out one pathway, your clinician walks you through alternatives. Non-hormonal symptom support, different GLP-1 dosing, supplement-first approaches, or lifestyle protocols. The intake is free; you don't pay until you start a protocol.
+ If labs or history rule out one pathway, your clinician walks you through alternatives. Non-hormonal symptom support, different GLP-1 dosing, supplement-first approaches, or lifestyle protocols. The intake is free. You pay after you finish the intake and choose a plan, before a clinician reviews it. If the clinician says no, you get a full refund.
 
 
 ---
@@ -5151,7 +5151,7 @@ Science-backed. Clinician-guided. Personalized care.
 
 ### Three options, priced upfront.
 
- No insurance billing, no surprise charges. Your clinician will recommend the protocol that fits your symptoms and history, you pay only if you qualify and decide to start.
+ No insurance billing, no surprise charges. Your clinician will recommend the protocol that fits your symptoms and history. You pay after you finish the intake and choose a plan, before a clinician reviews it. If the clinician says no, you get a full refund.
 
  By mouth
 
@@ -5171,7 +5171,7 @@ Science-backed. Clinician-guided. Personalized care.
 
  $178/ 12 weeks
 
- **Free evaluation.** No charge if you don't qualify. Cancel anytime. Pricing covers the medication, clinician oversight, secure messaging, and shipping, billed every 12 weeks at the price shown. Plans renew automatically until you cancel. Lab work, when indicated, is billed separately at member rates.
+ **Free evaluation.** You pay after you finish the intake and choose a plan, before a clinician reviews it. If the clinician says no, you get a full refund. Cancel anytime. Pricing covers the medication, clinician oversight, secure messaging, and shipping, billed every 12 weeks at the price shown. Plans renew automatically until you cancel. Lab work, when indicated, is billed separately at member rates.
 
 ### Am I a Candidate?
 
@@ -5287,7 +5287,7 @@ Provider Network
  Contraindications include active or recent breast cancer, history of venous thromboembolism (DVT/PE), active liver disease, unexplained vaginal bleeding, known coronary heart disease, and recent stroke. Each is reviewed at intake. If HRT isn't appropriate for you, we offer non-hormonal symptom management.
 
  How much does HRT cost?
- Treatment is billed every 12 weeks: $178 without hormones (about $59 every 4 weeks), $199 for hormones by mouth (about $66 every 4 weeks), or $269 for a patch, cream or gel (about $90 every 4 weeks). If your clinician prescribes progesterone with it, that is included. Bloodwork is optional at $196 for the 80+ biomarker panel. The eligibility intake and clinician review are free — you only pay if you qualify and decide to start.
+ Treatment is billed every 12 weeks: $178 without hormones (about $59 every 4 weeks), $199 for hormones by mouth (about $66 every 4 weeks), or $269 for a patch, cream or gel (about $90 every 4 weeks). If your clinician prescribes progesterone with it, that is included. Bloodwork is optional at $196 for the 80+ biomarker panel. The intake is free. You pay after you finish the intake and choose a plan, before a clinician reviews it. If the clinician says no, you get a full refund.
 
  Can I take HRT with antidepressants?
  Yes, in most cases. HRT does not have major interactions with most SSRIs or SNRIs. In fact, some women on antidepressants for perimenopausal mood symptoms find they can reduce their antidepressant dose once HRT stabilizes their hormonal baseline. Always disclose all medications at intake.
@@ -5296,7 +5296,7 @@ Provider Network
  Current NAMS guidance does not place an arbitrary time limit on HRT. The decision to continue is individualized — based on ongoing symptom relief, risk profile (including age, cardiovascular health, bone density), and patient preference. Annual reassessment with your clinician is standard.
 
  From $178 every 12 weeks · Free consultation
- No charge if you don't qualify
+ Full refund if a clinician says no
 
  [See if HRT is right for me →](https://www.directcare.ai/hormone-replacement-therapy/start)
 
@@ -5527,7 +5527,7 @@ Menopause symptoms · Treated online
  For most women under 60 or within 10 years of menopause without contraindications, current guidelines support HRT, and the benefits typically outweigh the risks. Transdermal estradiol (patch or gel) has the lowest clot risk profile. Your clinician will screen your personal medical history before prescribing.
 
  How much does treatment cost?
- HRT through DirectCare AI starts at $199 every 12 weeks, and a non-hormonal option is $178 every 12 weeks, depending on the protocol your clinician prescribes. The eligibility check and clinician review are free — you only pay if you qualify and decide to start.
+ HRT through DirectCare AI starts at $199 every 12 weeks, and a non-hormonal option is $178 every 12 weeks, depending on the protocol your clinician prescribes. The intake is free. You pay after you finish the intake and choose a plan, before a clinician reviews it. If the clinician says no, you get a full refund.
 
 
 ---
@@ -5752,7 +5752,7 @@ Menopause symptoms · Treated online
  About half of postmenopausal women develop GSM. Some have no symptoms; others have severe ones. Risk is higher with smoking, no sexual activity, and breast cancer treatment.
 
  How much does treatment cost?
- HRT through DirectCare AI starts at $199 every 12 weeks, and a non-hormonal option is $178 every 12 weeks, depending on the protocol. The eligibility check and clinician review are free — you only pay if you qualify and decide to start.
+ HRT through DirectCare AI starts at $199 every 12 weeks, and a non-hormonal option is $178 every 12 weeks, depending on the protocol. The intake is free. You pay after you finish the intake and choose a plan, before a clinician reviews it. If the clinician says no, you get a full refund.
 
 
 ---
@@ -5977,7 +5977,7 @@ Menopause symptoms · Treated online
  In midlife women, strength training and zone-2 cardio rival low-dose antidepressants in head-to-head trials. Not a replacement for treatment, but the highest-leverage non-Rx intervention you have.
 
  How much does treatment cost?
- HRT through DirectCare AI starts at $199 every 12 weeks, and a non-hormonal option is $178 every 12 weeks, depending on the protocol. The eligibility check and clinician review are free — you only pay if you qualify and decide to start.
+ HRT through DirectCare AI starts at $199 every 12 weeks, and a non-hormonal option is $178 every 12 weeks, depending on the protocol. The intake is free. You pay after you finish the intake and choose a plan, before a clinician reviews it. If the clinician says no, you get a full refund.
 
 
 ---
@@ -6202,7 +6202,7 @@ Menopause symptoms · Treated online
  Yes — and sleep apnea is dramatically underdiagnosed in women, especially after menopause. If you snore, wake gasping, or feel unrefreshed despite a full sleep window, ask about a home sleep study.
 
  How much does treatment cost?
- HRT through DirectCare AI starts at $199 every 12 weeks, and a non-hormonal option is $178 every 12 weeks, depending on the protocol your clinician prescribes. The eligibility check and clinician review are free — you only pay if you qualify and decide to start.
+ HRT through DirectCare AI starts at $199 every 12 weeks, and a non-hormonal option is $178 every 12 weeks, depending on the protocol your clinician prescribes. The intake is free. You pay after you finish the intake and choose a plan, before a clinician reviews it. If the clinician says no, you get a full refund.
 
 
 ---
@@ -6623,7 +6623,7 @@ almost ready.
  Pregnant or breastfeeding women, people with active cancer, certain endocrine disorders, or specific medication interactions should not start most peptide therapies. Your clinician will screen during intake.
 
  How much do peptide protocols cost?
- Pricing varies by peptide. From ~$99/month for shorter courses (BPC-157, GHK-Cu) up to several hundred dollars per month for advanced stacks. The clinician consultation is free. You only pay if you qualify and decide to start a protocol.
+ Pricing varies by peptide. From ~$99/month for shorter courses (BPC-157, GHK-Cu) up to several hundred dollars per month for advanced stacks. The clinician consultation is free. You pay after you finish the intake and choose a plan, before a clinician reviews it. If the clinician says no, you get a full refund.
 
 
 ---
@@ -6811,7 +6811,7 @@ Source: https://www.directcare.ai/together
  No relationship status check. And no shared accounts. Each adult signs up independently with their own private profile, their own billing, their own clinician. The "together" framing is just so couples can find the right products for both partners on one site instead of bouncing between competing clinics.
 
  What if only one of us qualifies?
- You're only charged if a clinician approves your protocol. The free evaluation is genuinely free. If one of you isn't a fit for the protocol you applied for, we'll tell you why and often suggest a better path. Different protocol, lab workup first, or in-person referral. The other partner's plan continues independently.
+ You pay after you finish the intake and choose a plan, before a clinician reviews it. If the clinician says no, you get a full refund. The free evaluation is genuinely free. If one of you isn't a fit for the protocol you applied for, we'll tell you why and often suggest a better path. Different protocol, lab workup first, or in-person referral. The other partner's plan continues independently.
 
  Can we share refills or medications?
  No. Each protocol is prescribed individually based on each partner's labs and history. Sharing prescription medications isn't safe or legal. Refill schedules can be coordinated so packages arrive together, though.
@@ -6824,7 +6824,7 @@ Source: https://www.directcare.ai/together
 ### Two intakes.
 One household. Built around both of you.
 
- Each partner takes their own private 5-minute intake. A US-licensed clinician reviews each file independently. Add blood labs when you're ready to see your individual picture. No charge unless you qualify and decide to start.
+ Each partner takes their own private 5-minute intake. A US-licensed clinician reviews each file independently. Add blood labs when you're ready to see your individual picture. Full refund if a clinician says no.
 
  [Start her intake →](https://www.directcare.ai/hormone-replacement-therapy)
  [Start his intake →](https://www.directcare.ai/testosterone-replacement-therapy)
@@ -6933,7 +6933,7 @@ Science-backed. Clinician-guided. Personalized care.
 
 ### Three options, priced upfront.
 
- No insurance billing, no surprise charges. Your clinician will recommend the protocol that fits your symptoms and history, you pay only if you qualify and decide to start.
+ No insurance billing, no surprise charges. Your clinician will recommend the protocol that fits your symptoms and history. You pay after you finish the intake and choose a plan, before a clinician reviews it. If the clinician says no, you get a full refund.
 
  By mouth
 
@@ -6953,7 +6953,7 @@ Science-backed. Clinician-guided. Personalized care.
 
  $178/ 12 weeks
 
- **Free evaluation.** No charge if you don't qualify. Cancel anytime. Pricing covers the medication, clinician oversight, secure messaging, and shipping, billed every 12 weeks at the price shown. Plans renew automatically until you cancel. Lab work, when indicated, is billed separately at member rates.
+ **Free evaluation.** You pay after you finish the intake and choose a plan, before a clinician reviews it. If the clinician says no, you get a full refund. Cancel anytime. Pricing covers the medication, clinician oversight, secure messaging, and shipping, billed every 12 weeks at the price shown. Plans renew automatically until you cancel. Lab work, when indicated, is billed separately at member rates.
 
 ### Am I a Candidate?
 
@@ -7071,7 +7071,7 @@ Provider Network
  Contraindications include active or recent breast cancer, history of venous thromboembolism (DVT/PE), active liver disease, unexplained vaginal bleeding, known coronary heart disease, and recent stroke. Each is reviewed at intake. If HRT isn't appropriate for you, we offer non-hormonal symptom management.
 
  How much does HRT cost?
- Treatment is billed every 12 weeks: $178 without hormones (about $59 every 4 weeks), $199 for hormones by mouth (about $66 every 4 weeks), or $269 for a patch, cream or gel (about $90 every 4 weeks). If your clinician prescribes progesterone with it, that is included. Bloodwork is optional at $196 for the 80+ biomarker panel. The eligibility intake and clinician review are free — you only pay if you qualify and decide to start.
+ Treatment is billed every 12 weeks: $178 without hormones (about $59 every 4 weeks), $199 for hormones by mouth (about $66 every 4 weeks), or $269 for a patch, cream or gel (about $90 every 4 weeks). If your clinician prescribes progesterone with it, that is included. Bloodwork is optional at $196 for the 80+ biomarker panel. The intake is free. You pay after you finish the intake and choose a plan, before a clinician reviews it. If the clinician says no, you get a full refund.
 
  Can I take HRT with antidepressants?
  Yes, in most cases. HRT does not have major interactions with most SSRIs or SNRIs. In fact, some women on antidepressants for perimenopausal mood symptoms find they can reduce their antidepressant dose once HRT stabilizes their hormonal baseline. Always disclose all medications at intake.
@@ -7080,7 +7080,7 @@ Provider Network
  Current NAMS guidance does not place an arbitrary time limit on HRT. The decision to continue is individualized — based on ongoing symptom relief, risk profile (including age, cardiovascular health, bone density), and patient preference. Annual reassessment with your clinician is standard.
 
  From $178 every 12 weeks · Free consultation
- No charge if you don't qualify
+ Full refund if a clinician says no
 
  [See if HRT is right for me →](https://www.directcare.ai/hormone-replacement-therapy/start)
 
@@ -7185,7 +7185,7 @@ Science-backed. Clinician-guided. Personalized care.
 
 ### Three protocols, priced upfront.
 
- Built around the symptoms men actually feel. Flat energy, lost morning erections, gym plateaus, mental fog. Your clinician picks the right route from your bloodwork and symptoms. No insurance billing, no surprise charges. You pay only if you qualify and decide to start.
+ Built around the symptoms men actually feel. Flat energy, lost morning erections, gym plateaus, mental fog. Your clinician picks the right route from your bloodwork and symptoms. No insurance billing, no surprise charges. You pay after you finish the intake and choose a plan, before a clinician reviews it. If the clinician says no, your plan is refunded. The $50 lab fee is not refundable.
 
  Most chosen · TRT
 
@@ -7220,7 +7220,7 @@ Science-backed. Clinician-guided. Personalized care.
  [Start your testosterone evaluation](https://www.directcare.ai/testosterone-replacement-therapy/start)
  ~ 2 min · Free · Reviewed within 24 hrs · No obligation
 
- **Free evaluation.** No charge if you don't qualify. Cancel anytime. Pricing covers the medication, clinician oversight, secure messaging, and shipping. In-person bloodwork is included with every TRT and enclomiphene subscription.
+ **Free evaluation.** You pay after you finish the intake and choose a plan, before a clinician reviews it. If the clinician says no, your plan is refunded. The $50 lab fee is not refundable. Cancel anytime. Pricing covers the medication, clinician oversight, secure messaging, and shipping. In-person bloodwork is included with every TRT and enclomiphene subscription.
 
 ### Am I a Candidate?
 
@@ -7299,7 +7299,7 @@ Science-backed. Clinician-guided. Personalized care.
  Contraindications: active or recent prostate cancer, untreated severe sleep apnea, hematocrit above 54%, severe heart failure, breast cancer in men, untreated obstructive sleep apnea, and men actively trying to conceive (enclomiphene is the alternative for that case).
 
  How much does TRT cost?
- TRT starts at $89/month for injectable testosterone, $169/month for oral testosterone, and $59/month for enclomiphene. Bloodwork is optional at $196 for the 80+ biomarker panel. Intake and clinician review are free — you only pay if you qualify and decide to start.
+ TRT is $169 every 4 weeks for testosterone plus anastrozole, or $189 every 4 weeks for the enclomiphene pathway. Initial labs are $50, and gonadorelin can be added for $35 every 4 weeks. Bloodwork is optional at $196 for the 80+ biomarker panel. The intake is free. You pay after you finish the intake and choose a plan, before a clinician reviews it. If the clinician says no, your plan is refunded. The $50 lab fee is not refundable.
 
  Can I take TRT with my other medications?
  Most medications are compatible with TRT, but disclose everything at intake. Blood thinners (warfarin) may need dose adjustment because testosterone can affect coagulation. Insulin and oral diabetes medications may need adjustment as TRT improves insulin sensitivity.
@@ -7415,7 +7415,7 @@ Earlier Than You Think
 
 ### Three protocols, priced upfront.
 
- Built around the symptoms men actually feel. Flat energy, lost morning erections, gym plateaus, mental fog. Your clinician picks the right route from your bloodwork and symptoms. No insurance billing, no surprise charges. You pay only if you qualify and decide to start.
+ Built around the symptoms men actually feel. Flat energy, lost morning erections, gym plateaus, mental fog. Your clinician picks the right route from your bloodwork and symptoms. No insurance billing, no surprise charges. You pay after you finish the intake and choose a plan, before a clinician reviews it. If the clinician says no, your plan is refunded. The $50 lab fee is not refundable.
 
  Most chosen · TRT
 
@@ -7450,7 +7450,7 @@ Earlier Than You Think
  [Start your testosterone evaluation](https://www.directcare.ai/testosterone-replacement-therapy/start)
  ~ 2 min · Free · Reviewed within 24 hrs · No obligation
 
- **Free evaluation.** No charge if you don't qualify. Cancel anytime. Pricing covers the medication, clinician oversight, secure messaging, and shipping. In-person bloodwork is included with every TRT and enclomiphene subscription.
+ **Free evaluation.** You pay after you finish the intake and choose a plan, before a clinician reviews it. If the clinician says no, your plan is refunded. The $50 lab fee is not refundable. Cancel anytime. Pricing covers the medication, clinician oversight, secure messaging, and shipping. In-person bloodwork is included with every TRT and enclomiphene subscription.
 
 ### Am I a Candidate?
 
@@ -7527,7 +7527,7 @@ Earlier Than You Think
  Contraindications: active or recent prostate cancer, untreated severe sleep apnea, hematocrit above 54%, severe heart failure, breast cancer in men, untreated obstructive sleep apnea, and men actively trying to conceive (enclomiphene is the alternative for that case).
 
  How much does TRT cost?
- TRT starts at $89/month for injectable testosterone, $169/month for oral testosterone, and $59/month for enclomiphene. Bloodwork is optional at $196 for the 80+ biomarker panel. Intake and clinician review are free — you only pay if you qualify and decide to start.
+ TRT is $169 every 4 weeks for testosterone plus anastrozole, or $189 every 4 weeks for the enclomiphene pathway. Initial labs are $50, and gonadorelin can be added for $35 every 4 weeks. Bloodwork is optional at $196 for the 80+ biomarker panel. The intake is free. You pay after you finish the intake and choose a plan, before a clinician reviews it. If the clinician says no, your plan is refunded. The $50 lab fee is not refundable.
 
  Can I take TRT with my other medications?
  Most medications are compatible with TRT, but disclose everything at intake. Blood thinners (warfarin) may need dose adjustment because testosterone can affect coagulation. Insulin and oral diabetes medications may need adjustment as TRT improves insulin sensitivity.
@@ -7675,7 +7675,7 @@ Your Results
 
 ### Three protocols, priced upfront.
 
- Built around the symptoms men actually feel. Flat energy, lost morning erections, gym plateaus, mental fog. Your clinician picks the right route from your bloodwork and symptoms. No insurance billing, no surprise charges. You pay only if you qualify and decide to start.
+ Built around the symptoms men actually feel. Flat energy, lost morning erections, gym plateaus, mental fog. Your clinician picks the right route from your bloodwork and symptoms. No insurance billing, no surprise charges. You pay after you finish the intake and choose a plan, before a clinician reviews it. If the clinician says no, your plan is refunded. The $50 lab fee is not refundable.
 
  Most chosen · TRT
 
@@ -7710,7 +7710,7 @@ Your Results
  [Start your testosterone evaluation](https://www.directcare.ai/testosterone-replacement-therapy/start)
  ~ 2 min · Free · Reviewed within 24 hrs · No obligation
 
- **Free evaluation.** No charge if you don't qualify. Cancel anytime. Pricing covers the medication, clinician oversight, secure messaging, and shipping. In-person bloodwork is included with every TRT and enclomiphene subscription.
+ **Free evaluation.** You pay after you finish the intake and choose a plan, before a clinician reviews it. If the clinician says no, your plan is refunded. The $50 lab fee is not refundable. Cancel anytime. Pricing covers the medication, clinician oversight, secure messaging, and shipping. In-person bloodwork is included with every TRT and enclomiphene subscription.
 
 ### Am I a Candidate?
 
@@ -7782,7 +7782,7 @@ Your Results
  Contraindications: active or recent prostate cancer, untreated severe sleep apnea, hematocrit above 54%, severe heart failure, breast cancer in men, untreated obstructive sleep apnea, and men actively trying to conceive (enclomiphene is the alternative for that case).
 
  How much does TRT cost?
- TRT starts at $89/month for injectable testosterone, $169/month for oral testosterone, and $59/month for enclomiphene. Bloodwork is optional at $196 for the 80+ biomarker panel. Intake and clinician review are free — you only pay if you qualify and decide to start.
+ TRT is $169 every 4 weeks for testosterone plus anastrozole, or $189 every 4 weeks for the enclomiphene pathway. Initial labs are $50, and gonadorelin can be added for $35 every 4 weeks. Bloodwork is optional at $196 for the 80+ biomarker panel. The intake is free. You pay after you finish the intake and choose a plan, before a clinician reviews it. If the clinician says no, your plan is refunded. The $50 lab fee is not refundable.
 
  Can I take TRT with my other medications?
  Most medications are compatible with TRT, but disclose everything at intake. Blood thinners (warfarin) may need dose adjustment because testosterone can affect coagulation. Insulin and oral diabetes medications may need adjustment as TRT improves insulin sensitivity.
@@ -7935,7 +7935,7 @@ Earlier Than You Think
 
 ### Three protocols, priced upfront.
 
- Built around the symptoms men actually feel. Flat energy, lost morning erections, gym plateaus, mental fog. Your clinician picks the right route from your bloodwork and symptoms. No insurance billing, no surprise charges. You pay only if you qualify and decide to start.
+ Built around the symptoms men actually feel. Flat energy, lost morning erections, gym plateaus, mental fog. Your clinician picks the right route from your bloodwork and symptoms. No insurance billing, no surprise charges. You pay after you finish the intake and choose a plan, before a clinician reviews it. If the clinician says no, your plan is refunded. The $50 lab fee is not refundable.
 
  Most chosen · TRT
 
@@ -7970,7 +7970,7 @@ Earlier Than You Think
  [Start your testosterone evaluation](https://www.directcare.ai/testosterone-replacement-therapy/start)
  ~ 2 min · Free · Reviewed within 24 hrs · No obligation
 
- **Free evaluation.** No charge if you don't qualify. Cancel anytime. Pricing covers the medication, clinician oversight, secure messaging, and shipping. In-person bloodwork is included with every TRT and enclomiphene subscription.
+ **Free evaluation.** You pay after you finish the intake and choose a plan, before a clinician reviews it. If the clinician says no, your plan is refunded. The $50 lab fee is not refundable. Cancel anytime. Pricing covers the medication, clinician oversight, secure messaging, and shipping. In-person bloodwork is included with every TRT and enclomiphene subscription.
 
 ### Am I a Candidate?
 
@@ -8047,7 +8047,7 @@ Earlier Than You Think
  Contraindications: active or recent prostate cancer, untreated severe sleep apnea, hematocrit above 54%, severe heart failure, breast cancer in men, untreated obstructive sleep apnea, and men actively trying to conceive (enclomiphene is the alternative for that case).
 
  How much does TRT cost?
- TRT starts at $89/month for injectable testosterone, $169/month for oral testosterone, and $59/month for enclomiphene. Bloodwork is optional at $196 for the 80+ biomarker panel. Intake and clinician review are free — you only pay if you qualify and decide to start.
+ TRT is $169 every 4 weeks for testosterone plus anastrozole, or $189 every 4 weeks for the enclomiphene pathway. Initial labs are $50, and gonadorelin can be added for $35 every 4 weeks. Bloodwork is optional at $196 for the 80+ biomarker panel. The intake is free. You pay after you finish the intake and choose a plan, before a clinician reviews it. If the clinician says no, your plan is refunded. The $50 lab fee is not refundable.
 
  Can I take TRT with my other medications?
  Most medications are compatible with TRT, but disclose everything at intake. Blood thinners (warfarin) may need dose adjustment because testosterone can affect coagulation. Insulin and oral diabetes medications may need adjustment as TRT improves insulin sensitivity.
@@ -8170,7 +8170,7 @@ Help Center
  **Remote Patient Monitoring (RPM) & Chronic Care Management (CCM):** We accept most major insurance plans, including Medicare. After you fill out the form, our team verifies your benefits and walks you through any out-of-pocket costs before anything ships. Most Medicare patients pay $0 out of pocket.
 
  How much do programs cost?
- Pricing depends on the program and the protocol your clinician prescribes. The eligibility check and clinician review are always free — you only pay if you qualify and decide to start. Current pricing is shown on each program's page before you commit.
+ Pricing depends on the program and the protocol your clinician prescribes. The intake is free. You pay after you finish the intake and choose a plan, before a clinician reviews it. If the clinician says no, you get a full refund. Current pricing is shown on each program's page before you commit.
 
  Can I use my HSA or FSA?
  Yes. We provide itemized receipts compatible with HSA, FSA, and other reimbursement programs.
@@ -8189,7 +8189,7 @@ Help Center
  Eligibility depends on the program and your medical history. Each program screens for contraindications during intake — for example, certain hormone-sensitive cancers, blood clots, or pregnancy may rule out specific therapies. A clinician reviews every file before prescribing.
 
  What if I'm not approved or a program isn't right for me?
- If a program isn't appropriate for you, the clinician may recommend alternatives. The intake is free and you don't pay unless you start a protocol.
+ If a program isn't appropriate for you, the clinician may recommend alternatives. The intake is free. You pay after you finish the intake and choose a plan, before a clinician reviews it. If the clinician says no, you get a full refund.
 
  What should I do in a medical emergency?
  DirectCare AI does not handle medical emergencies. If you believe you are experiencing one, call 911 or go to the nearest emergency room.
@@ -9404,7 +9404,7 @@ Source: https://www.directcare.ai/lifestyle
 
 ### From intake to ready in days.
 
- No appointments, no awkward conversations. A real clinician reviews everything. You only pay if you're approved and decide to start.
+ No appointments, no awkward conversations. A real clinician reviews everything. You pay after you finish the intake and choose a plan, before a clinician reviews it. If the clinician says no, you get a full refund.
 
  ![Couple embracing in a candlelit bedroom]
 
@@ -9450,7 +9450,7 @@ Source: https://www.directcare.ai/lifestyle
  Knowing your numbers is smart in the lifestyle. Our blood panels cover 63 to 88 biomarkers including hormones and sexual-health markers, with clinician interpretation and a personalized plan. We're a wellness platform. For comprehensive STI screening, your clinician can advise on the right testing and timing.
 
  Do I need insurance, or a referral?
- Neither. DirectCare AI is cash-pay and fully online. No insurance, no referral, no waiting rooms. You only pay if a clinician approves your protocol and you decide to start.
+ Neither. DirectCare AI is cash-pay and fully online. No insurance, no referral, no waiting rooms. You pay after you finish the intake and choose a plan, before a clinician reviews it. If the clinician says no, you get a full refund.
 
  Where the lifestyle connects
 
@@ -9463,7 +9463,7 @@ Source: https://www.directcare.ai/lifestyle
 ### Show up ready.
 Leave them talking.
 
- A five-minute private intake. A US-licensed clinician builds your protocol. Plain, unmarked shipping to your door. No charge unless you qualify and decide to start.
+ A five-minute private intake. A US-licensed clinician builds your protocol. Plain, unmarked shipping to your door. Full refund if a clinician says no.
 
  Explore the lineup →
  [See care for both of you →](https://www.directcare.ai/together)

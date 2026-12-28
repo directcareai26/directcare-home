@@ -76,7 +76,7 @@ Source: https://www.directcare.ai/mens-health
 
 #### 5-minute intake
 
- Tell us about your symptoms, history, and goals. Free to start. You only pay if you qualify and decide to begin.
+ Tell us about your symptoms, history, and goals. Free to start. You pay after you finish the intake and choose a plan, before a clinician reviews it. If the clinician says no, you get a full refund.
 
  2
 

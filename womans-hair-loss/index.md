@@ -44,7 +44,7 @@ Source: https://www.directcare.ai/womans-hair-loss
  [Continue to Free Evaluation →](https://www.directcare.ai/womans-hair-loss/start)
 
  ← Back
- No charge if you don't qualify · HIPAA-protected
+ Full refund if a clinician says no · HIPAA-protected
 
  ![Woman in a robe styling her hair in a bathroom mirror]
 
@@ -159,7 +159,7 @@ Grow It Back.
 
  Find My Protocol →
  See Pricing
- 60-second match · No charge if you don't qualify
+ 60-second match · Full refund if a clinician says no
 
 ### A part that's quieter under bathroom light.
 
@@ -228,7 +228,7 @@ Grow It Back.
 
  [Start 24-Week →](https://www.directcare.ai/womans-hair-loss/start)
 
- If you don't medically qualify, you don't pay. Guaranteed.
+ Full refund if a clinician says no.
 
 ### Your regrowth timeline.
 
@@ -345,6 +345,6 @@ Grow It Back.
  Women's hair regrowth is $65 for a 4-week plan, $62 a month on the 12-week plan (billed $186), and $59 a month on the 24-week plan (billed $354). Every plan includes your custom-compounded protocol, clinician care and free shipping. Bloodwork is optional at $196 for the comprehensive panel.
 
  From $59/month · Free consult
- No charge if you don't qualify
+ Full refund if a clinician says no
 
  [Find My Protocol →](https://www.directcare.ai/womans-hair-loss/start)

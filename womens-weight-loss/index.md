@@ -164,7 +164,7 @@ You get a Care Coach.
 
  [Choose 52-Week →](https://www.directcare.ai/weight-loss/start)
 
- Pricing reflects the compounded medication, clinician care, Care Coaching, and shipping. **You are not charged until a US-licensed clinician approves your protocol.** Multi-week plans are billed as a single upfront payment. Monthly plan is billed each cycle, cancel anytime; refunds prorated for unshipped product.
+ Pricing reflects the compounded medication, clinician care, Care Coaching, and shipping. **You pay after you finish the intake and choose a plan, before a clinician reviews it. If the clinician says no, you get a full refund.** Multi-week plans are billed as a single upfront payment. Monthly plan is billed each cycle, cancel anytime; refunds prorated for unshipped product.
 
 ### Three things happen
 every time you meet your coach.
@@ -218,7 +218,7 @@ from intake to your door.
 
 #### Clinician review
 
- A US-licensed clinician reviews your profile and decides if compounded tirzepatide is appropriate, or tells you honestly if it isn't. No charge if you don't qualify.
+ A US-licensed clinician reviews your profile and decides if compounded tirzepatide is appropriate, or tells you honestly if it isn't. Full refund if a clinician says no.
 
  03
 
@@ -283,7 +283,7 @@ Provider Network
 
 ##### Still have a question?
 
- Take the 2-minute eligibility check. A US-licensed clinician will review and follow up, no charge if you don't qualify.
+ Take the 2-minute eligibility check. A US-licensed clinician will review and follow up. Full refund if the clinician says no.
 
  [Start free evaluation →](https://www.directcare.ai/weight-loss/start)
 
@@ -309,7 +309,7 @@ Provider Network
  GLP-1 medications can slow gastric emptying, which may temporarily reduce absorption of oral contraceptives — especially when starting or stepping up a dose. Most clinicians recommend using a backup non-hormonal method (e.g., barrier) for the first 4 weeks after starting and after any dose increase. IUDs, implants, and patches are not affected. Discuss your specific birth control with your DirectCare AI clinician during intake.
 
  Who is not a candidate?
- You should not start tirzepatide if you or a family member have a history of **medullary thyroid carcinoma (MTC) or Multiple Endocrine Neoplasia syndrome type 2 (MEN 2)**, severe gastrointestinal disease (including gastroparesis), severe pancreatitis, severe kidney impairment, or if you are **pregnant, planning pregnancy, or breastfeeding**. The clinician will also evaluate BMI, medication interactions, eating-disorder history, and recent gallbladder disease. We turn down patients who aren't appropriate, at no charge.
+ You should not start tirzepatide if you or a family member have a history of **medullary thyroid carcinoma (MTC) or Multiple Endocrine Neoplasia syndrome type 2 (MEN 2)**, severe gastrointestinal disease (including gastroparesis), severe pancreatitis, severe kidney impairment, or if you are **pregnant, planning pregnancy, or breastfeeding**. The clinician will also evaluate BMI, medication interactions, eating-disorder history, and recent gallbladder disease. We turn down patients who aren't appropriate and refund them in full.
 
  What are the most common side effects?
  Most patients experience some nausea, reflux, or constipation in the first 1 to 2 weeks of starting or stepping up a dose. Less common: vomiting, fatigue, injection-site reaction. Rare but serious: pancreatitis, gallbladder issues, allergic reaction. Your clinician will give you a side-effect protocol and an anti-nausea medication (Zofran) where indicated, and your Care Coach will run the side-effect-management module in your first sessions.

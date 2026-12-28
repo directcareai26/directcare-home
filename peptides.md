@@ -185,4 +185,4 @@ almost ready.
  Pregnant or breastfeeding women, people with active cancer, certain endocrine disorders, or specific medication interactions should not start most peptide therapies. Your clinician will screen during intake.
 
  How much do peptide protocols cost?
- Pricing varies by peptide. From ~$99/month for shorter courses (BPC-157, GHK-Cu) up to several hundred dollars per month for advanced stacks. The clinician consultation is free. You only pay if you qualify and decide to start a protocol.
+ Pricing varies by peptide. From ~$99/month for shorter courses (BPC-157, GHK-Cu) up to several hundred dollars per month for advanced stacks. The clinician consultation is free. You pay after you finish the intake and choose a plan, before a clinician reviews it. If the clinician says no, you get a full refund.

@@ -87,7 +87,7 @@ Source: https://www.directcare.ai/womens-health
 
 #### 5-minute intake
 
- Tell us about your symptoms, history, and goals. Free to start. You only pay if you qualify.
+ Tell us about your symptoms, history, and goals. Free to start. You pay after you finish the intake and choose a plan, before a clinician reviews it. If the clinician says no, you get a full refund.
 
  2
 
@@ -210,4 +210,4 @@ Source: https://www.directcare.ai/womens-health
  Yes. Your DirectCare AI portal includes asynchronous messaging with your care team. Side-effect questions, dose-adjustment requests, and routine refills all happen through the portal, no extra fees.
 
  What if a protocol isn't right for me?
- If labs or history rule out one pathway, your clinician walks you through alternatives. Non-hormonal symptom support, different GLP-1 dosing, supplement-first approaches, or lifestyle protocols. The intake is free; you don't pay until you start a protocol.
+ If labs or history rule out one pathway, your clinician walks you through alternatives. Non-hormonal symptom support, different GLP-1 dosing, supplement-first approaches, or lifestyle protocols. The intake is free. You pay after you finish the intake and choose a plan, before a clinician reviews it. If the clinician says no, you get a full refund.

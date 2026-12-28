@@ -145,7 +145,7 @@ Source: https://www.directcare.ai/hormone-replacement-therapy
 
 ### Three options, priced upfront.
 
- No insurance billing, no surprise charges. Your clinician will recommend the protocol that fits your symptoms and history, you pay only if you qualify and decide to start.
+ No insurance billing, no surprise charges. Your clinician will recommend the protocol that fits your symptoms and history. You pay after you finish the intake and choose a plan, before a clinician reviews it. If the clinician says no, you get a full refund.
 
  By mouth
 
@@ -165,7 +165,7 @@ Source: https://www.directcare.ai/hormone-replacement-therapy
 
  $178/ 12 weeks
 
- **Free evaluation.** No charge if you don't qualify. Cancel anytime. Pricing covers the medication, clinician oversight, secure messaging, and shipping, billed every 12 weeks at the price shown. Plans renew automatically until you cancel. Lab work, when indicated, is billed separately at member rates.
+ **Free evaluation.** You pay after you finish the intake and choose a plan, before a clinician reviews it. If the clinician says no, you get a full refund. Cancel anytime. Pricing covers the medication, clinician oversight, secure messaging, and shipping, billed every 12 weeks at the price shown. Plans renew automatically until you cancel. Lab work, when indicated, is billed separately at member rates.
 
  What to expect
 
@@ -263,9 +263,9 @@ Source: https://www.directcare.ai/hormone-replacement-therapy
 
  △
 
- Free evaluation if you don't qualify
+ Free evaluation
 
- ✓No charge
+ ✓Free
 
  ✗
 
@@ -362,7 +362,7 @@ Provider Network
  Contraindications include active or recent breast cancer, history of venous thromboembolism (DVT/PE), active liver disease, unexplained vaginal bleeding, known coronary heart disease, and recent stroke. Each is reviewed at intake. If HRT isn't appropriate for you, we offer non-hormonal symptom management.
 
  How much does HRT cost?
- Treatment is billed every 12 weeks: $178 without hormones (about $59 every 4 weeks), $199 for hormones by mouth (about $66 every 4 weeks), or $269 for a patch, cream or gel (about $90 every 4 weeks). If your clinician prescribes progesterone with it, that is included. Bloodwork is optional at $196 for the 80+ biomarker panel. The eligibility intake and clinician review are free — you only pay if you qualify and decide to start.
+ Treatment is billed every 12 weeks: $178 without hormones (about $59 every 4 weeks), $199 for hormones by mouth (about $66 every 4 weeks), or $269 for a patch, cream or gel (about $90 every 4 weeks). If your clinician prescribes progesterone with it, that is included. Bloodwork is optional at $196 for the 80+ biomarker panel. The intake is free. You pay after you finish the intake and choose a plan, before a clinician reviews it. If the clinician says no, you get a full refund.
 
  Can I take HRT with antidepressants?
  Yes, in most cases. HRT does not have major interactions with most SSRIs or SNRIs. In fact, some women on antidepressants for perimenopausal mood symptoms find they can reduce their antidepressant dose once HRT stabilizes their hormonal baseline. Always disclose all medications at intake.
@@ -371,6 +371,6 @@ Provider Network
  Current NAMS guidance does not place an arbitrary time limit on HRT. The decision to continue is individualized — based on ongoing symptom relief, risk profile (including age, cardiovascular health, bone density), and patient preference. Annual reassessment with your clinician is standard.
 
  From $178 every 12 weeks · Free consultation
- No charge if you don't qualify
+ Full refund if a clinician says no
 
  [See if HRT is right for me →](https://www.directcare.ai/hormone-replacement-therapy/start)

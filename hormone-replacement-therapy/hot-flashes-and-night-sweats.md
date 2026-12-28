@@ -222,4 +222,4 @@ Menopause symptoms · Treated online
  For most women under 60 or within 10 years of menopause without contraindications, current guidelines support HRT, and the benefits typically outweigh the risks. Transdermal estradiol (patch or gel) has the lowest clot risk profile. Your clinician will screen your personal medical history before prescribing.
 
  How much does treatment cost?
- HRT through DirectCare AI starts at $199 every 12 weeks, and a non-hormonal option is $178 every 12 weeks, depending on the protocol your clinician prescribes. The eligibility check and clinician review are free — you only pay if you qualify and decide to start.
+ HRT through DirectCare AI starts at $199 every 12 weeks, and a non-hormonal option is $178 every 12 weeks, depending on the protocol your clinician prescribes. The intake is free. You pay after you finish the intake and choose a plan, before a clinician reviews it. If the clinician says no, you get a full refund.

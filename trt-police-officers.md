@@ -98,7 +98,7 @@ Earlier Than You Think
 
 ### Three protocols, priced upfront.
 
- Built around the symptoms men actually feel. Flat energy, lost morning erections, gym plateaus, mental fog. Your clinician picks the right route from your bloodwork and symptoms. No insurance billing, no surprise charges. You pay only if you qualify and decide to start.
+ Built around the symptoms men actually feel. Flat energy, lost morning erections, gym plateaus, mental fog. Your clinician picks the right route from your bloodwork and symptoms. No insurance billing, no surprise charges. You pay after you finish the intake and choose a plan, before a clinician reviews it. If the clinician says no, your plan is refunded. The $50 lab fee is not refundable.
 
  Most chosen · TRT
 
@@ -133,7 +133,7 @@ Earlier Than You Think
  [Start your testosterone evaluation](https://www.directcare.ai/testosterone-replacement-therapy/start)
  ~ 2 min · Free · Reviewed within 24 hrs · No obligation
 
- **Free evaluation.** No charge if you don't qualify. Cancel anytime. Pricing covers the medication, clinician oversight, secure messaging, and shipping. In-person bloodwork is included with every TRT and enclomiphene subscription.
+ **Free evaluation.** You pay after you finish the intake and choose a plan, before a clinician reviews it. If the clinician says no, your plan is refunded. The $50 lab fee is not refundable. Cancel anytime. Pricing covers the medication, clinician oversight, secure messaging, and shipping. In-person bloodwork is included with every TRT and enclomiphene subscription.
 
 ### Am I a Candidate?
 
@@ -210,7 +210,7 @@ Earlier Than You Think
  Contraindications: active or recent prostate cancer, untreated severe sleep apnea, hematocrit above 54%, severe heart failure, breast cancer in men, untreated obstructive sleep apnea, and men actively trying to conceive (enclomiphene is the alternative for that case).
 
  How much does TRT cost?
- TRT starts at $89/month for injectable testosterone, $169/month for oral testosterone, and $59/month for enclomiphene. Bloodwork is optional at $196 for the 80+ biomarker panel. Intake and clinician review are free — you only pay if you qualify and decide to start.
+ TRT is $169 every 4 weeks for testosterone plus anastrozole, or $189 every 4 weeks for the enclomiphene pathway. Initial labs are $50, and gonadorelin can be added for $35 every 4 weeks. Bloodwork is optional at $196 for the 80+ biomarker panel. The intake is free. You pay after you finish the intake and choose a plan, before a clinician reviews it. If the clinician says no, your plan is refunded. The $50 lab fee is not refundable.
 
  Can I take TRT with my other medications?
  Most medications are compatible with TRT, but disclose everything at intake. Blood thinners (warfarin) may need dose adjustment because testosterone can affect coagulation. Insulin and oral diabetes medications may need adjustment as TRT improves insulin sensitivity.

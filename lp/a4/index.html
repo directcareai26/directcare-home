@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<!-- Ad landing page, edited by hand (scripts/lp does not generate it). Rules from scripts/lp/profiles.py apply:
+     condition-neutral URL, title, file names and dataLayer; GTM + dc-heat only; no drug names or doses;
+     what a visitor taps is never sent anywhere (data-heat-quiet). Prices: scripts/lp/funnels.py. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>See if you qualify | DirectCare AI</title>
+<meta name="description" content="Start with a free online intake. A US-licensed clinician reviews it after you choose a plan.">
+<meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://business.tellescope.com">
+<link rel="preload" href="/lp/assets/geist.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/lp/assets/film-4.jpg" as="image" fetchpriority="high">
+<link rel="icon" type="image/png" href="/icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-icon.png">
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});
+var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-N7ZG3PT8');</script>
+<script src="/js/dc-heat.js?v=20261228" defer></script>
+<style>
+@font-face{font-family:Geist;src:url(/lp/assets/geist.woff2) format('woff2');font-weight:400 900;font-display:swap}
+:root{color-scheme:light;--ink:#1A0D24;--plum:#2E1645;--purple:#853FAC;--lilac:#E9D8F5;--pale:#F6F0FA;--mut:#5B4F66;--go:#0E9F6E;--ease:cubic-bezier(.2,.8,.2,1)}
+*{box-sizing:border-box;min-width:0;margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font:17px/1.5 Geist,system-ui,sans-serif;color:var(--ink);background:#fff;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2{letter-spacing:-.035em;line-height:1.03;font-weight:700;text-wrap:balance}
+h1{font-size:clamp(44px,12.6vw,84px)}h2{font-size:clamp(35px,9.4vw,60px)}h3{font-size:20px;line-height:1.25;letter-spacing:-.01em}
+button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
+:focus-visible{outline:3px solid #B87BDC;outline-offset:3px}
+.w{max-width:1160px;margin:auto;padding:0 20px}
+section{padding:76px 0}
+.btn{display:flex;align-items:center;justify-content:center;min-height:60px;padding:0 28px;border-radius:16px;background:var(--go);background:#0B8159;color:#fff;font-weight:650;font-size:19px;text-decoration:none;position:relative;overflow:hidden;transition:transform .2s var(--ease)}
+.btn:active{transform:scale(.97)}
+.btn::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 40%,#ffffff55 50%,transparent 60%);transform:translateX(-100%);animation:shine 5s 2s infinite}
+@keyframes shine{0%{transform:translateX(-100%)}22%,100%{transform:translateX(100%)}}
+/* hero */
+.hero{position:relative;min-height:100svh;background:var(--plum);color:#fff;display:flex;flex-direction:column;padding:0;overflow:hidden}
+.film{position:absolute;inset:0 0 22% 0;overflow:hidden}
+.film video{width:100%;height:100%;object-fit:cover;object-position:50% 20%;animation:push 16s ease-out both}
+@keyframes push{from{transform:scale(1.12)}to{transform:scale(1)}}
+.film::after{content:"";position:absolute;inset:0;background:linear-gradient(#2E164599 0,#2E164500 22%,#2E164500 38%,#2E1645d9 78%,var(--plum) 100%)}
+.top{position:relative;display:flex;justify-content:space-between;align-items:center;padding:calc(18px + env(safe-area-inset-top)) 20px 18px}
+.top img{height:28px;filter:brightness(0) invert(1)}
+.pause{width:44px;height:44px;border-radius:50%;background:#2E164599;display:grid;place-items:center}
+.pitch{position:relative;margin-top:auto;padding:0 20px 28px;display:grid;gap:16px}
+.pitch p{font-size:18px;color:#EADFF2;max-width:34ch}
+.line{display:block;overflow:hidden;padding-bottom:.09em;margin-bottom:-.09em}.line>span{display:block}
+.js .line>span{animation:rise .9s var(--ease) both}.js .line:nth-child(2)>span{animation-delay:.12s}
+.js .late{animation:fade .8s .45s both}
+@keyframes rise{from{transform:translateY(105%)}}@keyframes fade{from{opacity:0;transform:translateY(14px)}}
+.pitch small{font-size:15px;color:#D5C5E0}
+/* reveal */
+.js .rv{opacity:0;transform:translateY(28px);transition:opacity .7s,transform .8s var(--ease)}.js .rv.in{opacity:1;transform:none}
+
+.film::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(#0E0726f0,#1B0E3Ad0);opacity:0}
+.js .film::before{animation:dawn 4.5s .3s ease-in-out both}@keyframes dawn{0%,12%{opacity:1}100%{opacity:0}}
+.pause{z-index:2}
+/* day */
+.sky{position:relative;border-radius:28px;overflow:hidden;background:#150B30;color:#fff;margin-top:28px}
+.air{position:relative;height:210px;overflow:hidden}
+.air i{position:absolute;inset:0;opacity:0;transition:opacity .9s}.air i.on{opacity:1}
+.air .night{background:linear-gradient(#0E0726,#33205F)}.air .dawn{background:linear-gradient(#33205F,#A8568F 70%,#F0A07C)}
+.air .day{background:linear-gradient(#6D4BB4,#C9A2E4)}.air .dusk{background:linear-gradient(#472568,#B9507E 65%,#F08A6B)}
+.air .stars{background:radial-gradient(circle,#fff 1px,transparent 1.6px) 0 0/67px 53px,radial-gradient(circle,#ffffffa0 1px,transparent 1.5px) 31px 22px/89px 71px}
+.wheel{position:absolute;left:50%;top:222px;width:0;height:0;transition:transform 1.1s cubic-bezier(.5,0,.2,1)}
+.wheel b{position:absolute;width:56px;height:56px;margin:-28px;border-radius:50%}
+.wheel .sun{top:-146px;background:#FFD98A;box-shadow:0 0 50px 14px #FFD98A80}
+.wheel .moon{top:146px;background:#EFE6FF;box-shadow:0 0 34px 5px #EFE6FF55}.wheel .moon::after{content:"";position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 68% 62%,#CDBDEB 0 6px,transparent 7px),radial-gradient(circle at 36% 38%,#CDBDEB 0 9px,transparent 10px)}
+.hill{position:absolute;inset:auto -10% -1px;height:44px;background:var(--plum);border-radius:50% 50% 0 0/100% 100% 0 0}
+.told{position:relative;background:var(--plum);padding:6px 22px 26px;display:grid;gap:16px}
+.clock{font-size:46px;font-weight:700;letter-spacing:-.045em;line-height:1;font-variant-numeric:tabular-nums}
+.told output{display:block;font-size:20px;line-height:1.35;font-weight:500;min-height:5.4em}.told output.sw{animation:fade .45s var(--ease)}
+.told small{color:#D9C9E8}
+.chips{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:26px}
+.chip{min-height:58px;padding:8px 14px;border-radius:16px;background:var(--pale);font-weight:650;font-size:18px;line-height:1.2;text-align:left;display:flex;align-items:center;gap:11px;transition:background .25s,color .25s,transform .35s cubic-bezier(.3,1.8,.5,1)}
+.chip::before{content:"";flex:none;width:14px;height:14px;border-radius:50%;border:3px solid var(--purple);transition:.25s}
+.chip[aria-pressed=true]{background:var(--purple);color:#fff;transform:scale(1.03)}.chip[aria-pressed=true]::before{background:#fff;border-color:#fff}
+/* years */
+.years{background:var(--pale)}.years p{margin-top:16px;max-width:46ch;font-size:18px;color:var(--mut)}
+.plot{position:relative;margin-top:28px;touch-action:pan-y}
+.plot svg{display:block;width:100%;overflow:visible}
+.plot input{-webkit-appearance:none;appearance:none;display:block;width:calc(100% + 36px);margin:0 -18px;height:52px;background:none;cursor:grab;position:relative}
+.plot input::-webkit-slider-runnable-track{height:8px;background:linear-gradient(90deg,transparent 18px,#D9C2EA 18px calc(100% - 18px),transparent 0)}
+.plot input::-moz-range-track{height:8px;background:linear-gradient(90deg,transparent 18px,#D9C2EA 18px calc(100% - 18px),transparent 0)}
+.plot input::-webkit-slider-thumb{-webkit-appearance:none;width:36px;height:36px;margin-top:-14px;border-radius:50%;background:var(--purple);border:5px solid #fff;box-shadow:0 3px 12px #2E164555}
+.plot input::-moz-range-thumb{width:26px;height:26px;border-radius:50%;background:var(--purple);border:5px solid #fff;box-shadow:0 3px 12px #2E164555}
+.age{display:grid;grid-template-columns:auto 1fr;gap:20px;align-items:start;margin-top:14px;min-height:150px}
+.age>b{font-size:72px;line-height:.9;letter-spacing:-.06em;color:var(--purple);font-variant-numeric:tabular-nums;min-width:1.15em}
+.age p{margin:5px 0 0;font-size:17px}.years small{display:block;color:var(--mut);margin-top:14px}
+/* plans */
+.plans{background:var(--purple);color:#fff}
+.picks{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:28px 0 20px}
+.pick{border-radius:18px;background:#ffffff1f;padding:16px 6px 14px;display:grid;justify-items:center;align-content:start;gap:10px;font-weight:650;font-size:16px;line-height:1.2;text-align:center;transition:background .3s,color .3s,transform .4s cubic-bezier(.3,1.7,.5,1)}
+.pick svg{width:54px;height:54px;transition:transform .6s cubic-bezier(.3,1.7,.5,1)}
+.pick[aria-pressed=true]{background:#fff;color:var(--ink);transform:translateY(-4px)}.pick[aria-pressed=true] svg{transform:rotate(-14deg) scale(1.12)}
+.pick svg .a{fill:#fff}.pick svg .b{fill:#D9A8F5}.pick[aria-pressed=true] svg .a{fill:var(--purple)}
+#desc{font-size:18px;min-height:3em}
+.price{font-size:clamp(88px,27vw,150px);font-weight:750;letter-spacing:-.06em;line-height:.95;font-variant-numeric:tabular-nums}
+.per{font-size:19px;font-weight:600;margin:6px 0 20px}
+.rows div{display:flex;justify-content:space-between;gap:16px;padding:15px 0;border-top:1px solid #ffffff40}.rows b{text-align:right}
+.plans .note{color:#F6EBFC;margin:18px 0 22px}
+.plans .btn{background:#fff;color:var(--ink)}
+/* cards */
+.flips{display:grid;gap:12px;margin:28px 0 24px;perspective:1200px}
+.flip{display:grid;text-align:left;width:100%;min-height:128px;transform-style:preserve-3d;transition:transform .7s var(--ease)}
+.flip[aria-pressed=true]{transform:rotateX(180deg)}
+.flip>span{grid-area:1/1;border-radius:22px;padding:22px;backface-visibility:hidden;-webkit-backface-visibility:hidden;display:flex;align-items:center;justify-content:space-between;gap:16px;font-weight:650;font-size:21px;line-height:1.25;letter-spacing:-.01em}
+.flip .f{background:var(--pale)}.flip .k{background:var(--plum);color:#fff;transform:rotateX(180deg);font-size:18px;font-weight:550;letter-spacing:0;line-height:1.35}
+.flip .f::after{content:"+";flex:none;width:36px;height:36px;border-radius:50%;background:var(--purple);color:#fff;display:grid;place-items:center;font-size:24px;line-height:1;padding-bottom:3px}
+.cap{position:absolute;z-index:1;left:10px;bottom:10px;background:#fff;color:var(--ink);font-size:13px;line-height:17px;padding:4px 8px;border-radius:6px}
+.imgw{position:relative}
+.nofit{list-style:none;padding:0;margin-top:20px;display:grid;gap:12px}.nofit li{padding-left:28px;position:relative}.nofit li::before{content:"";position:absolute;left:0;top:11px;width:14px;height:4px;border-radius:2px;background:var(--purple)}
+/* steps */
+.path{position:relative;margin-top:36px;padding-left:46px;display:grid;gap:38px}
+.path::before,.path i.fill{content:"";position:absolute;left:13px;top:8px;bottom:8px;width:4px;border-radius:2px;background:var(--lilac)}
+.path i.fill{background:var(--purple);transform-origin:top;transform:scaleY(var(--p,1))}
+.st{position:relative}.st::before{content:"";position:absolute;left:-41px;top:3px;width:14px;height:14px;box-sizing:content-box;border:4px solid var(--lilac);border-radius:50%;background:#fff;transition:.4s}
+.st.on::before{border-color:var(--purple);background:var(--purple)}
+.st p{color:var(--mut);margin-top:5px}
+.duo{display:grid;gap:36px}.duo img{width:100%;border-radius:26px;display:block;aspect-ratio:4/5;object-fit:cover;object-position:50% 30%}
+.imgw{overflow:hidden;border-radius:26px}.imgw img{transform:translateY(var(--y,0)) scale(1.1)}
+/* faq */
+.faq{background:var(--pale)}
+details{border-top:1px solid #D7C3E6}details:last-of-type{border-bottom:1px solid #D7C3E6}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:14px;padding:21px 0;font-weight:650;font-size:19px;line-height:1.3}
+summary::-webkit-details-marker{display:none}summary::after{content:"";flex:none;width:11px;height:11px;border:solid var(--purple);border-width:0 3px 3px 0;transform:rotate(45deg);transition:transform .3s}
+details[open] summary::after{transform:rotate(-135deg)}details p{padding:0 0 22px;color:var(--mut)}details[open] p{animation:fade .4s}
+/* intake */
+#start{background:var(--plum);color:#fff;scroll-margin-top:0}
+/* height comes from Tellescope's postMessage; this is only the fallback before it arrives */
+#intake{border:0;display:block;width:100%;height:1100px;margin-top:26px;background:#fff;border-radius:20px}
+footer{background:var(--plum);color:#CDBCD9;font-size:15px;padding:0 0 calc(48px + env(safe-area-inset-bottom))}footer p{max-width:80ch}footer p+p{margin-top:12px}
+.bar{position:fixed;inset:auto 0 0;z-index:9;background:#fff;box-shadow:0 -6px 26px #24143226;padding:11px 16px calc(11px + env(safe-area-inset-bottom));display:flex;align-items:center;justify-content:space-between;gap:12px;transform:translateY(115%);visibility:hidden;transition:transform .45s var(--ease),visibility .45s}
+.bar.show{transform:none;visibility:visible}.bar b{display:block;font-size:19px;line-height:1.2}.bar small{color:var(--mut);font-size:14px}.bar .btn{min-height:50px;font-size:17px;padding:0 20px;border-radius:13px}
+@media(max-width:899px) and (max-height:700px){h1{font-size:40px}}
+@media(min-width:900px){
+section{padding:120px 0}.w{padding:0 40px}
+.hero{min-height:min(100svh,860px)}.film{inset:0 0 0 46%}.film video{object-position:50% 25%}
+.film::after{background:linear-gradient(90deg,var(--plum) 0,#2E164500 34%)}
+.top,.pitch{width:100%;max-width:1160px;margin-inline:auto;padding-inline:40px}.top img{height:36px}
+.pitch{margin-block:auto;gap:24px;padding-bottom:80px}.pitch>*{max-width:560px}.pitch h1{font-size:66px}.pitch p{font-size:21px}.btn{justify-self:start}
+.duo{grid-template-columns:1fr 1fr;gap:80px;align-items:center}.duo.t{align-items:start}
+.btn:hover{transform:translateY(-2px)}.bar{padding-inline:max(40px,calc((100% - 1080px)/2))}
+
+.air{height:270px}.wheel{top:290px}.wheel .sun{top:-205px}.wheel .moon{top:205px}.wheel b{width:72px;height:72px;margin:-36px}
+.told{padding:10px 36px 36px}.clock{font-size:64px}.told output{font-size:22px;min-height:4.2em}.sky{margin-top:0}
+.chip:hover{background:var(--lilac)}.chip[aria-pressed=true]:hover{background:var(--purple)}
+.pick{font-size:18px;padding:24px 12px 20px}.pick:hover{background:#ffffff33}.pick[aria-pressed=true]:hover{background:#fff}.pick svg{width:76px;height:76px}
+.flips{grid-template-columns:repeat(3,1fr);gap:18px}.flip{min-height:200px;transition-duration:.8s}.flip>span{padding:28px;font-size:25px;align-items:flex-start}.flip .k{font-size:20px}
+.age>b{font-size:120px}.age p{font-size:19px}.age h3{font-size:26px}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.js .rv{opacity:1;transform:none}.imgw img{transform:none}}
+</style><script>document.documentElement.classList.add('js')</script></head>
+<body data-variant="a4">
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-N7ZG3PT8" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<header class="hero" id="hero">
+ <div class="film"><video id="vid" src="/lp/assets/film-4.mp4" poster="/lp/assets/film-4.jpg" autoplay muted loop playsinline aria-hidden="true"></video></div>
+ <div class="top"><img src="/logo-color.png" alt="DirectCare AI"><button class="pause" id="pause" aria-label="Pause video"><svg width="16" height="16" viewBox="0 0 16 16" fill="#fff"><path id="picon" d="M3 2h3v12H3zM10 2h3v12h-3z"/></svg></button></div>
+ <div class="pitch">
+  <h1><span class="line"><span>Awake at 3 a.m.?</span></span><span class="line"><span>Could be hormones.</span></span></h1>
+  <p class="late">Night sweats, broken sleep and a short fuse can be part of perimenopause or menopause. A licensed clinician can help you find out.</p>
+  <a class="btn late" href="#check" data-cta="hero">Check my symptoms</a>
+  <small class="late">Free intake. Treatment from $178 every 12 weeks.<br>AI-generated video. Not a patient.</small>
+ </div>
+</header>
+<main>
+<section id="check"><div class="w duo">
+ <div class="rv"><h2>How does your day go?</h2><div class="chips" id="chips" data-heat-quiet></div></div>
+ <div class="sky rv"><div class="air" aria-hidden="true"><i class="night on"></i><i class="dawn"></i><i class="day"></i><i class="dusk"></i><i class="stars on"></i><div class="wheel" id="wheel"><b class="sun"></b><b class="moon"></b></div><div class="hill"></div></div>
+ <div class="told"><div class="clock" id="clock" aria-hidden="true">12:00 a.m.</div><output id="say">Tap what sounds familiar and watch the day go by.</output>
+ <a class="btn" href="#start" data-cta="check">Start my free intake</a><small>We don’t record which ones you tap.</small></div></div>
+</div></section>
+<section class="years"><div class="w rv">
+ <h2>Estrogen doesn’t fade quietly.</h2>
+ <p>In perimenopause it can swing from one day to the next. That’s why one normal blood test doesn’t settle the question.</p>
+ <div class="plot" id="plot" data-heat-quiet><svg id="cv" role="img" aria-label="Illustration: estrogen cycles evenly in the late 30s, swings widely in the 40s, then settles low after menopause"></svg>
+ <input id="yr" type="range" min="35" max="60" step="0.1" value="35" aria-label="Drag through the years, age 35 to 60">
+ <div class="age"><b id="ag">35</b><div><h3 id="st"></h3><p id="sx"></p></div></div></div>
+ <small>Drag the dot. This is an illustration, not a measurement of your levels. Timing differs for everyone.</small>
+</div></section>
+<section class="plans"><div class="w duo t">
+ <div class="rv"><h2>Hormones, or not. You see the price first.</h2>
+ <div class="picks" id="picks" role="group" aria-label="Choose a treatment type" data-heat-quiet>
+  <button class="pick" aria-pressed="true"><svg viewBox="0 0 54 54" aria-hidden="true"><g transform="rotate(45 27 27)"><path class="a" d="M17 27V17a10 10 0 0 1 20 0v10z"/><path class="b" d="M17 27v10a10 10 0 0 0 20 0V27z"/></g></svg>Without hormones</button>
+  <button class="pick" aria-pressed="false"><svg viewBox="0 0 54 54" aria-hidden="true"><circle class="a" cx="27" cy="27" r="17"/><path class="b" d="M12 25h30v4H12z"/></svg>Hormones by mouth</button>
+  <button class="pick" aria-pressed="false"><svg viewBox="0 0 54 54" aria-hidden="true"><rect class="a" x="9" y="9" width="36" height="36" rx="11"/><rect class="b" x="18" y="18" width="18" height="18" rx="5"/></svg>Patch, cream or gel</button></div>
+ <p id="desc"></p></div>
+ <div class="rv"><div class="price">$<span id="amt">178</span></div><p class="per">every 12 weeks, about $<span id="mo">59</span> every 4 weeks</p>
+ <div class="rows"><div><span>Clinician care and messages</span><b>Included</b></div><div id="prog"><span>Second hormone, if you need one</span><b>Included</b></div><div><span>Shipping, plain box</span><b>Included</b></div><div><span>Membership fee</span><b>None</b></div></div>
+ <p class="note">The full price is charged every 12 weeks and renews until you cancel. You pay after the intake, before a clinician reviews it. If they decide it isn’t right for you, you get a full refund. Optional bloodwork is $196.</p>
+ <a class="btn" href="#start" data-cta="price">Start my free intake</a>
+ <p class="note" style="margin-bottom:0">All options are compounded for you by a licensed US pharmacy. Compounded medications are not FDA-approved, and the FDA has not reviewed them for safety, effectiveness or quality.</p></div>
+</div></section>
+<section><div class="w rv"><h2>Remember the 2002 headlines?</h2>
+ <p style="margin-top:16px;max-width:52ch;font-size:18px;color:var(--mut)">They came from a study where most of the women were 60 or older. Researchers have looked again since, and the risk isn’t the same for everyone. Tap to see what a clinician checks.</p>
+ <div class="flips" id="flips" data-heat-quiet>
+  <button class="flip" aria-pressed="false"><span class="f">One warning for every woman</span><span class="k" aria-hidden="true">Your age, and how long it’s been since your last period.</span></button>
+  <button class="flip" aria-pressed="false"><span class="f">One kind of hormone pill</span><span class="k" aria-hidden="true">Which hormone, and whether it’s a pill or goes on the skin.</span></button>
+  <button class="flip" aria-pressed="false"><span class="f">Nothing about your history</span><span class="k" aria-hidden="true">Any history of clots, stroke, cancer, or heart or liver disease.</span></button></div>
+ <p style="max-width:62ch">Hormone therapy does carry risks, including blood clots, stroke and some cancers. For some women the right answer is no, or an option without hormones.</p>
+</div></section>
+<section style="padding-top:0"><div class="w duo">
+ <div class="imgw rv"><span class="cap">AI-generated image. Not a patient or a result.</span><img id="life" src="/lp/assets/life-4.jpg" width="800" height="800" loading="lazy" alt="A woman with curly hair holding a mug at a sunlit kitchen table"></div>
+ <div><h2 class="rv">From your kitchen table.</h2>
+ <div class="path" id="path"><i class="fill"></i>
+  <div class="st"><h3>Answer the intake</h3><p>Your symptoms, your periods, your health and family history.</p></div>
+  <div class="st"><h3>Choose a plan</h3><p>You pay here. If your answers rule you out first, you pay nothing.</p></div>
+  <div class="st"><h3>A clinician reviews it</h3><p>Licensed in your state. They decide if treatment fits, and which kind.</p></div>
+  <div class="st"><h3>Open a plain box</h3><p>If prescribed, a licensed US pharmacy ships it to your door.</p></div>
+ </div></div>
+</div></section>
+<section class="faq"><div class="w duo t"><div class="rv"><h2>Hormones may not be right if</h2><ul class="nofit"><li>You have or had breast cancer or another hormone-sensitive cancer</li><li>You’ve had a blood clot, stroke or heart attack, or have heart disease</li><li>You have active liver disease</li><li>You have vaginal bleeding nobody has explained. Get that checked in person first.</li><li>You’re pregnant or could be</li></ul><p style="margin-top:18px;color:var(--mut)">Tell the clinician if any of these apply. An option without hormones may still be possible.</p></div>
+ <div class="rv" data-heat-quiet><h2 style="margin-bottom:26px">Good questions.</h2>
+ <details><summary>Am I too young for this?</summary><p>Perimenopause often begins in the 40s, and sometimes earlier. Changing periods along with poor sleep, mood changes or hot flashes are worth raising with a clinician.</p></details>
+ <details><summary>Is hormone therapy safe?</summary><p>It depends on your age, how long since your last period, and your history. For many healthy women under 60, or within 10 years of menopause, guidelines say benefits can outweigh risks. A clinician checks yours first.</p></details>
+ <details><summary>Do I need bloodwork?</summary><p>Not always. Many women are assessed on symptoms and history. An optional panel is $196, and a clinician may recommend it.</p></details>
+ <details><summary>What if I still have a uterus?</summary><p>Estrogen on its own can thicken the lining of the uterus. Your clinician decides whether you also need a second hormone to protect it. If you do, it’s included in the price.</p></details>
+ <details><summary>Can I cancel?</summary><p>Yes, anytime. Email contact@directcareai.com or call 888-298-6718 at least 72 hours before your next billing date.</p></details>
+</div></div></section>
+<section id="start" tabindex="-1" style="outline:0" aria-label="Start your evaluation"><div class="w" style="max-width:760px"><h2>Tell us about your nights.</h2><p style="margin-top:14px;font-size:18px;color:#EADFF2">The intake is free to complete. You pay when you choose a plan, before a clinician reviews it. Plans renew every 12 weeks until you cancel. Cancel by email or phone at least 72 hours before your next billing date. If the clinician says no, you get a full refund.</p>
+ <iframe id="intake" src="https://business.tellescope.com/e/public/form?f=6a91c05fa9cb082abb340d64&amp;businessId=67fe9d4248c4ab911e8bdcd6&amp;nextFormId=&amp;publicIdentifier=&amp;customTypeId=&amp;orgIds=&amp;skipMatch=false&amp;autoStart=false&amp;sessionId=&amp;" title="Evaluation form" loading="eager" allow="clipboard-write; clipboard-read" referrerpolicy="no-referrer-when-downgrade"></iframe></div></section>
+</main>
+<footer><div class="w"><p>LegitScript certified. Treatment is available only if a US-licensed clinician finds it appropriate. Not available in all states. Individual results vary. Hormone therapy carries risks, including for women with a history of certain cancers, blood clots, stroke or liver disease, and is not appropriate for everyone.</p><p>If you have a side effect, contact your clinician right away. Don’t stop a non-hormonal medicine suddenly without asking them first. You can report it to us at <a style="color:#fff" href="mailto:support@directcare.ai">support@directcare.ai</a>, or to the FDA at <a style="color:#fff" href="https://www.fda.gov/safety/medwatch-fda-safety-information-and-adverse-event-reporting-program">MedWatch</a> or 1-800-FDA-1088. Tell your clinician if you are pregnant, planning to become pregnant, or breastfeeding.</p><p><a style="color:#fff" href="/privacy-policy">Privacy</a> &middot; <a style="color:#fff" href="/terms-and-conditions">Terms</a></p><p>The video and photo are AI-generated illustrations, not patients. DirectCare AI, 1489 W. Palmetto Park Road, Suite 500, Boca Raton, FL 33486</p></div></footer>
+<div class="bar" id="bar"><div><b>From $178</b><small>every 12 weeks</small></div><a class="btn" href="#start" data-cta="sticky">Start free</a></div>
+<script>
+{
+const $=i=>document.getElementById(i),all=q=>[...document.querySelectorAll(q)],calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+// the day: display only, never recorded
+const DAY=[['Night sweats',3,'night','They can soak the sheets even in a cold room. There are treatments with hormones, and without.'],
+['Broken sleep',5,'dawn','Awake before the alarm, again. Hormone changes can be one reason. A clinician will ask about others too.'],
+['Lost words',10,'day','The word was right there. This is common around perimenopause, and poor sleep and stress can add to it.'],
+['Hot flashes',14,'day','Heat that climbs from chest to face. There are treatments with hormones, and without.'],
+['Short fuse',16,'dusk','Mood can shift along with hormones. It can have other causes too, so say how long it’s been going on.'],
+['Dryness',22,'night','Easy to leave off the list. There are treatments made for it, so it’s worth saying out loud.']];
+$('chips').innerHTML=DAY.map((d,i)=>`<button class="chip" aria-pressed="false" data-i="${i}">${d[0]}</button>`).join('');
+let hour=0,spin,picked=[];
+const tell=h=>{const m=Math.round(h*12)*5,H=Math.floor(m/60)%24;$('clock').textContent=(H%12||12)+':'+String(m%60).padStart(2,'0')+(H<12?' a.m.':' p.m.')};
+const go=(h,sky)=>{$('wheel').style.transform=`rotate(${(h-12)*15}deg)`;all('.air i').forEach(i=>i.classList.toggle('on',i.classList.contains(sky)||i.classList.contains('stars')&&sky=='night'));
+ cancelAnimationFrame(spin);const a=hour,t0=performance.now();const f=t=>{const q=calm?1:Math.min(1,Math.max(0,(t-t0)/1000));hour=a+(h-a)*(1-(1-q)**3);tell(hour);if(q<1)spin=requestAnimationFrame(f)};f(t0)};
+go(0,'night');
+$('chips').onclick=e=>{const b=e.target.closest('.chip');if(!b)return;const i=+b.dataset.i,on=b.getAttribute('aria-pressed')!='true';b.setAttribute('aria-pressed',on);
+ picked=picked.filter(x=>x!=i);if(on)picked.push(i);const d=DAY[picked[picked.length-1]],o=$('say');
+ if(d){go(d[1],d[2]);o.textContent=d[3]+(picked.length>2?' With '+picked.length+' on your list, tell the clinician about all of them.':'')}
+ else{go(0,'night');o.textContent='Tap what sounds familiar and watch the day go by.'}
+ o.classList.remove('sw');void o.offsetWidth;o.classList.add('sw')};
+// the years: an illustration, not data
+const lev=a=>{const s=(x,p,q)=>{const k=Math.max(0,Math.min(1,(x-p)/(q-p)));return k*k*(3-2*k)},peri=s(a,41,45)*(1-s(a,50.5,53)),post=s(a,49.5,54),w=Math.sin(a*5.2),r=Math.sin(a*8.3+1)*.6+Math.sin(a*3.1)*.4;
+ return .6-.46*post+(1-post)*(1-peri)*.13*w+peri*.36*(w*.45+r*.75)};
+const ST=[[42,'Fairly steady','Each cycle rises and falls in a rhythm the body knows.'],[51,'Perimenopause','Bigger, less predictable swings. Periods may come early, late or not at all.'],[52.5,'Menopause','Twelve months without a period. In the US the average age is about 51 to 52.'],[99,'After menopause','Lower and steadier. Hot flashes often ease with time. Dryness often doesn’t without treatment.']];
+let W=0,Hh=0,line='';const X=a=>(a-35)/25*W,Y=a=>16+(1-Math.max(.04,Math.min(1.02,lev(a))))*(Hh-50);
+const mark=()=>{const a=+$('yr').value;$('cut').setAttribute('width',Math.max(0,X(a)));$('dot').setAttribute('cx',X(a));$('dot').setAttribute('cy',Y(a));$('ag').textContent=Math.floor(a);
+ const s=ST.find(z=>a<z[0]);if($('st').textContent!=s[1]){$('st').textContent=s[1];$('sx').textContent=s[2]}$('yr').setAttribute('aria-valuetext','Age '+Math.floor(a)+', '+s[1])};
+const draw=()=>{const v=$('cv');W=v.clientWidth;Hh=W<600?220:320;if(!W)return;v.setAttribute('viewBox',`0 0 ${W} ${Hh}`);v.style.height=Hh+'px';line='';for(let a=35;a<=60.01;a+=.05)line+=(line?'L':'M')+X(a).toFixed(1)+' '+Y(a).toFixed(1);
+ v.innerHTML=`<defs><clipPath id="cp"><rect id="cut" x="0" y="-20" width="0" height="${Hh+20}"/></clipPath></defs><rect x="${X(42)}" y="0" width="${X(51)-X(42)}" height="${Hh-26}" rx="14" fill="#E9D8F5"/><text x="${(X(42)+X(51))/2}" y="${Hh-6}" text-anchor="middle" font-size="15" font-weight="600" fill="#5B4F66">Perimenopause</text><path d="${line}" fill="none" stroke="#C3A3DA" stroke-width="3" stroke-linejoin="round"/><g clip-path="url(#cp)"><path d="${line}" fill="none" stroke="#853FAC" stroke-width="5" stroke-linejoin="round"/></g><circle id="dot" r="11" fill="#2E1645" stroke="#fff" stroke-width="4"/>`;mark()};
+draw();const sizeWatch=new ResizeObserver(draw);sizeWatch.observe($('cv'));
+let mine=false;$('yr').oninput=()=>{mine=true;mark()};$('yr').onpointerdown=()=>{mine=true};
+const tour=new IntersectionObserver(es=>{if(!es[es.length-1].isIntersecting)return;tour.disconnect();if(mine)return;if(calm){$('yr').value=46;mark();return}
+ const t0=performance.now(),f=t=>{if(mine)return;const q=Math.min(1,Math.max(0,(t-t0)/3200));$('yr').value=35+11.5*(1-(1-q)**2);mark();if(q<1)requestAnimationFrame(f)};requestAnimationFrame(f)},{threshold:.6});tour.observe($('plot'));
+// plans
+const P=[[178,59,'A daily pill with no hormones in it, for women who can’t take them or would rather not.'],[199,66,'A daily pill, if a clinician finds hormones by mouth are right for you.'],[269,90,'Used on the skin or locally. Your clinician helps choose which one.']];let cur=178,raf;
+const pick=k=>{all('.pick').forEach((b,i)=>b.setAttribute('aria-pressed',i==k));$('desc').textContent=P[k][2];$('mo').textContent=P[k][1];$('prog').style.display=k?'':'none';
+ const to=P[k][0],from=cur,t0=performance.now();cancelAnimationFrame(raf);const f=t=>{const q=calm?1:Math.min(1,Math.max(0,(t-t0)/550));cur=Math.round(from+(to-from)*(1-(1-q)**3));$('amt').textContent=cur;if(q<1)raf=requestAnimationFrame(f)};f(t0)};
+all('.pick').forEach((b,i)=>b.onclick=()=>pick(i));pick(0);
+// cards
+all('.flip').forEach(b=>b.onclick=()=>{const on=b.getAttribute('aria-pressed')!='true';b.setAttribute('aria-pressed',on);b.children[0].setAttribute('aria-hidden',on);b.children[1].setAttribute('aria-hidden',!on)});
+// reveal, sticky bar
+const seen=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');seen.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(e=>seen.observe(e));
+let past=false,atForm=false;const bar=()=>$('bar').classList.toggle('show',past&&!atForm);
+const heroWatch=new IntersectionObserver(([e])=>{past=!e.isIntersecting;bar()});heroWatch.observe($('hero'));
+const formWatch=new IntersectionObserver(([e])=>{atForm=e.isIntersecting||e.boundingClientRect.top<0;bar()});formWatch.observe($('start'));
+// scroll-linked path and photo
+const steps=[...document.querySelectorAll('.st')];let tick=0;
+const onS=()=>{tick=0;const h=innerHeight,r=$('path').getBoundingClientRect(),p=calm?1:Math.max(0,Math.min(1,(h*.62-r.top)/r.height));$('path').style.setProperty('--p',p);
+ steps.forEach(s=>s.classList.toggle('on',calm||s.getBoundingClientRect().top<h*.62));
+ if(!calm){const q=$('life').parentNode.getBoundingClientRect();$('life').style.setProperty('--y',Math.max(-4,Math.min(4,(q.top+q.height/2-h/2)/h*-8))+'%')}};
+addEventListener('scroll',()=>{if(!tick)tick=requestAnimationFrame(onS)},{passive:true});onS();
+// video
+const V=$('vid'),ic=()=>{$('picon').setAttribute('d',V.paused?'M4 2l10 6-10 6z':'M3 2h3v12H3zM10 2h3v12h-3z');$('pause').setAttribute('aria-label',V.paused?'Play video':'Pause video')};
+V.onplay=V.onpause=ic;$('pause').onclick=()=>V.paused?V.play().catch(()=>{}):V.pause();if(calm){V.removeAttribute('autoplay');V.pause();ic()}
+// intake: same events as lp/a1. What was tapped is never part of any event.
+const FORM='https://business.tellescope.com',frame=$('intake'),start=$('start'),sent={};
+const dl=(event,extra)=>{(window.dataLayer=window.dataLayer||[]).push({event,variant:document.body.dataset.variant,...extra})};
+const once=ev=>{if(!sent[ev]){sent[ev]=1;dl(ev)}};
+dl('lp_view');
+document.addEventListener('click',ev=>{const a=ev.target.closest&&ev.target.closest('a[data-cta]');if(!a)return;
+ ev.preventDefault();dl('cta_click',{placement:a.dataset.cta});const to=document.querySelector(a.getAttribute('href'));
+ to.scrollIntoView({behavior:calm?'auto':'smooth',block:'start'});if(to===start){start.focus({preventScroll:true});once('intake_start')}});
+new IntersectionObserver((es,o)=>{if(es[es.length-1].isIntersecting){once('intake_start');o.disconnect()}},{rootMargin:'0px 0px -45% 0px'}).observe(frame);
+addEventListener('message',ev=>{if(ev.origin!==FORM||ev.source!==frame.contentWindow)return;let d=ev.data;
+ if(typeof d==='string'){if(d.toLowerCase().includes('submit'))once('intake_lead');try{d=JSON.parse(d)}catch{return}}
+ if(!d||typeof d!=='object')return;
+ if(d.type==='height'&&+d.height>0)frame.style.height=Math.min(Math.max(+d.height+32,420),6000)+'px';
+ if(d.type==='submit'||d.submitted)once('intake_lead');
+ if(d.type==='continue_to_payment')once('continue_to_payment')});
+}
+</script></body></html>

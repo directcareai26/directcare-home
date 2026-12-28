@@ -131,7 +131,7 @@ PRODUCTS = {
         "product_link": "/surge-max/",
         "product_eyebrow": "Get your edge back.",
         "product_headline": "Sexual health, prescribed and discreet.",
-        "product_blurb": "Compounded sildenafil, tadalafil, and combination protocols. US-licensed clinician oversight. Shipped discreetly.",
+        "product_blurb": "Compounded prescription ED treatments. US-licensed clinician oversight. Shipped discreetly.",
         "product_cta_label": "See your options",
     },
     "Hair Regrowth": {

@@ -146,7 +146,7 @@ Save up to 80% on prescriptions with the DirectCare Pharmacy Card. [Get yours fr
 
 #### Surge Max: PDE5 protocols, prescribed online.
 
- DirectCare AI prescribes compounded sildenafil, tadalafil, and daily low-dose tadalafil protocols — matched to your lifestyle and bloodwork, shipped discreetly.
+ US-licensed clinicians prescribe compounded on-demand and daily ED treatments through DirectCare AI, shipped discreetly.
 
  [Get Surge Max →](https://www.directcare.ai/surge-max)
 

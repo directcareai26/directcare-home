@@ -110,7 +110,7 @@ Source: https://www.directcare.ai/together
 
 ### Two intakes. One household.
 
- You each complete your own private intake. Your medical history stays yours. The shared part: billing, shipping, and our care team.
+ You each complete your own private intake. Your medical history stays yours. You each pay the regular price for your own plan. The shared part: our care team.
 
  ![Couple in bed together. Slow morning]
 
@@ -189,7 +189,7 @@ Source: https://www.directcare.ai/together
  Can we add the kids' supplements or pets too?
  Supplements via Fullscript. Yes, for the whole family. For prescription needs, each adult needs their own intake. For pet medications, our DirectCare Pharmacy Card works at 60,000+ pharmacies including vet-friendly ones.
 
- Start together · Save together
+ Two people · Two separate plans
 
 ### Two intakes.
 One household. Built around both of you.

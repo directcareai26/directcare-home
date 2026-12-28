@@ -156,7 +156,7 @@ Menopause symptoms · Treated online
 
 #### 3 · Testosterone for women
 
- Off-label, but endorsed by the Menopause Society and ISSWSH for HSDD. Uses a fraction of the male dose, monitored with labs.
+ Off-label, but endorsed by the Menopause Society and ISSWSH for HSDD. Uses a fraction of the male dose, monitored with labs. A clinician decides whether it is right for you.
 
 - Compounded cream or pellet — clinician-managed
 
@@ -203,7 +203,7 @@ Menopause symptoms · Treated online
  Sometimes yes, but the bigger lever is usually testosterone. Estrogen helps arousal mechanics; testosterone moves the drive itself. Most women with persistent low desire benefit from both.
 
  Is testosterone for women FDA-approved?
- There's no FDA-approved testosterone product for women in the US, but the Menopause Society and ISSWSH both formally endorse off-label use for HSDD in postmenopausal women — using a fraction of the male dose, monitored with labs.
+ There's no FDA-approved testosterone product for women in the US, but the Menopause Society and ISSWSH both formally endorse off-label use for HSDD in postmenopausal women — using a fraction of the male dose, monitored with labs. A clinician decides whether it is right for you.
 
  Will testosterone make me grow facial hair?
  Not at appropriate clinical doses. Side effects show up at supraphysiologic doses or unmonitored use. Your clinician will keep your blood level in the female physiological range.

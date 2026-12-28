@@ -361,7 +361,7 @@ def intake_block(p):
       <aside class="intake-rail">
         <h2>Your evaluation</h2>
         <p class="lede">A US-licensed clinician reviews this, usually within 24 hours. If treatment
-          isn&rsquo;t appropriate for you, you are not charged.</p>
+          isn&rsquo;t appropriate for you, you get a full refund.</p>
         <div class="rail-extra">
           <ul class="rail-list">{rail}</ul>
           <div class="rail-price"><span>{p['price_label']}</span><b>{p['price_from']}</b></div>
@@ -402,7 +402,7 @@ def credentials_block():
     <h2>Who reviews your evaluation</h2>
     <p class="lede">Every evaluation is read by a US-licensed clinician before anything is prescribed &mdash;
       licensed in your state, not a questionnaire with an automatic yes.</p>
-    <div class="grid g3"><div class="card"><h3>US-licensed clinicians</h3><p class="tiny" style="color:inherit;opacity:.85">Every evaluation is read by a clinician licensed in your state, usually within 24 hours. If treatment isn&rsquo;t appropriate for you, you are not charged.</p></div><div class="card"><h3>LegitScript certified</h3><p class="tiny" style="color:inherit;opacity:.85">Independently verified telehealth and pharmacy practices &mdash; not a grey-market site.</p></div><div class="card"><h3>Licensed US compounding pharmacy</h3><p class="tiny" style="color:inherit;opacity:.85">Your formula is prepared and shipped from a licensed US pharmacy, plain and unmarked.</p></div></div>
+    <div class="grid g3"><div class="card"><h3>US-licensed clinicians</h3><p class="tiny" style="color:inherit;opacity:.85">Every evaluation is read by a clinician licensed in your state, usually within 24 hours. If treatment isn&rsquo;t appropriate for you, you get a full refund.</p></div><div class="card"><h3>LegitScript certified</h3><p class="tiny" style="color:inherit;opacity:.85">Independently verified telehealth and pharmacy practices &mdash; not a grey-market site.</p></div><div class="card"><h3>Licensed US compounding pharmacy</h3><p class="tiny" style="color:inherit;opacity:.85">Your formula is prepared and shipped from a licensed US pharmacy, plain and unmarked.</p></div></div>
   </div>
 </section>"""
 
@@ -417,7 +417,7 @@ def stats_section(p):
       <div class="grid g3" style="text-align:center">
         <div class="card"><div class="price">{p['stat_time']}</div><p class="tiny">evaluation</p></div>
         <div class="card"><div class="price">24 hrs</div><p class="tiny">clinician review</p></div>
-        <div class="card"><div class="price">$0</div><p class="tiny">if you don&rsquo;t qualify</p></div>
+        <div class="card"><div class="price">100%</div><p class="tiny">refunded if a clinician says no</p></div>
       </div>
       <div style="margin-top:18px">{trust_row()}</div>
       <p style="margin-top:22px"><a class="cta" href="#" data-start data-cta="mid">Check if I qualify &nbsp;&rarr;</a></p>
@@ -438,7 +438,7 @@ def capture_block():
         <p class="err"></p>
         <button class="cta" type="submit" data-cta="capture">Send my options &nbsp;&rarr;</button>
       </form>
-      <p class="tiny" style="color:#9c87a8;margin:12px 0 0;text-align:center">Free evaluation &middot; no charge if you don&rsquo;t qualify</p>
+      <p class="tiny" style="color:#9c87a8;margin:12px 0 0;text-align:center">Free evaluation &middot; full refund if a clinician says no</p>
     </div>
   </div>
 </section>"""
@@ -696,13 +696,13 @@ PRODUCTS = [
  "price_label": "Weight loss program",
  "price_note": "Monthly $339 &middot; 12-week $309 &middot; 24-week $289 &middot; 52-week $269 a month",
  "eval_blurb": ("About five minutes. A US-licensed clinician reviews it within 24 hours &mdash; and if "
-                "treatment isn&rsquo;t appropriate for you, you are not charged."),
+                "treatment isn&rsquo;t appropriate for you, you get a full refund."),
  "stat_time": "5 min",
  "included": [
    "<b>Medication from a licensed US pharmacy.</b> Shipped to your door, refills included.",
    "<b>Weekly check-ins with a Care Coach</b> &mdash; a Certified Medical Assistant, not a chatbot.",
    "<b>Dose adjustments at no extra cost.</b> Your clinician changes the plan as you go.",
-   "<b>$0 if you don&rsquo;t qualify.</b> The intake and clinician review are free.",
+   "<b>Full refund if a clinician says no.</b> You pay after the intake, before the review.",
  ],
  "plans": [
    ("Monthly", "Billed monthly &middot; no commitment", "$339/mo", "monthly"),
@@ -734,7 +734,7 @@ PRODUCTS = [
     "quiz_q": "See if you qualify in about five minutes",
     "steps": [
       ("Answer the evaluation", "About five minutes on your phone. No video visit, no waiting room."),
-      ("A clinician reviews it", "A clinician licensed in your state, usually within 24 hours. If it isn&rsquo;t appropriate for you, you are not charged."),
+      ("A clinician reviews it", "A clinician licensed in your state, usually within 24 hours. If it isn&rsquo;t appropriate for you, you get a full refund."),
       ("It ships free", "From a licensed US pharmacy, in plain packaging, with refills included."),
     ],
     "compare_us": ("One price a month covers medication, weekly Care Coach check-ins, dose adjustments and "
@@ -774,20 +774,20 @@ PRODUCTS = [
     ],
   },
   "f5": {
-    "title": "Weight loss \u2014 if a clinician says no, you don’t pay",
+    "title": "Weight loss \u2014 if a clinician says no, you get a full refund",
     "desc": "LegitScript certified, US-licensed clinicians, licensed US pharmacy.",
-    "h1": "If a clinician says no,<br>you don&rsquo;t pay.",
-    "lede": ("The evaluation is free and so is the clinician review. You are only charged if a US-licensed "
-             "clinician prescribes and you decide to start."),
+    "h1": "If a clinician says no,<br>you get a full refund.",
+    "lede": ("The evaluation is free. You pay after you finish it and choose a plan, then a US-licensed "
+             "clinician reviews it. If they decide it isn&rsquo;t right for you, you get a full refund."),
     "obj_h2": "The four questions people stop on",
     "objections": [
-      ("What if I don&rsquo;t qualify?", "Then you pay nothing. The intake and the clinician review are free, and there is no charge unless treatment is prescribed and you go ahead."),
+      ("What if I don&rsquo;t qualify?", "If your answers rule it out, you pay nothing. If you&rsquo;ve chosen a plan and a clinician then decides it isn&rsquo;t right for you, you get a full refund."),
       ("Do I need insurance?", "No. This is cash-pay, and the monthly price is usually similar to or lower than an insurance copay once you add up the visits."),
       ("Is this legitimate?", "LegitScript-certified telehealth, US-licensed clinicians, and a licensed US compounding pharmacy. Your records are held in a HIPAA-secure system."),
       ("What happens after it ships?", "Weekly check-ins with a Care Coach, clinician messaging through the portal, and dose adjustments at no extra cost."),
     ],
-    "shelf_h2": "Now the part that costs you nothing",
-    "shelf_lede": "Start the evaluation, then pick a plan only if a clinician prescribes.",
+    "shelf_h2": "Start with the free evaluation",
+    "shelf_lede": "You pay after you finish it and choose a plan. If a clinician then says no, you get a full refund.",
   },
  },
 },
@@ -831,17 +831,17 @@ PRODUCTS += [{
  "price_label": "Hair regrowth program",
  "price_note": "4-week $65 &middot; 12-week $62 &middot; 24-week $59 a month",
  "eval_blurb": ("About three minutes. A US-licensed clinician reviews it within 24 hours &mdash; and if "
-                "treatment isn&rsquo;t appropriate for you, you are not charged."),
+                "treatment isn&rsquo;t appropriate for you, you get a full refund."),
  "stat_time": "3 min",
  "included": [
    "<b>A protocol compounded for you</b>, not an off-the-shelf box.",
    "<b>Clinician care included.</b> Questions answered through the portal, no per-message fee.",
    "<b>Free shipping</b> in plain, unmarked packaging.",
-   "<b>$0 if you don&rsquo;t qualify.</b> The intake and clinician review are free.",
+   "<b>Full refund if a clinician says no.</b> You pay after the intake, before the review.",
  ],
  "plans": HAIR_PLANS,
  "plans_note": ("Every plan includes your custom-compounded protocol, clinician care and free shipping. "
-                "The intake and clinician review are free; there is no membership fee."),
+                "The intake is free and there is no membership fee."),
  "disclaimer": HAIR_DISCLAIMER,
  "angles": {
   "f1": {
@@ -858,15 +858,15 @@ PRODUCTS += [{
     "desc": "$59 to $65 a month with the protocol, clinician care and shipping included. No membership fee.",
     "h1": "From $59 a month,<br>everything included.",
     "lede": ("Your compounded protocol, your clinician and free shipping in one price. No membership fee "
-             "and no charge at all if you don&rsquo;t qualify."),
+             "and a full refund if a clinician says no."),
     "quiz_q": "See if you qualify in about three minutes",
     "steps": [
       ("Answer the evaluation", "About three minutes on your phone. No video visit, no waiting room."),
-      ("A clinician reviews it", "A clinician licensed in your state, usually within 24 hours. If it isn&rsquo;t appropriate for you, you are not charged."),
+      ("A clinician reviews it", "A clinician licensed in your state, usually within 24 hours. If it isn&rsquo;t appropriate for you, you get a full refund."),
       ("It ships free", "Compounded and shipped from a licensed US pharmacy, plain and unmarked."),
     ],
     "compare_us": ("One price covers the compounded protocol, clinician care and shipping. No membership fee, "
-                   "and nothing to pay if a clinician says no."),
+                   "and a full refund if a clinician says no."),
     "compare_them": ("A membership fee on top of the medication, consults billed separately, and shipping added "
                      "at checkout."),
     "shelf_h2": "If $65 isn&rsquo;t your fit, there are two others",
@@ -902,20 +902,20 @@ PRODUCTS += [{
     ],
   },
   "f5": {
-    "title": "Hair loss \u2014 if a clinician says no, you don’t pay",
+    "title": "Hair loss \u2014 if a clinician says no, you get a full refund",
     "desc": "LegitScript certified, US-licensed clinicians, licensed US compounding pharmacy.",
-    "h1": "If a clinician says no,<br>you don&rsquo;t pay.",
-    "lede": ("The evaluation is free and so is the clinician review. You are only charged if a US-licensed "
-             "clinician prescribes and you decide to start."),
+    "h1": "If a clinician says no,<br>you get a full refund.",
+    "lede": ("The evaluation is free. You pay after you finish it and choose a plan, then a US-licensed "
+             "clinician reviews it. If they decide it isn&rsquo;t right for you, you get a full refund."),
     "obj_h2": "The four questions men stop on",
     "objections": [
-      ("What if I don&rsquo;t qualify?", "Then you pay nothing. The intake and the clinician review are free, and there is no charge unless treatment is prescribed and you go ahead."),
+      ("What if I don&rsquo;t qualify?", "If your answers rule it out, you pay nothing. If you&rsquo;ve chosen a plan and a clinician then decides it isn&rsquo;t right for you, you get a full refund."),
       ("Who sees this?", "Your clinician and your pharmacy. Records are held in a HIPAA-secure system and everything ships in plain, unmarked packaging."),
       ("Is this legitimate?", "LegitScript-certified telehealth, clinicians licensed in your state, and a licensed US compounding pharmacy."),
       ("How long before I know?", "Regrowth is measured in months, not weeks, and results vary. Your clinician sets expectations honestly at review."),
     ],
-    "shelf_h2": "Now the part that costs you nothing",
-    "shelf_lede": "Start the evaluation, then pick a plan only if a clinician prescribes.",
+    "shelf_h2": "Start with the free evaluation",
+    "shelf_lede": "You pay after you finish it and choose a plan. If a clinician then says no, you get a full refund.",
   },
  },
 }]
@@ -940,13 +940,13 @@ PRODUCTS += [{
  "price_label": "Hair regrowth program",
  "price_note": "4-week $65 &middot; 12-week $62 &middot; 24-week $59 a month",
  "eval_blurb": ("About three minutes. A US-licensed clinician reviews it within 24 hours &mdash; and if "
-                "treatment isn&rsquo;t appropriate for you, you are not charged."),
+                "treatment isn&rsquo;t appropriate for you, you get a full refund."),
  "stat_time": "3 min",
  "included": [
    "<b>A protocol compounded for you</b>, not an off-the-shelf box.",
    "<b>Clinician care included.</b> Questions answered through the portal, no per-message fee.",
    "<b>Free shipping</b> in plain, unmarked packaging.",
-   "<b>$0 if you don&rsquo;t qualify.</b> The intake and clinician review are free.",
+   "<b>Full refund if a clinician says no.</b> You pay after the intake, before the review.",
  ],
  "plans": HAIR_PLANS,
  "plans_note": ("Every plan includes your custom-compounded protocol, clinician care and free shipping. "
@@ -967,11 +967,11 @@ PRODUCTS += [{
     "desc": "$59 to $65 a month with the protocol, clinician care and shipping included. No membership fee.",
     "h1": "From $59 a month,<br>everything included.",
     "lede": ("Your compounded protocol, your clinician and free shipping in one price. No membership fee "
-             "and no charge at all if you don&rsquo;t qualify."),
+             "and a full refund if a clinician says no."),
     "quiz_q": "See if you qualify in about three minutes",
     "steps": [
       ("Answer the evaluation", "About three minutes on your phone. No video visit, no waiting room."),
-      ("A clinician reviews it", "A clinician licensed in your state, usually within 24 hours. If it isn&rsquo;t appropriate for you, you are not charged."),
+      ("A clinician reviews it", "A clinician licensed in your state, usually within 24 hours. If it isn&rsquo;t appropriate for you, you get a full refund."),
       ("It ships free", "Compounded and shipped from a licensed US pharmacy, plain and unmarked."),
     ],
     "compare_us": ("One price covers the compounded protocol, clinician care and shipping. Bloodwork is "
@@ -1011,20 +1011,20 @@ PRODUCTS += [{
     ],
   },
   "f5": {
-    "title": "Women’s hair loss \u2014 if a clinician says no, you don’t pay",
+    "title": "Women’s hair loss \u2014 if a clinician says no, you get a full refund",
     "desc": "LegitScript certified, US-licensed clinicians, licensed US compounding pharmacy.",
-    "h1": "If a clinician says no,<br>you don&rsquo;t pay.",
-    "lede": ("The evaluation is free and so is the clinician review. You are only charged if a US-licensed "
-             "clinician prescribes and you decide to start."),
+    "h1": "If a clinician says no,<br>you get a full refund.",
+    "lede": ("The evaluation is free. You pay after you finish it and choose a plan, then a US-licensed "
+             "clinician reviews it. If they decide it isn&rsquo;t right for you, you get a full refund."),
     "obj_h2": "The four questions women stop on",
     "objections": [
-      ("What if I don&rsquo;t qualify?", "Then you pay nothing. The intake and the clinician review are free, and there is no charge unless treatment is prescribed and you go ahead."),
+      ("What if I don&rsquo;t qualify?", "If your answers rule it out, you pay nothing. If you&rsquo;ve chosen a plan and a clinician then decides it isn&rsquo;t right for you, you get a full refund."),
       ("Who sees this?", "Your clinician and your pharmacy. Records are held in a HIPAA-secure system and everything ships in plain, unmarked packaging."),
       ("Is this legitimate?", "LegitScript-certified telehealth, clinicians licensed in your state, and a licensed US compounding pharmacy."),
       ("How long before I know?", "Regrowth is measured in months, not weeks, and results vary. Your clinician sets expectations honestly at review."),
     ],
-    "shelf_h2": "Now the part that costs you nothing",
-    "shelf_lede": "Start the evaluation, then pick a plan only if a clinician prescribes.",
+    "shelf_h2": "Start with the free evaluation",
+    "shelf_lede": "You pay after you finish it and choose a plan. If a clinician then says no, you get a full refund.",
   },
  },
 }]
@@ -1049,13 +1049,13 @@ PRODUCTS += [{
  "price_label": "TRT, every 4 weeks",
  "price_note": "Initial labs $50 &middot; oral-only pathway $189 every 4 weeks",
  "eval_blurb": ("About five minutes. A US-licensed clinician reviews it within 24 hours &mdash; and if "
-                "treatment isn&rsquo;t appropriate for you, you are not charged."),
+                "treatment isn&rsquo;t appropriate for you, you get a full refund."),
  "stat_time": "5 min",
  "included": [
    "<b>A clinician licensed in your state</b> reads your labs and your evaluation before anything is prescribed.",
    "<b>Your choice of route</b> where it is clinically appropriate &mdash; injection, cream or oral.",
    "<b>Refills and free shipping</b> in plain, unmarked packaging.",
-   "<b>$0 if you don&rsquo;t qualify.</b> The intake and clinician review are free.",
+   "<b>Full refund if a clinician says no.</b> You pay after the intake, before the review.",
  ],
  "plans": [
    ("Standard protocol", "Injection, cream or oral &middot; every 4 weeks", "$169", "standard"),
@@ -1063,7 +1063,7 @@ PRODUCTS += [{
    ("Initial labs", "One time, before you start", "$50", "labs"),
  ],
  "plans_note": ("Labs are required before treatment starts. An optional 80+ biomarker panel is $196. "
-                "The intake and clinician review are free &mdash; you only pay if you qualify and decide to start."),
+                "You pay after you finish the intake and choose a plan. If a clinician then says no, you get a full refund."),
  "disclaimer": (COMPOUNDED_LINE + CLINICIAN_LINE +
                 " Hormone therapy carries risks, is not appropriate for everyone, and is not a treatment for "
                 "ageing. It can affect fertility, so it is generally not appropriate for men trying to "
@@ -1128,20 +1128,20 @@ PRODUCTS += [{
     ],
   },
   "f5": {
-    "title": "TRT \u2014 if a clinician says no, you don’t pay",
+    "title": "TRT \u2014 if a clinician says no, you get a full refund",
     "desc": "LegitScript certified, US-licensed clinicians, labs before prescribing.",
-    "h1": "If a clinician says no,<br>you don&rsquo;t pay.",
-    "lede": ("The evaluation is free and so is the clinician review. You are only charged if a US-licensed "
-             "clinician prescribes and you decide to start."),
+    "h1": "If a clinician says no,<br>you get a full refund.",
+    "lede": ("The evaluation is free. You pay after you finish it and choose a plan, then a US-licensed "
+             "clinician reviews it. If they decide it isn&rsquo;t right for you, you get a full refund."),
     "obj_h2": "The four questions men stop on",
     "objections": [
-      ("What if I don&rsquo;t qualify?", "Then you pay nothing for the evaluation or the review. TRT is not appropriate for everyone, and a clinician saying no is the system working."),
+      ("What if I don&rsquo;t qualify?", "If your answers rule it out, you pay nothing. If you&rsquo;ve chosen a plan and a clinician then decides it isn&rsquo;t right for you, you get a full refund. TRT is not appropriate for everyone, and a clinician saying no is the system working."),
       ("Do I have to inject?", "Not necessarily. Where it is clinically appropriate there are cream and oral routes, including an oral-only pathway at $189 every 4 weeks."),
       ("Is this legitimate?", "LegitScript-certified telehealth, clinicians licensed in your state, a licensed US pharmacy, and labs before prescribing."),
       ("What about fertility?", "Hormone therapy can affect fertility, so it is generally not appropriate if you are trying to conceive. Tell your clinician &mdash; there are other pathways to discuss."),
     ],
-    "shelf_h2": "Now the part that costs you nothing",
-    "shelf_lede": "Start the evaluation, then do labs only if a clinician thinks it is worth it.",
+    "shelf_h2": "Start with the free evaluation",
+    "shelf_lede": "You pay after you finish it and choose a plan. If a clinician then says no, you get a full refund.",
   },
  },
 }]
@@ -1166,13 +1166,13 @@ PRODUCTS += [{
  "price_label": "Hormone care program",
  "price_note": "By mouth $199 &middot; patch, cream or gel $269 every 12 weeks",
  "eval_blurb": ("About five minutes. A US-licensed clinician reviews it within 24 hours &mdash; and if "
-                "treatment isn&rsquo;t appropriate for you, you are not charged."),
+                "treatment isn&rsquo;t appropriate for you, you get a full refund."),
  "stat_time": "5 min",
  "included": [
    "<b>A clinician licensed in your state</b> reads your evaluation before anything is prescribed.",
    "<b>A route that fits your life</b> &mdash; oral, patch, cream or gel, where clinically appropriate.",
    "<b>Refills and free shipping</b> in plain, unmarked packaging.",
-   "<b>$0 if you don&rsquo;t qualify.</b> The intake and clinician review are free.",
+   "<b>Full refund if a clinician says no.</b> You pay after the intake, before the review.",
  ],
  "plans": [
    ("Non-hormonal", "Every 12 weeks, about $59 every 4 weeks", "$178", "nonhormonal"),
@@ -1181,7 +1181,7 @@ PRODUCTS += [{
  ],
  "plans_note": ("Plans are billed every 12 weeks at the price shown and renew automatically until you cancel. "
                 "Bloodwork is optional at $196 for the 80+ biomarker panel. "
-                "The intake and clinician review are free."),
+                "The intake is free."),
  "disclaimer": (COMPOUNDED_LINE + CLINICIAN_LINE +
                 " Hormone therapy carries risks, including for women with a history of certain cancers, "
                 "blood clots, stroke or liver disease, and is not appropriate for everyone. Discuss your "
@@ -1205,7 +1205,7 @@ PRODUCTS += [{
     "quiz_q": "See if you qualify in about five minutes",
     "steps": [
       ("Answer the evaluation", "About five minutes on your phone. No video visit, no waiting room."),
-      ("A clinician reviews it", "A clinician licensed in your state, usually within 24 hours. If it isn&rsquo;t appropriate for you, you are not charged."),
+      ("A clinician reviews it", "A clinician licensed in your state, usually within 24 hours. If it isn&rsquo;t appropriate for you, you get a full refund."),
       ("It ships free", "From a licensed US pharmacy, plain and unmarked, with refills included."),
     ],
     "compare_us": ("$178 to $269 every 12 weeks by route, covering the protocol, clinician care, refills and shipping. "
@@ -1245,20 +1245,20 @@ PRODUCTS += [{
     ],
   },
   "f5": {
-    "title": "HRT \u2014 if a clinician says no, you don’t pay",
+    "title": "HRT \u2014 if a clinician says no, you get a full refund",
     "desc": "LegitScript certified, US-licensed clinicians, licensed US pharmacy.",
-    "h1": "If a clinician says no,<br>you don&rsquo;t pay.",
-    "lede": ("The evaluation is free and so is the clinician review. You are only charged if a US-licensed "
-             "clinician prescribes and you decide to start."),
+    "h1": "If a clinician says no,<br>you get a full refund.",
+    "lede": ("The evaluation is free. You pay after you finish it and choose a plan, then a US-licensed "
+             "clinician reviews it. If they decide it isn&rsquo;t right for you, you get a full refund."),
     "obj_h2": "The four questions women stop on",
     "objections": [
-      ("What if I don&rsquo;t qualify?", "Then you pay nothing. Hormone therapy is not appropriate for everyone, and a clinician saying no is the system working as it should."),
+      ("What if I don&rsquo;t qualify?", "If your answers rule it out, you pay nothing. If you&rsquo;ve chosen a plan and a clinician then decides it isn&rsquo;t right for you, you get a full refund. Hormone therapy is not appropriate for everyone, and a clinician saying no is the system working as it should."),
       ("Isn&rsquo;t HRT risky?", "It carries real risks, and they depend on your history &mdash; including any history of certain cancers, blood clots, stroke or liver disease. That is exactly what the clinician review is for."),
       ("Is this legitimate?", "LegitScript-certified telehealth, clinicians licensed in your state, and a licensed US pharmacy. Records are held in a HIPAA-secure system."),
       ("What if I can&rsquo;t use hormones?", "There is a non-hormonal route at $178 every 12 weeks, and your clinician can talk you through what it does and doesn&rsquo;t address."),
     ],
-    "shelf_h2": "Now the part that costs you nothing",
-    "shelf_lede": "Start the evaluation, then pick a route only if a clinician prescribes.",
+    "shelf_h2": "Start with the free evaluation",
+    "shelf_lede": "You pay after you finish it and choose a plan. If a clinician then says no, you get a full refund.",
   },
  },
 }]
@@ -1292,13 +1292,13 @@ PRODUCTS.append({
  "price_label": "ED treatment",
  "price_note": "Surge Max 10-pack $179 &middot; Go Long 12-pack $149 &middot; Daily Boost 28-pack $119",
  "eval_blurb": ("A few minutes of private questions. A US-licensed clinician reviews them within 24 hours "
-                "&mdash; and if treatment isn&rsquo;t appropriate for you, you are not charged."),
+                "&mdash; and if treatment isn&rsquo;t appropriate for you, you get a full refund."),
  "stat_time": "3 min",
  "included": [
    "<b>A clinician licensed in your state</b> reads your evaluation before anything is prescribed.",
    "<b>As-needed or daily options</b>, chosen with your clinician based on your health history.",
    "<b>Plain, unmarked packaging</b> and a generic name on your card statement.",
-   "<b>$0 if you don&rsquo;t qualify.</b> The intake and clinician review are free.",
+   "<b>Full refund if a clinician says no.</b> You pay after the intake, before the review.",
  ],
  "plans": [
    ("Surge Max", "10 doses &middot; $17.90 a dose", "$179", "surgemax"),
@@ -1314,7 +1314,7 @@ PRODUCTS.append({
  "angles": {
   "f1": {
     "title": "ED treatment — see if you qualify",
-    "desc": "Private online ED evaluation reviewed by a US-licensed clinician. Discreet shipping, no charge if you don't qualify.",
+    "desc": "Private online ED evaluation reviewed by a US-licensed clinician. Discreet shipping, full refund if a clinician says no.",
     "h1": "ED is common.<br>Treating it can be<br>private.",
     "lede": ("No waiting room and no conversation at the pharmacy counter. Answer a few private questions "
              "and a US-licensed clinician reviews them within 24 hours."),
@@ -1330,7 +1330,7 @@ PRODUCTS.append({
     "quiz_q": "See if you qualify in a few minutes",
     "steps": [
       ("Answer privately", "A few minutes on your phone. No video visit, no waiting room."),
-      ("A clinician reviews it", "A clinician licensed in your state, usually within 24 hours. If it isn&rsquo;t appropriate for you, you are not charged."),
+      ("A clinician reviews it", "A clinician licensed in your state, usually within 24 hours. If it isn&rsquo;t appropriate for you, you get a full refund."),
       ("It ships discreetly", "From a licensed US pharmacy in plain, unmarked packaging, free."),
     ],
     "compare_us": ("One price covers the clinician review, the prescription and shipping. No membership fee, "
@@ -1370,20 +1370,20 @@ PRODUCTS.append({
     ],
   },
   "f5": {
-    "title": "ED treatment — if a clinician says no, you don’t pay",
+    "title": "ED treatment — if a clinician says no, you get a full refund",
     "desc": "LegitScript certified, US-licensed clinicians, licensed US pharmacy, discreet shipping.",
-    "h1": "If a clinician says no,<br>you don&rsquo;t pay.",
-    "lede": ("The evaluation is free and so is the clinician review. You are only charged if a US-licensed "
-             "clinician prescribes and you decide to start."),
+    "h1": "If a clinician says no,<br>you get a full refund.",
+    "lede": ("The evaluation is free. You pay after you finish it and choose a plan, then a US-licensed "
+             "clinician reviews it. If they decide it isn&rsquo;t right for you, you get a full refund."),
     "obj_h2": "The four questions men stop on",
     "objections": [
       ("Will anyone know?", "Packaging is plain and unmarked, the return address is generic, and your card statement shows a generic merchant name."),
-      ("What if I don&rsquo;t qualify?", "Then you pay nothing. ED treatment isn&rsquo;t safe for everyone &mdash; for example, men taking nitrates &mdash; and a clinician saying no is the system working."),
+      ("What if I don&rsquo;t qualify?", "If your answers rule it out, you pay nothing. If you&rsquo;ve chosen a plan and a clinician then decides it isn&rsquo;t right for you, you get a full refund. ED treatment isn&rsquo;t safe for everyone &mdash; for example, men taking nitrates &mdash; and a clinician saying no is the system working."),
       ("Is this legitimate?", "LegitScript-certified telehealth, clinicians licensed in your state, and a licensed US pharmacy. Records are held in a HIPAA-secure system."),
       ("Pills haven&rsquo;t worked for me.", "Tell your clinician. That history matters, and it is exactly what the evaluation asks about."),
     ],
-    "shelf_h2": "Now the part that costs you nothing",
-    "shelf_lede": "Start the evaluation, then pick an option only if a clinician prescribes.",
+    "shelf_h2": "Start with the free evaluation",
+    "shelf_lede": "You pay after you finish it and choose a plan. If a clinician then says no, you get a full refund.",
   },
  },
 })
@@ -1415,7 +1415,7 @@ PRODUCTS.append({
    "<b>A clinician licensed in your state</b> looks at the whole picture &mdash; hormones, sleep, energy and weight.",
    "<b>A route that fits your life</b> &mdash; oral, patch, cream or gel, or non-hormonal, where appropriate.",
    "<b>Optional 80+ biomarker panel</b> ($196 once) so the plan starts from your numbers, not guesses.",
-   "<b>$0 if you don&rsquo;t qualify.</b> The intake and clinician review are free.",
+   "<b>Full refund if a clinician says no.</b> You pay after the intake, before the review.",
  ],
  "angles": {
   "f1": {
@@ -1436,7 +1436,7 @@ PRODUCTS.append({
     "quiz_q": "See if you qualify in about five minutes",
     "steps": [
       ("Answer the evaluation", "About five minutes on your phone. Symptoms, history, goals."),
-      ("A clinician reviews it", "A clinician licensed in your state, usually within 24 hours. If it isn&rsquo;t appropriate for you, you are not charged."),
+      ("A clinician reviews it", "A clinician licensed in your state, usually within 24 hours. If it isn&rsquo;t appropriate for you, you get a full refund."),
       ("It ships free", "From a licensed US pharmacy, plain and unmarked, with refills included."),
     ],
     "compare_us": ("$178 to $269 every 12 weeks by route, covering clinician care, refills and shipping. Bloodwork is "
@@ -1476,20 +1476,20 @@ PRODUCTS.append({
     ],
   },
   "f5": {
-    "title": "Midlife hormone care — if a clinician says no, you don’t pay",
+    "title": "Midlife hormone care — if a clinician says no, you get a full refund",
     "desc": "LegitScript certified, US-licensed clinicians, licensed US pharmacy. For women 40+.",
-    "h1": "If a clinician says no,<br>you don&rsquo;t pay.",
-    "lede": ("The evaluation is free and so is the clinician review. You are only charged if a US-licensed "
-             "clinician prescribes and you decide to start."),
+    "h1": "If a clinician says no,<br>you get a full refund.",
+    "lede": ("The evaluation is free. You pay after you finish it and choose a plan, then a US-licensed "
+             "clinician reviews it. If they decide it isn&rsquo;t right for you, you get a full refund."),
     "obj_h2": "The four questions women stop on",
     "objections": [
       ("Will HRT make me lose weight?", "It isn&rsquo;t a weight-loss medication, and no one honest will promise that. It treats menopause symptoms such as sleep, hot flashes and energy, and your clinician will talk through what else fits your goals."),
       ("Isn&rsquo;t HRT risky?", "It carries real risks, and they depend on your history &mdash; including any history of certain cancers, blood clots, stroke or liver disease. That is exactly what the clinician review is for."),
-      ("What if I don&rsquo;t qualify?", "Then you pay nothing. Hormone therapy is not appropriate for everyone, and a clinician saying no is the system working as it should."),
+      ("What if I don&rsquo;t qualify?", "If your answers rule it out, you pay nothing. If you&rsquo;ve chosen a plan and a clinician then decides it isn&rsquo;t right for you, you get a full refund. Hormone therapy is not appropriate for everyone, and a clinician saying no is the system working as it should."),
       ("What if I can&rsquo;t use hormones?", "There is a non-hormonal route at $178 every 12 weeks, and your clinician can talk you through what it does and doesn&rsquo;t address."),
     ],
-    "shelf_h2": "Now the part that costs you nothing",
-    "shelf_lede": "Start the evaluation, then pick a route only if a clinician prescribes.",
+    "shelf_h2": "Start with the free evaluation",
+    "shelf_lede": "You pay after you finish it and choose a plan. If a clinician then says no, you get a full refund.",
   },
  },
 })

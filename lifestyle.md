@@ -99,18 +99,9 @@ Source: https://www.directcare.ai/lifestyle
 
  [Start his intake →](https://www.directcare.ai/surge-max)
 
-#### Enroll together. Save 10%, every month.
+#### Two private intakes. Two separate plans.
 
- When both partners are active subscribers, a 10% household discount applies to each bill automatically. No promo code, no expiry. One dashboard, one card on file, two private protocols. Cancel either side anytime.
-
- Her desire plan
- $89/mo
-
- His performance plan
- $99/mo
-
- Together
- $188$169/mo  Save $19/mo
+ Each of you does your own intake for the product you want and pays the regular price for it. You don't have to start at the same time, and either of you can cancel anytime.
 
  The lineup
 
@@ -214,14 +205,14 @@ Source: https://www.directcare.ai/lifestyle
  How discreet is the packaging and billing, really?
  Completely. Shipments arrive in plain, unmarked boxes with no brand, product name, or pharmacy logo on the outside. Your card statement shows a neutral descriptor, nothing that reveals what you ordered. Your intake, labs, and clinician messages are HIPAA-encrypted and visible only to your care team.
 
- Can my partner and I both enroll and save?
- Yes. When both partners are active subscribers sharing a billing address, a 10% household discount applies to each monthly bill automatically, no promo code. Each of you keeps a private intake, portal login, and clinician thread; only billing and shipping are shared. Cancel either side anytime.
+ Can my partner and I both sign up?
+ Yes, each of you signs up on your own. You each do a private intake for the product you want and pay the regular price for it. There is no couples discount. Your intake, portal login, and clinician messages stay separate, and either of you can cancel anytime.
 
  What actually works for "on-demand" performance?
  Our sexual-health ED protocol combines fast-acting and long-acting options so you can choose on-demand dosing for a specific night or a daily low-dose so you're always ready. For desire (wanting it, not just function), PT-141 works for both men and women. A clinician recommends the right combination after your intake. This isn't medical advice until they review your file.
 
  Is there something for her libido, not just his?
- Absolutely. Low drive, dryness, or arousal that lags behind the moment are common and treatable. Options include low-dose testosterone for women, bioidentical hormone balancing, and PT-141 for desire on demand. All clinician-prescribed and tuned to her labs.
+ Absolutely. Low drive, dryness, or arousal that lags behind the moment are common and treatable. Options include low-dose testosterone for women, bioidentical hormone balancing, and PT-141 for desire on demand. A clinician decides whether testosterone is right for her. All clinician-prescribed and tuned to her labs.
 
  Should we get tested before we play?
  Knowing your numbers is smart in the lifestyle. Our blood panels cover 63 to 88 biomarkers including hormones and sexual-health markers, with clinician interpretation and a personalized plan. We're a wellness platform. For comprehensive STI screening, your clinician can advise on the right testing and timing.
@@ -243,6 +234,6 @@ Leave them talking.
  A five-minute private intake. A US-licensed clinician builds your protocol. Plain, unmarked shipping to your door. No charge unless you qualify and decide to start.
 
  Explore the lineup →
- [Enroll as a couple →](https://www.directcare.ai/together)
+ [See care for both of you →](https://www.directcare.ai/together)
 
  Proud lifestyle community partner

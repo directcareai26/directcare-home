@@ -41,7 +41,7 @@ def quiz_block(steps=QUIZ_STEPS, intro=None):
         <p class="err"></p>
         <button class="cta" type="submit" data-cta="capture">Show my options &nbsp;&rarr;</button>
       </form>
-      <p class="tiny" style="color:#9c87a8;margin:12px 0 0;text-align:center">Free evaluation &middot; no charge if you don&rsquo;t qualify</p>
+      <p class="tiny" style="color:#9c87a8;margin:12px 0 0;text-align:center">Free evaluation &middot; full refund if a clinician says no</p>
     </div>"""
 
 def trust_row(plum=False):
@@ -78,7 +78,7 @@ def f1():
       <div class="grid g3" style="text-align:center">
         <div class="card"><div class="price">3 min</div><p class="tiny">evaluation</p></div>
         <div class="card"><div class="price">24 hrs</div><p class="tiny">clinician review</p></div>
-        <div class="card"><div class="price">$0</div><p class="tiny">if you don&rsquo;t qualify</p></div>
+        <div class="card"><div class="price">100%</div><p class="tiny">refunded if a clinician says no</p></div>
       </div>
       <div style="margin-top:18px">{trust_row()}</div>
       <p style="margin-top:22px"><a class="cta" href="#" data-start data-cta="mid">Check if I qualify &nbsp;&rarr;</a></p>
@@ -90,7 +90,7 @@ def f1():
 # ---------------------------------------------------------------- f2 offer-first
 def f2():
     s  = head("Surge Max — check your eligibility", "$179 for a 10-pack, clinician review and shipping included. No membership fee.", "f2")
-    s += '<div class="bar gold">Free evaluation &middot; no charge if you don&rsquo;t qualify &middot; no membership fee</div>'
+    s += '<div class="bar gold">Free evaluation &middot; full refund if a clinician says no &middot; no membership fee</div>'
     s += f'<header class="nav"><div class="wrap"><img src="{LOGO_D}" alt="DirectCare AI"></div></header>'
     s += f"""<section data-hero><div class="wrap split">
       <div>
@@ -114,7 +114,7 @@ def f2():
       <h2>How it works</h2>
       <div class="grid g3">
         <div class="card"><h3>1 &nbsp;Answer the evaluation</h3><p class="tiny">About 3 minutes. No video visit, no waiting room.</p></div>
-        <div class="card"><h3>2 &nbsp;A clinician reviews it</h3><p class="tiny">Within 24 hours. If it isn&rsquo;t right for you, you don&rsquo;t pay.</p></div>
+        <div class="card"><h3>2 &nbsp;A clinician reviews it</h3><p class="tiny">Within 24 hours. If it isn&rsquo;t right for you, you get a full refund.</p></div>
         <div class="card"><h3>3 &nbsp;It ships free</h3><p class="tiny">Plain, unmarked packaging. Refills auto-send.</p></div>
       </div>
     </div></section>"""
@@ -126,7 +126,7 @@ def f2():
       <div class="grid g2">
         <div class="card" style="background:#6d28d9;border-color:#6d28d9">
           <h3>DirectCare AI</h3><div class="price" style="color:#f3c969">$179</div>
-          <p style="color:#e7cdf5;margin:8px 0 0">10 doses, clinician review and shipping. No membership fee, and no charge at all if you don&rsquo;t qualify.</p>
+          <p style="color:#e7cdf5;margin:8px 0 0">10 doses, clinician review and shipping. No membership fee, and a full refund if a clinician says no.</p>
         </div>
         <div class="card"><h3 style="color:#cdb9d8">Typical telehealth</h3>
           <div class="price" style="color:#cdb9d8">$99/mo + medication</div>
@@ -205,7 +205,7 @@ def f4():
       <div class="grid g3">
         <div class="card"><p style="margin:0">A US-licensed clinician reviewing your evaluation within 24 hours</p></div>
         <div class="card"><p style="margin:0">Free rush shipping in plain, unmarked packaging</p></div>
-        <div class="card"><p style="margin:0">No membership fee &mdash; and no charge at all if you don&rsquo;t qualify</p></div>
+        <div class="card"><p style="margin:0">No membership fee &mdash; and a full refund if a clinician says no</p></div>
       </div>
     </div></section>"""
     s += credentials_block(on_plum=True)
@@ -215,7 +215,7 @@ def f4():
 # ---------------------------------------------------------------- f5 proof first
 def f5():
     objs = [("&ldquo;What if I don&rsquo;t qualify?&rdquo;",
-             "Then you don&rsquo;t pay. A US-licensed clinician reviews your evaluation and decides. If it isn&rsquo;t appropriate, there&rsquo;s no charge."),
+             "If your answers rule it out, you pay nothing. If you&rsquo;ve chosen a plan and a clinician then decides it isn&rsquo;t right for you, you get a full refund."),
             ("&ldquo;Who sees this?&rdquo;",
              "A licensed clinician and the pharmacy. It ships in plain, unmarked packaging &mdash; nothing on the box says what&rsquo;s inside."),
             ("&ldquo;Is this legitimate?&rdquo;",
@@ -223,11 +223,11 @@ def f5():
             ("&ldquo;Why not just the usual pill?&rdquo;",
              "One dose covers four active ingredients and absorbs in about 90 seconds instead of waiting on a tablet to work.")]
     cards = "".join(f'<div class="card"><h3>{q}</h3><p class="tiny">{a}</p></div>' for q, a in objs)
-    s  = head("Surge Max — if a clinician says no, you don't pay", "LegitScript certified, US-licensed clinicians, licensed US pharmacy.", "f5")
+    s  = head("Surge Max — if a clinician says no, you get a full refund", "LegitScript certified, US-licensed clinicians, licensed US pharmacy.", "f5")
     s += f'<header class="nav"><div class="wrap"><img src="{LOGO_D}" alt="DirectCare AI"></div></header>'
     s += f"""<section data-hero><div class="wrap split">
       <div>
-        <h1>If a clinician says no, you don&rsquo;t pay.</h1>
+        <h1>If a clinician says no, you get a full refund.</h1>
         <p class="lede">Most men looking into ED treatment online are really asking one question: is this
           legitimate? Here is the answer before we ask you for anything.</p>
         <div style="margin-top:18px">{trust_row()}</div>
@@ -240,7 +240,7 @@ def f5():
     </div></section>"""
     s += credentials_block()
     s += intake_block()
-    s += plans_block("Now the part that costs you nothing",
+    s += plans_block("Start with the free evaluation",
                      "Three formulas, from $119. The evaluation is free and takes about three minutes.", on_plum=True)
     s += """<section style="text-align:center"><div class="wrap">
       <a class="cta" href="#" data-start data-cta="footer">Check if I qualify &nbsp;&rarr;</a></div></section>"""

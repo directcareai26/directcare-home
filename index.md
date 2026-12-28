@@ -48,7 +48,7 @@ Save up to 80% on prescriptions with the DirectCare Pharmacy Card. [Get yours fr
 
 ### Testosterone, tailored to your numbers.
 
- Injectable, oral, and natural-pathway protocols (enclomiphene). Labs included, dosing titrated to your real bloodwork. Not a one-size-fits-all script.
+ Injectable, oral, and natural-pathway protocols (enclomiphene). Initial labs are $50, with dosing titrated to your real bloodwork. Not a one-size-fits-all script.
 
  [Restore your T →](https://www.directcare.ai/testosterone-replacement-therapy)
 

@@ -222,4 +222,4 @@ Menopause symptoms · Treated online
  Yes. Visceral fat is more metabolically active than hip/thigh fat — it's tied to insulin resistance, inflammation, and cardiovascular risk. Reducing it has outsized health upside, not just aesthetic upside.
 
  How much does treatment cost?
- HRT through DirectCare AI starts at $89/month; GLP-1 protocols start at $179/month depending on the medication. The eligibility check and clinician review are free.
+ HRT through DirectCare AI starts at $199 every 12 weeks, and a non-hormonal option is $178 every 12 weeks; GLP-1 protocols start at $179/month depending on the medication. The eligibility check and clinician review are free.

@@ -31,19 +31,17 @@ Source: https://www.directcare.ai/together
 
 #### Hormone Replacement (HRT)
 
- Bioidentical estradiol, progesterone & testosterone. Lab-driven, physician-titrated.
+ Bioidentical estradiol & progesterone. Lab-driven, physician-titrated.
 
 - Full hormone panel + clinician interpretation
 
 - Bioidentical estradiol + progesterone
 
-- Low-dose testosterone for libido & energy
-
 - Pills, patches, gels. Your choice
 
 - Direct clinician messaging anytime
 
- From $89 /mo
+ From $199 / 12 weeks
 
  [Start her intake →](https://www.directcare.ai/hormone-replacement-therapy)
 

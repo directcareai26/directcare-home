@@ -13,7 +13,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{font:17px/1.5 Geist,system-ui,sans-serif;color:var(--ink);background:#fff;overflow-x:clip;-webkit-font-smoothing:antialiased}
 button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;padding:0}a{color:inherit}
 :focus-visible{outline:3px solid #853FAC;outline-offset:3px}
-h1,h2{font-weight:650;letter-spacing:-.045em;line-height:1.02;text-wrap:balance}h1{font-size:clamp(42px,13.8vw,54px);white-space:pre-line}h2{font-size:clamp(35px,10.5vw,41px)}
+h1,h2{font-weight:650;letter-spacing:-.045em;line-height:1.02;text-wrap:balance}h1{font-size:clamp(42px,13.8vw,54px);white-space:pre-line}.nw{white-space:nowrap}h2{font-size:clamp(35px,10.5vw,41px)}
 h3{font-size:21px;letter-spacing:-.02em;line-height:1.25;font-weight:650;text-wrap:balance}p{text-wrap:pretty}
 .lead{font-size:19.5px;line-height:1.4;color:var(--mut);letter-spacing:-.012em;text-wrap:balance}
 .fine{font-size:15px;color:var(--mut)}.cf{text-align:center;margin:16px auto 0;max-width:760px}

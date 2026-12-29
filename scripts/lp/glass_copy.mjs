@@ -187,7 +187,7 @@ export default [
   "plans",
   "steps"
  ],
- "h1": "Documented. Doctor-led. Monitored.",
+ "h1": "Documented. <span class='nw'>Doctor-led.</span> Monitored.",
  "lead": "Testosterone care that starts with labs and a live visit with a doctor.",
  "tag": [
   "In your name",
@@ -360,7 +360,7 @@ export default [
   "steps",
   "plans"
  ],
- "h1": "Weight and low T can affect each other.",
+ "h1": "Weight and <span class='nw'>low T</span> can affect each other.",
  "lead": "Lab work can help show which one to look at first.",
  "tag": [
   "Start with labs",

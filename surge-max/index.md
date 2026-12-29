@@ -30,7 +30,7 @@ The 4-in-1 Performance Formula
 ### Ready Faster.
 Lasts All Weekend.
 
- **SURGE MAX is a rapid-absorb liquid**. A few drops, in your bloodstream in 10 minutes. Eat, drink, live like a man, not a patient.
+ **SURGE MAX is a rapid-absorb liquid**. A few drops, in your bloodstream in 10 minutes. No pill to swallow. No empty stomach needed.
 
  ![A man]
 
@@ -151,7 +151,7 @@ Your treatment shouldn't either.
 
 #### Dinner & Performance
 
- Bypassing the gut means food and a glass of wine won't dull the dose. Enjoy the night the way it was supposed to go.
+ You don't need an empty stomach, though a heavy, fatty meal can slow it down. Alcohol can make an erection harder to get, so ask the clinician about drinking.
 
  ![A confident fit man in his early fifties leaning against a warm stone wall at golden hour]
 
@@ -169,7 +169,7 @@ Your treatment shouldn't either.
 
 - ✕ Swallowed pill. Slow onset of 45 to 60+ minutes.
 
-- ✕ Blocked by a heavy meal or a glass of red wine.
+- ✕ A heavy, fatty meal can slow some of them down.
 
 - ✕ Does nothing for desire. Only blood flow.
 
@@ -183,7 +183,7 @@ Your treatment shouldn't either.
 
 - ✓ Absorbs under the tongue. Onset in ~10 minutes.
 
-- ✓ Works through dinner, drinks, and the whole night.
+- ✓ No empty stomach needed.
 
 - ✓ Activates desire and the physical response.
 
@@ -304,7 +304,7 @@ Your treatment shouldn't either.
  Most patients report effect within 15-30 minutes of dissolving under the tongue. Full effect typically peaks at 30-45 minutes and lasts 4-6 hours, depending on individual metabolism.
 
  Can I take Surge Max with food or alcohol?
- Surge Max works well on an empty stomach but does not require it. Heavy fatty meals can slightly delay absorption. Moderate alcohol (1-2 drinks) is generally fine; heavy alcohol use blunts the effect and increases blood pressure risk.
+ Surge Max works well on an empty stomach but does not require it. Heavy fatty meals can slightly delay absorption. Alcohol can make an erection harder to get and can lower your blood pressure. Ask the clinician whether you should avoid it with this treatment.
 
  What are the side effects?
  Common (mild, transient): facial flushing, mild headache, nasal congestion, indigestion. Less common: dizziness, back pain, blue-tinted vision, priapism (erection lasting >4 hours — requires emergency care, rare). Most resolve within 1-2 doses.
@@ -319,7 +319,7 @@ Your treatment shouldn't either.
  Injectables (trimix, bimix) deliver vasoactive medications directly into the penis — they work for almost everyone but require self-injection. Surge Max is a non-invasive sublingual alternative for men whose response to oral PDE-5 inhibitors is insufficient but who want to avoid injections.
 
  Will Surge Max work if oral Viagra/Cialis didn't?
- Often, yes. Sublingual delivery bypasses first-pass liver metabolism, achieving higher peak plasma levels at lower doses. The four-ingredient combination also targets more than one pathway. If a standard ED pill failed, the combination may make the difference.
+ No one can promise that. Surge Max uses some of the same types of medicine as ED pills, and it hasn't been shown to work better than them. A clinician reviews your health history and what you've already tried, then decides whether it's appropriate for you.
 
  Can I take Surge Max daily?
  Surge Max is designed for as-needed use, not daily dosing. Daily low-dose ED treatment is a separate protocol that some patients prefer for spontaneity. Discuss with your clinician at intake which approach fits your lifestyle.

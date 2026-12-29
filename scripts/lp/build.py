@@ -161,7 +161,7 @@ def f3():
     s += """<section class="ink" style="background:#150e1e"><div class="wrap"><div class="grid g3">
       <div class="card"><h3 style="color:#fff">Absorbs in about 90 seconds</h3><p class="tiny" style="color:#a495b2">No pill to swallow, no waiting on a tablet to work.</p></div>
       <div class="card"><h3 style="color:#fff">A 36-hour window</h3><p class="tiny" style="color:#a495b2">One dose covers the night without watching a clock.</p></div>
-      <div class="card"><h3 style="color:#fff">Bypasses the gut</h3><p class="tiny" style="color:#a495b2">Dinner and a glass of wine don&rsquo;t dull the dose.</p></div>
+      <div class="card"><h3 style="color:#fff">Bypasses the gut</h3><p class="tiny" style="color:#a495b2">No empty stomach needed. Ask the clinician about alcohol.</p></div>
     </div></div></section>"""
     s += plans_block("Three formulas", "Same clinician review, same free shipping, no membership fee.", on_plum=True)
     s += credentials_block()

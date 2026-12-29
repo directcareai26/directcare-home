@@ -68,7 +68,7 @@ Help Center
  **Remote Patient Monitoring (RPM) & Chronic Care Management (CCM):** We accept most major insurance plans, including Medicare. After you fill out the form, our team verifies your benefits and walks you through any out-of-pocket costs before anything ships. Most Medicare patients pay $0 out of pocket.
 
  How much do programs cost?
- Pricing depends on the program and the protocol your clinician prescribes. The intake is free. You pay after you finish the intake and choose a plan, before a clinician reviews it. If the clinician says no, you get a full refund. Current pricing is shown on each program's page before you commit.
+ Pricing depends on the program and the protocol your clinician prescribes. The intake is free. You pay after you finish the intake and choose a plan, before a clinician reviews it. If the clinician says no, you get a refund of your plan payment. Any lab fee you paid is not refunded. Current pricing is shown on each program's page before you commit.
 
  Can I use my HSA or FSA?
  Yes. We provide itemized receipts compatible with HSA, FSA, and other reimbursement programs.
@@ -87,7 +87,7 @@ Help Center
  Eligibility depends on the program and your medical history. Each program screens for contraindications during intake — for example, certain hormone-sensitive cancers, blood clots, or pregnancy may rule out specific therapies. A clinician reviews every file before prescribing.
 
  What if I'm not approved or a program isn't right for me?
- If a program isn't appropriate for you, the clinician may recommend alternatives. The intake is free. You pay after you finish the intake and choose a plan, before a clinician reviews it. If the clinician says no, you get a full refund.
+ If a program isn't appropriate for you, the clinician may recommend alternatives. The intake is free. You pay after you finish the intake and choose a plan, before a clinician reviews it. If the clinician says no, you get a refund of your plan payment. Any lab fee you paid is not refunded.
 
  What should I do in a medical emergency?
  DirectCare AI does not handle medical emergencies. If you believe you are experiencing one, call 911 or go to the nearest emergency room.

@@ -9,13 +9,13 @@ Free clinician consult · US-licensed providers · Shipped to your door —
 
 ## Subscription Services Cancellation and Refund Policy
 
- Last Updated: June 15, 2026
+ Last Updated: December 29, 2026
 
 ### Subscription Services
 
  Your membership in the subscription program ("Subscription Service") begins once you have completed the intake form and paid for the first month of the Subscription Services.
 
- Please note if you are disqualified by our healthcare provider for a medical reason you will receive a full refund.
+ Please note if you are disqualified by our healthcare provider for a medical reason, you will receive a refund of your plan payment. Any lab fee you paid is not refunded.
 
  The Subscription Services include access to healthcare providers, medications where appropriate, and online support.
 
@@ -37,7 +37,7 @@ Free clinician consult · US-licensed providers · Shipped to your door —
 
  If your Subscription Service is cancelled by notifying patient support at contact@directcareai.com or 888-298-6718 within the first 72 hours of your Subscription term and you have not received any Subscription Services, you will be issued a full refund.
 
- If your Subscription Service is cancelled due to disqualification by our healthcare provider, you will be issued a refund for your Subscription Service charges following the disqualification.
+ If your Subscription Service is cancelled due to disqualification by our healthcare provider, you will be issued a refund of your plan payment following the disqualification. Any lab fee you paid is not refunded.
 
  If your Subscription Service is charged monthly, YOU WILL NOT BE ISSUED A REFUND UPON CANCELLATION FOR THE MONTH IN WHICH THE CANCELLATION OCCURRED OR FOR ANY PRIOR MONTHS.
 

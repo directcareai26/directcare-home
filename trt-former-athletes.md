@@ -128,7 +128,7 @@ Your Results
  [Start your testosterone evaluation](https://www.directcare.ai/testosterone-replacement-therapy/start)
  ~ 2 min · Free · Reviewed within 24 hrs · No obligation
 
- **Free evaluation.** You pay after you finish the intake and choose a plan, before a clinician reviews it. If the clinician says no, your plan is refunded. The $50 lab fee is not refundable. Cancel anytime. Pricing covers the medication, clinician oversight, secure messaging, and shipping. Bloodwork is not included: initial labs are $50. Testosterone also requires a live video visit with a doctor before it is prescribed.
+ **Free evaluation.** You pay after you finish the intake and choose a plan, before a clinician reviews it. If the clinician says no, your plan is refunded. The $50 lab fee is not refundable. Cancel anytime. Pricing covers the medication, clinician oversight, secure messaging, and shipping. First labs are $50. After that, in-person labs at Quest or Labcorp are included in your plan. Testosterone also requires a live video visit with a doctor before it is prescribed.
 
 ### Am I a Candidate?
 
@@ -200,7 +200,7 @@ Your Results
  Contraindications: active or recent prostate cancer, untreated severe sleep apnea, hematocrit above 54%, severe heart failure, breast cancer in men, untreated obstructive sleep apnea, and men actively trying to conceive (enclomiphene is the alternative for that case).
 
  How much does TRT cost?
- TRT is $169 every 4 weeks for testosterone plus anastrozole, or $189 every 4 weeks for the enclomiphene pathway. Initial labs are $50, and gonadorelin can be added for $35 every 4 weeks. Bloodwork is optional at $196 for the 80+ biomarker panel. The intake is free. You pay after you finish the intake and choose a plan, before a clinician reviews it. If the clinician says no, your plan is refunded. The $50 lab fee is not refundable.
+ TRT is $169 every 4 weeks for testosterone plus anastrozole, or $189 every 4 weeks for the enclomiphene pathway. Initial labs are $50. After that, in-person labs at Quest or Labcorp are included in your plan. Gonadorelin can be added for $35 every 4 weeks. An optional 80+ biomarker panel is $196. The intake is free. You pay after you finish the intake and choose a plan, before a clinician reviews it. If the clinician says no, your plan is refunded. The $50 lab fee is not refundable.
 
  Can I take TRT with my other medications?
  Most medications are compatible with TRT, but disclose everything at intake. Blood thinners (warfarin) may need dose adjustment because testosterone can affect coagulation. Insulin and oral diabetes medications may need adjustment as TRT improves insulin sensitivity.

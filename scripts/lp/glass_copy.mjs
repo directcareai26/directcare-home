@@ -335,7 +335,7 @@ export default [
   ],
   [ "Can I use the labs I already have?", "Yes, we accept results from other clinics. Share them in the intake. The clinician decides whether you need newer ones. Ask us what lab costs apply to you before you pay."
   ],
-  [ "How does the price compare?", "It’s $169 every 4 weeks. That’s 13 payments a year, or about $183 a month. First labs are $50 more, and later bloodwork isn’t included."
+  [ "How does the price compare?", "It’s $169 every 4 weeks. That’s 13 payments a year, or about $183 a month. First labs are $50 more. After that, in-person labs at Quest or Labcorp are included in your plan."
   ],
   [ "Do I give myself the shots?", "Not always. There are injection, cream and oral options. Your clinician helps choose what fits."
   ],

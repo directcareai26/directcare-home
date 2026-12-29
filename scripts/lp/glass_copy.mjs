@@ -19,16 +19,16 @@ export default [
  "h1": "Is it age?\nOr is it low T?",
  "lead": "Low energy has many causes. Lab work can help you find yours.",
  "tag": [
-  "Start with your labs",
-  "$50, one time"
+  "From $169 every 4 weeks",
+  "Plus $50 for first labs"
  ],
- "cta": "See if I qualify",
+ "cta": "Start my free intake",
  "stage": {
   "g": "curve",
   "h": "Your number moves all day.",
   "p": "Tap a time.",
   "fine": "Illustration, not real lab data.",
-  "tabs": [ [ "Morning", "Morning is the time to test.", "Testosterone usually peaks early in the day. That’s why the blood draw is in the morning." ], [ "Afternoon", "By afternoon, it’s falling.", "A later sample can read lower than your usual level." ], [ "Evening", "Evening is the low point.", "Feeling worn out at 9 pm doesn’t tell you much on its own. A lab result does." ]
+  "tabs": [ [ "Morning", "Morning is the time to test.", "Testosterone usually peaks early in the day. That’s why the blood draw is in the morning." ], [ "Afternoon", "By afternoon, it’s falling.", "A later sample can read lower than your usual level." ], [ "Evening", "Evening is the low point.", "Feeling worn out at 9 pm doesn’t tell you much on its own. Doctors look at symptoms and morning labs together." ]
   ]
  },
  "tap": {
@@ -42,7 +42,7 @@ export default [
  "why": {
   "h": "Will I be on it forever?",
   "kind": "rows",
-  "items": [ [ "Nothing starts without labs", "If your results don’t support treatment, a clinician won’t prescribe it." ], [ "Ask about stopping first", "Your own testosterone can drop during treatment and take time to come back. Talk about that before you begin." ], [ "The plan isn’t a contract", "Cancel by email or phone at least 72 hours before your next billing date." ]
+  "items": [ [ "Nothing starts without labs", "If your results don’t support treatment, a clinician won’t prescribe it." ], [ "Ask about stopping first", "Your own testosterone can drop during treatment. It can take months to come back, and may not fully return. Talk about that before you begin." ], [ "You can cancel the plan", "Email or call at least 72 hours before your next billing date. Talk to your clinician before you stop treatment." ]
   ]
  },
  "faq": [
@@ -50,9 +50,9 @@ export default [
   ],
   [ "Do I have to inject?", "Not always. Cream and oral options exist where they fit your health. Your clinician decides with you."
   ],
-  [ "Will it affect having kids?", "Testosterone can lower sperm count. If you want children, tell your clinician before you start. A different pathway may suit you better."
+  [ "Will it affect having kids?", "Testosterone can lower sperm count. If you want children, tell your clinician before you start. They may suggest waiting, another option or a specialist."
   ],
-  [ "What are the risks?", "Treatment can raise your red blood cell count, cause acne and lower sperm count. It isn’t right for some men, including those with certain prostate or heart conditions. Regular labs check for problems."
+  [ "What are the risks?", "Testosterone can raise your blood pressure and red blood cell count, cause acne and lower sperm count. Cream can rub off on partners and children. It isn’t right for some men, including those with certain prostate or heart conditions. Regular labs help check for problems."
   ],
   [ "What if the clinician says no?", "Your plan is refunded. The $50 lab fee is not."
   ]
@@ -76,16 +76,16 @@ export default [
  "h1": "Your health, on your calendar.",
  "lead": "Lab work, then a live video visit with a doctor. No waiting room.",
  "tag": [
-  "Three things to book",
-  "Labs, a visit, a delivery"
+  "Two things to book",
+  "Labs, then a video visit"
  ],
- "cta": "See if I qualify",
+ "cta": "Start my free intake",
  "stage": {
   "g": "week",
-  "h": "Three things to book.",
+  "h": "Labs, a visit, then a decision.",
   "p": "Tap one to see what it takes.",
-  "fine": "Example week. Your timing depends on labs, visits and shipping.",
-  "tabs": [ [ "Labs", "One early morning.", "Testosterone usually peaks in the morning, so your blood draw is best done early." ], [ "Visit", "One live video visit.", "You meet a doctor licensed in your state. They go over your results and decide if treatment fits." ], [ "Delivery", "One plain box.", "If you’re prescribed, a licensed US pharmacy ships it to your door." ]
+  "fine": "Illustration, not a timeline. Labs, visits and shipping can take longer than a week.",
+  "tabs": [ [ "Labs", "Start with a morning draw.", "Testosterone usually peaks in the morning, so your blood draw is best done early." ], [ "Visit", "One live video visit.", "You meet a doctor licensed in your state. They go over your results and decide if treatment fits." ], [ "Delivery", "One plain box.", "If you’re prescribed, a licensed US pharmacy ships it to your door." ]
   ]
  },
  "tap": {
@@ -99,7 +99,7 @@ export default [
  "why": {
   "h": "Traveling with a prescription.",
   "kind": "cards",
-  "items": [ [ "Keep the label on", "Carry it in the pharmacy packaging with your name on it." ], [ "Check before you fly", "Testosterone is a controlled medicine. Some countries restrict it, so look up the rules first." ], [ "Plan around refills", "Tell your clinician about long trips early, so you can talk through timing." ]
+  "items": [ [ "Keep the label on", "Carry it in the pharmacy packaging with your name on it." ], [ "Check before you fly", "Testosterone is a controlled medicine. Some countries restrict it, so check with each country’s embassy first." ], [ "Plan around refills", "Tell your clinician about long trips early, so you can talk through timing." ]
   ]
  },
  "faq": [
@@ -109,7 +109,7 @@ export default [
   ],
   [ "Do I have to see a doctor?", "Yes, if you’re getting testosterone. You have a live video visit with a doctor before it’s prescribed."
   ],
-  [ "What are the risks?", "Treatment can raise your red blood cell count, cause acne and lower sperm count. It isn’t right for some men, including those with certain prostate or heart conditions. Regular labs check for problems."
+  [ "What are the risks?", "Testosterone can raise your blood pressure and red blood cell count, cause acne and lower sperm count. Cream can rub off on partners and children. It isn’t right for some men, including those with certain prostate or heart conditions. Regular labs help check for problems."
   ],
   [ "Can I cancel?", "Yes, anytime. Email contact@directcareai.com or call 888-298-6718 at least 72 hours before your next billing date."
   ]
@@ -136,7 +136,7 @@ export default [
   "Labs off shift",
   "A morning blood draw"
  ],
- "cta": "See if I qualify",
+ "cta": "Start my free intake",
  "stage": {
   "g": "ring",
   "h": "What a 24 does to you.",
@@ -156,7 +156,7 @@ export default [
  "why": {
   "h": "Know your department’s rules.",
   "kind": "rows",
-  "items": [ [ "Read the policy first", "We can’t tell you what your department allows, or how it treats a prescription." ], [ "Find out who needs to know", "Some departments ask you to report certain medicines. Ask before you start, not after." ], [ "Keep your paperwork", "Your labs and records are for you. We don’t share them with your employer. Hold on to your copies and your pharmacy label." ]
+  "items": [ [ "Read the policy first", "We can’t tell you what your department allows, or how it treats a prescription." ], [ "Find out who needs to know", "Some departments ask you to report certain medicines. Ask before you start, not after." ], [ "Keep your paperwork", "Your labs and records are for you. We don’t share them with your employer unless the law requires it. Hold on to your copies and your pharmacy label." ]
   ]
  },
  "faq": [
@@ -166,9 +166,9 @@ export default [
   ],
   [ "Do I have to see a doctor?", "Yes, if you’re getting testosterone. You have a live video visit with a doctor before it’s prescribed."
   ],
-  [ "Will it affect having kids?", "Testosterone can lower sperm count. If you want children, tell your clinician before you start. A different pathway may suit you better."
+  [ "Will it affect having kids?", "Testosterone can lower sperm count. If you want children, tell your clinician before you start. They may suggest waiting, another option or a specialist."
   ],
-  [ "What are the risks?", "Treatment can raise your red blood cell count, cause acne and lower sperm count. It isn’t right for some men, including those with certain prostate or heart conditions. Regular labs check for problems."
+  [ "What are the risks?", "Testosterone can raise your blood pressure and red blood cell count, cause acne and lower sperm count. Cream can rub off on partners and children. It isn’t right for some men, including those with certain prostate or heart conditions. Regular labs help check for problems."
   ]
  ]
 },
@@ -187,13 +187,13 @@ export default [
   "plans",
   "steps"
  ],
- "h1": "Documented. Prescribed. Monitored.",
+ "h1": "Documented. Doctor-led. Monitored.",
  "lead": "Testosterone care that starts with labs and a live visit with a doctor.",
  "tag": [
   "In your name",
-  "Labs, visit, prescription"
+  "Labs, visit, records"
  ],
- "cta": "See if I qualify",
+ "cta": "Start my free intake",
  "stage": {
   "g": "docs",
   "h": "A clear paper trail.",
@@ -217,13 +217,13 @@ export default [
   ]
  },
  "faq": [
-  [ "Does my department find out?", "Not from us. We don’t share your labs or records with your employer. They’re for you. Your own policy may still require you to report a prescription."
+  [ "Does my department find out?", "We don’t share your labs or records with your employer unless the law requires it. They’re for you. Your own policy may still require you to report a prescription."
   ],
   [ "Will it help me pass a fitness test?", "That isn’t what it’s for. Treatment is for low testosterone confirmed by labs, along with symptoms."
   ],
   [ "Will it show up on a drug test?", "It can. We can’t predict how your department would handle a result, so check the policy first."
   ],
-  [ "What are the risks?", "Treatment can raise your red blood cell count, cause acne and lower sperm count. It isn’t right for some men, including those with certain prostate or heart conditions. Regular labs check for problems."
+  [ "What are the risks?", "Testosterone can raise your blood pressure and red blood cell count, cause acne and lower sperm count. Cream can rub off on partners and children. It isn’t right for some men, including those with certain prostate or heart conditions. Regular labs help check for problems."
   ],
   [ "What if the clinician says no?", "Your plan is refunded. The $50 lab fee is not."
   ]
@@ -250,7 +250,7 @@ export default [
   "Labs first",
   "Then a doctor decides"
  ],
- "cta": "See if I qualify",
+ "cta": "Start my free intake",
  "stage": {
   "g": "tanks",
   "h": "Four things recovery runs on.",
@@ -264,13 +264,13 @@ export default [
   "p": "Tap anything that fits.",
   "items": [ "Sore for longer", "Strength sliding", "Low energy", "Poor sleep", "Lower sex drive", "Low mood"
   ],
-  "r": [ [ "Everybody slows down some.", "Tap what fits. Labs show whether there’s more to it." ], [ "That could be training alone.", "Load, food and sleep come first. Labs can rule hormones in or out." ], [ "That’s more than a bad week.", "Several signs together are worth a lab check." ]
+  "r": [ [ "Everybody slows down some.", "Tap what fits. Labs show whether there’s more to it." ], [ "That could be training alone.", "Load, food and sleep come first. Labs help show whether hormones play a part." ], [ "That’s more than a bad week.", "Several signs together are worth a lab check." ]
   ]
  },
  "why": {
   "h": "This isn’t a performance drug.",
   "kind": "compare",
-  "items": [ [ "It may fit if", [ "Your labs show low testosterone", "You have symptoms too", "A doctor agrees it’s right for you" ] ], [ "It’s not for you if", [ "Your levels are normal and you want more muscle", "You compete in a drug-tested sport", "You’re under 25" ] ]
+  "items": [ [ "It may fit if", [ "Your labs show low testosterone", "You have symptoms too", "A doctor agrees it’s right for you" ] ], [ "It’s not for you if", [ "Your levels are normal and you want more muscle", "You compete in a drug-tested sport", "You’re trying to have children soon" ] ]
   ]
  },
  "faq": [
@@ -280,9 +280,9 @@ export default [
   ],
   [ "Do I have to see a doctor?", "Yes, if you’re getting testosterone. You have a live video visit with a doctor before it’s prescribed."
   ],
-  [ "Will it affect having kids?", "Testosterone can lower sperm count. If you want children, tell your clinician before you start. A different pathway may suit you better."
+  [ "Will it affect having kids?", "Testosterone can lower sperm count. If you want children, tell your clinician before you start. They may suggest waiting, another option or a specialist."
   ],
-  [ "What are the risks?", "Treatment can raise your red blood cell count, cause acne and lower sperm count. It isn’t right for some men, including those with certain prostate or heart conditions. Regular labs check for problems."
+  [ "What are the risks?", "Testosterone can raise your blood pressure and red blood cell count, cause acne and lower sperm count. Cream can rub off on partners and children. It isn’t right for some men, including those with certain prostate or heart conditions. Regular labs help check for problems."
   ]
  ]
 },
@@ -307,13 +307,13 @@ export default [
   "Thinking of switching?",
   "Start with a free intake"
  ],
- "cta": "See if I can switch",
+ "cta": "Start my free intake",
  "stage": {
   "g": "route",
   "h": "Count the trips.",
   "p": "Tap to compare.",
   "fine": "Example of four weeks. Your clinic’s schedule may differ.",
-  "tabs": [ [ "Clinic shots", "One shot, one round trip.", "A weekly shot at the clinic means about four drives every four weeks." ], [ "From home", "See the doctor on your phone.", "The visit is live, by video. If you’re prescribed, treatment ships to your door." ], [ "Lab days", "Labs are still in person.", "You’ll go out for blood draws. They’re how a clinician checks that treatment is safe for you." ]
+  "tabs": [ [ "Clinic shots", "One shot, one round trip.", "A weekly shot at the clinic means about four drives every four weeks." ], [ "From home", "See the doctor on your phone.", "The visit is live, by video. If you’re prescribed, treatment ships to your door." ], [ "Lab days", "Labs are still in person.", "You’ll go out for blood draws. They help a clinician check for problems." ]
   ]
  },
  "tap": {
@@ -333,11 +333,13 @@ export default [
  "faq": [
   [ "Can I keep my current treatment?", "That’s up to the clinician. They look at your history and labs, and may recommend something different."
   ],
-  [ "Can I use the labs I already have?", "Yes, we accept results from other clinics. Share them in the intake. The clinician decides whether you need newer ones. First labs with us are $50."
+  [ "Can I use the labs I already have?", "Yes, we accept results from other clinics. Share them in the intake. The clinician decides whether you need newer ones. Ask us what lab costs apply to you before you pay."
   ],
-  [ "How does the price compare?", "It’s $169 every 4 weeks. That’s 13 payments a year, or about $183 a month. First labs are $50 more."
+  [ "How does the price compare?", "It’s $169 every 4 weeks. That’s 13 payments a year, or about $183 a month. First labs are $50 more, and later bloodwork isn’t included."
   ],
   [ "Do I give myself the shots?", "Not always. There are injection, cream and oral options. Your clinician helps choose what fits."
+  ],
+  [ "What are the risks?", "Testosterone can raise your blood pressure and red blood cell count, cause acne and lower sperm count. Cream can rub off on partners and children. It isn’t right for some men, including those with certain prostate or heart conditions. Regular labs help check for problems."
   ],
   [ "What if the clinician says no?", "Your plan is refunded. The $50 lab fee is not."
   ]
@@ -358,19 +360,19 @@ export default [
   "steps",
   "plans"
  ],
- "h1": "Weight and low T affect each other.",
+ "h1": "Weight and low T can affect each other.",
  "lead": "Lab work can help show which one to look at first.",
  "tag": [
   "Start with labs",
   "Then choose one step"
  ],
- "cta": "See if I qualify",
+ "cta": "Start my free intake",
  "stage": {
   "g": "venn",
   "h": "Why they show up together.",
   "p": "Tap a circle.",
   "fine": "Illustration. Not everyone has all three.",
-  "tabs": [ [ "Weight", "It works both ways.", "Extra weight can lower testosterone. For some men, losing weight raises it without hormone treatment." ], [ "Sleep", "Snoring matters here.", "Sleep apnea is common with extra weight. If it’s severe and untreated, it needs care before testosterone." ], [ "Blood sugar", "Look at sugar too.", "Low testosterone is more common in men with type 2 diabetes. Tell us about any recent results." ]
+  "tabs": [ [ "Weight", "It works both ways.", "Extra weight can lower testosterone. For some men, losing weight raises it without hormone treatment." ], [ "Sleep", "Snoring matters here.", "Sleep apnea is common with extra weight. If it’s severe and untreated, it needs care before testosterone." ], [ "Blood sugar", "Look at sugar too.", "Low testosterone is more common in men with type 2 diabetes. Testosterone isn’t a treatment for blood sugar." ]
   ]
  },
  "tap": {
@@ -396,7 +398,7 @@ export default [
   ],
   [ "Do I have to see a doctor?", "Yes, if you’re getting testosterone. You have a live video visit with a doctor before it’s prescribed."
   ],
-  [ "What are the risks?", "Treatment can raise your red blood cell count, cause acne and lower sperm count. It isn’t right for some men, including those with certain prostate or heart conditions. Regular labs check for problems."
+  [ "What are the risks?", "Testosterone can raise your blood pressure and red blood cell count, cause acne and lower sperm count. Cream can rub off on partners and children. It isn’t right for some men, including those with certain prostate or heart conditions. Regular labs help check for problems."
   ]
  ]
 },
@@ -419,14 +421,14 @@ export default [
  "lead": "For veterans with questions about a testosterone result.",
  "tag": [
   "Have a result already?",
-  "Bring it with you"
+  "Share it in your intake"
  ],
  "cta": "Start my free intake",
  "stage": {
   "g": "sheets",
   "h": "One number needs context.",
   "p": "Tap a question.",
-  "fine": "Sample layouts, not real results.",
+  "fine": "Sample layouts, not real results. We’re a private company, not affiliated with or endorsed by the VA or the Department of Defense.",
   "tabs": [ [ "Time", "When was it drawn?", "Testosterone usually peaks in the morning. An afternoon sample can read lower." ], [ "Symptoms", "How do you feel?", "A result means more next to your symptoms. Doctors look at both." ], [ "History", "What else is going on?", "Sleep, medicines and other health conditions can all change a result." ]
   ]
  },
@@ -435,7 +437,7 @@ export default [
   "p": "Tap anything that fits.",
   "items": [ "A borderline result", "A long wait", "Told no treatment", "Low energy", "Poor sleep", "Weight gain"
   ],
-  "r": [ [ "Questions are a good start.", "Tap what fits. Have your last result handy." ], [ "Bring it to the intake.", "We accept results from other clinics. A clinician will look at yours with your history." ], [ "Put it all in the intake.", "A second look may reach the same answer, and that’s useful too." ]
+  "r": [ [ "Questions are a good start.", "Tap what fits. Have your last result handy." ], [ "Bring it to the intake.", "We accept results from other clinics. A clinician reviews yours after you choose and pay for a plan. You may need newer labs." ], [ "Put it all in the intake.", "A second look may reach the same answer, and that’s useful too." ]
   ]
  },
  "why": {
@@ -453,7 +455,7 @@ export default [
   ],
   [ "Do I have to see a doctor?", "Yes, if you’re getting testosterone. You have a live video visit with a doctor before it’s prescribed."
   ],
-  [ "What are the risks?", "Treatment can raise your red blood cell count, cause acne and lower sperm count. It isn’t right for some men, including those with certain prostate or heart conditions. Regular labs check for problems."
+  [ "What are the risks?", "Testosterone can raise your blood pressure and red blood cell count, cause acne and lower sperm count. Cream can rub off on partners and children. It isn’t right for some men, including those with certain prostate or heart conditions. Regular labs help check for problems."
   ]
  ]
 },

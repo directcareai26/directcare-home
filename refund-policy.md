@@ -35,7 +35,7 @@ Free clinician consult · US-licensed providers · Shipped to your door —
 
 ### Refund Policy
 
- If your Subscription Service is cancelled by notifying patient support at contact@directcareai.com or 888-298-6718 within the first 72 hours of your Subscription term and you have not received any Subscription Services, you will be issued a full refund.
+ If your Subscription Service is cancelled by notifying patient support at contact@directcareai.com or 888-298-6718 within the first 72 hours of your Subscription term and you have not received any Subscription Services, you will be issued a full refund. This includes any lab fee you paid, as long as your labs have not been completed. Once your labs are completed, the lab fee is not refunded.
 
  If your Subscription Service is cancelled due to disqualification by our healthcare provider, you will be issued a refund of your plan payment following the disqualification. Any lab fee you paid is not refunded.
 

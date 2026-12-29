@@ -111,7 +111,7 @@ export default [
   ],
   [ "What are the risks?", "Testosterone can raise your blood pressure and red blood cell count, cause acne and lower sperm count. Cream can rub off on partners and children. It isn’t right for some men, including those with certain prostate or heart conditions. Regular labs help check for problems."
   ],
-  [ "Can I cancel?", "Yes, anytime. Email contact@directcareai.com or call 888-298-6718 at least 72 hours before your next billing date."
+  [ "Can I cancel?", "Yes, anytime. Email care@directcareai.com at least 72 hours before your next billing date."
   ]
  ]
 },
